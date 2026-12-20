@@ -251,7 +251,9 @@ namespace LandOfTheBloom
                 Or(Act.Up, k.upArrowKey.isPressed || k.wKey.isPressed); Or(Act.Down, k.downArrowKey.isPressed || k.sKey.isPressed);
                 Or(Act.Jump, k.zKey.isPressed || k.spaceKey.isPressed || k.kKey.isPressed); Or(Act.Attack, k.xKey.isPressed || k.jKey.isPressed);
                 Or(Act.Talk, k.eKey.isPressed); Or(Act.Ok, k.enterKey.isPressed || k.numpadEnterKey.isPressed);
-                Or(Act.Pause, k.pKey.isPressed); Or(Act.Opt, k.escapeKey.isPressed); if (k.f11Key.wasPressedThisFrame) Screen.fullScreen = !Screen.fullScreen;  // ESC = Setting, F11 = layar penuh Or(Act.Run, k.leftShiftKey.isPressed || k.rightShiftKey.isPressed || k.lKey.isPressed);
+                Or(Act.Pause, k.pKey.isPressed); Or(Act.Opt, k.escapeKey.isPressed); // ESC = Setting
+                if (k.f11Key.wasPressedThisFrame) Screen.fullScreen = !Screen.fullScreen; // F11 = layar penuh
+                Or(Act.Run, k.leftShiftKey.isPressed || k.rightShiftKey.isPressed || k.lKey.isPressed);
                 Or(Act.Back, k.backspaceKey.isPressed);
                 Or(Act.U1, k.digit1Key.isPressed); Or(Act.U2, k.digit2Key.isPressed); Or(Act.U3, k.digit3Key.isPressed); Or(Act.U4, k.digit4Key.isPressed);
                 Or(Act.Skill, k.cKey.isPressed); Or(Act.Sk2, k.vKey.isPressed); Or(Act.Sk3, k.fKey.isPressed); Or(Act.Sk4, k.rKey.isPressed); Or(Act.Sk5, k.gKey.isPressed); Or(Act.SkSel, k.tabKey.isPressed);
@@ -277,7 +279,9 @@ namespace LandOfTheBloom
             Or(Act.Up, Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.W)); Or(Act.Down, Input.GetKey(KeyCode.DownArrow) || Input.GetKey(KeyCode.S));
             Or(Act.Jump, Input.GetKey(KeyCode.Z) || Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.K)); Or(Act.Attack, Input.GetKey(KeyCode.X) || Input.GetKey(KeyCode.J));
             Or(Act.Talk, Input.GetKey(KeyCode.E)); Or(Act.Ok, Input.GetKey(KeyCode.Return) || Input.GetKey(KeyCode.KeypadEnter));
-            Or(Act.Pause, Input.GetKey(KeyCode.P)); Or(Act.Opt, Input.GetKey(KeyCode.Escape)); if (Input.GetKeyDown(KeyCode.F11)) Screen.fullScreen = !Screen.fullScreen;  // ESC = Setting, F11 = layar penuh Or(Act.Run, Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift) || Input.GetKey(KeyCode.L));
+            Or(Act.Pause, Input.GetKey(KeyCode.P)); Or(Act.Opt, Input.GetKey(KeyCode.Escape)); // ESC = Setting
+            if (Input.GetKeyDown(KeyCode.F11)) Screen.fullScreen = !Screen.fullScreen; // F11 = layar penuh
+            Or(Act.Run, Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift) || Input.GetKey(KeyCode.L));
             Or(Act.Back, Input.GetKey(KeyCode.Backspace));
             Or(Act.Skill, Input.GetKey(KeyCode.C)); Or(Act.Sk2, Input.GetKey(KeyCode.V)); Or(Act.Sk3, Input.GetKey(KeyCode.F)); Or(Act.Sk4, Input.GetKey(KeyCode.R)); Or(Act.Sk5, Input.GetKey(KeyCode.G)); Or(Act.SkSel, Input.GetKey(KeyCode.Tab));
             Or(Act.Potion, Input.GetKey(KeyCode.Q)); Or(Act.Bag, Input.GetKey(KeyCode.I) || Input.GetKey(KeyCode.B)); Or(Act.Del, Input.GetKey(KeyCode.Delete));

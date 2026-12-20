@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: e8f5e4af6910ebf4b83b5590a8095ee7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5659556161483804231
+    second: fx_axesmear_0
+  - first:
+      213: -1597836894149583473
+    second: fx_axesmear_1
+  - first:
+      213: -2330267317456840629
+    second: fx_axesmear_2
+  - first:
+      213: -2963441409439892562
+    second: fx_axesmear_3
+  - first:
+      213: 3182831049536050808
+    second: fx_axesmear_4
+  - first:
+      213: 1747254956608114600
+    second: fx_axesmear_5
+  - first:
+      213: -5009240722813210450
+    second: fx_axesmear_6
+  - first:
+      213: -7752681196242150155
+    second: fx_axesmear_7
+  - first:
+      213: 7698972554668289704
+    second: fx_axesmear_8
+  - first:
+      213: 8415610962422486172
+    second: fx_axesmear_9
+  - first:
+      213: 691698705196179579
+    second: fx_axesmear_10
+  - first:
+      213: -1986646272787047661
+    second: fx_axesmear_11
+  - first:
+      213: 6653025125511041905
+    second: fx_axesmear_12
+  - first:
+      213: 8780271226534637494
+    second: fx_axesmear_13
+  - first:
+      213: -5525982819023740222
+    second: fx_axesmear_14
+  - first:
+      213: -6051703476116843446
+    second: fx_axesmear_15
+  - first:
+      213: 3026668696886797823
+    second: fx_axesmear_16
+  - first:
+      213: -5857196069128057926
+    second: fx_axesmear_17
+  - first:
+      213: 8700049036323472293
+    second: fx_axesmear_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_axesmear_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 69
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1726028a73571b0800000000000000
+      internalID: -5659556161483804231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 63
+        width: 76
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d533b7fc753d9e0800000000000000
+      internalID: -1597836894149583473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 61
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b485847983a39afd0800000000000000
+      internalID: -2330267317456840629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_3
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 3
+        width: 82
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabf6a53dbdbfd6d0800000000000000
+      internalID: -2963441409439892562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_4
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 10
+        width: 38
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8761ea7e9ffab2c20800000000000000
+      internalID: 3182831049536050808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_5
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 62
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afcaac202f7f3810800000000000000
+      internalID: 1747254956608114600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_6
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 24
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea03c4a4a1a9b7ab0800000000000000
+      internalID: -5009240722813210450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_7
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 21
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcd2290781f86490800000000000000
+      internalID: -7752681196242150155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_8
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 31
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae2c706fbe38da60800000000000000
+      internalID: 7698972554668289704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_9
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 23
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94531f15914ac470800000000000000
+      internalID: 8415610962422486172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_10
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 34
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70e0debe48699900800000000000000
+      internalID: 691698705196179579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_11
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 11
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b9c289db30e64e0800000000000000
+      internalID: -1986646272787047661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_12
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 23
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17395d73a1b445c50800000000000000
+      internalID: 6653025125511041905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_13
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 11
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf2e21292ac9d970800000000000000
+      internalID: 8780271226534637494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_14
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 12
+        width: 134
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ad2d67e3cf43b0800000000000000
+      internalID: -5525982819023740222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_15
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 12
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a441f0470c7040ca0800000000000000
+      internalID: -6051703476116843446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_16
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 12
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff56bb2d423e00a20800000000000000
+      internalID: 3026668696886797823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_17
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 12
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbcec7353f07bea0800000000000000
+      internalID: -5857196069128057926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_axesmear_18
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 14
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a34a82f088ccb870800000000000000
+      internalID: 8700049036323472293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_axesmear_0: -5659556161483804231
+      fx_axesmear_1: -1597836894149583473
+      fx_axesmear_10: 691698705196179579
+      fx_axesmear_11: -1986646272787047661
+      fx_axesmear_12: 6653025125511041905
+      fx_axesmear_13: 8780271226534637494
+      fx_axesmear_14: -5525982819023740222
+      fx_axesmear_15: -6051703476116843446
+      fx_axesmear_16: 3026668696886797823
+      fx_axesmear_17: -5857196069128057926
+      fx_axesmear_18: 8700049036323472293
+      fx_axesmear_2: -2330267317456840629
+      fx_axesmear_3: -2963441409439892562
+      fx_axesmear_4: 3182831049536050808
+      fx_axesmear_5: 1747254956608114600
+      fx_axesmear_6: -5009240722813210450
+      fx_axesmear_7: -7752681196242150155
+      fx_axesmear_8: 7698972554668289704
+      fx_axesmear_9: 8415610962422486172
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: aedbebbf795ea634c91e3f923bbb234f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3993218903819885105
+    second: boss_nightborne_die_0
+  - first:
+      213: 8591979390874520226
+    second: boss_nightborne_die_1
+  - first:
+      213: 4423777644316039670
+    second: boss_nightborne_die_2
+  - first:
+      213: -1293615077596426723
+    second: boss_nightborne_die_3
+  - first:
+      213: 3536321286935019786
+    second: boss_nightborne_die_4
+  - first:
+      213: -2500250035324653855
+    second: boss_nightborne_die_5
+  - first:
+      213: 4744022042040919972
+    second: boss_nightborne_die_6
+  - first:
+      213: 4922720976798282274
+    second: boss_nightborne_die_7
+  - first:
+      213: 4241720982454364059
+    second: boss_nightborne_die_8
+  - first:
+      213: 8964428166189081104
+    second: boss_nightborne_die_9
+  - first:
+      213: 2153297407550738629
+    second: boss_nightborne_die_10
+  - first:
+      213: 7386181789983540172
+    second: boss_nightborne_die_11
+  - first:
+      213: -289944649212201794
+    second: boss_nightborne_die_12
+  - first:
+      213: 4350758348585311646
+    second: boss_nightborne_die_13
+  - first:
+      213: -1596515259007536168
+    second: boss_nightborne_die_14
+  - first:
+      213: -3659651645938032066
+    second: boss_nightborne_die_15
+  - first:
+      213: 5579830825490192633
+    second: boss_nightborne_die_16
+  - first:
+      213: 2603174634491252105
+    second: boss_nightborne_die_17
+  - first:
+      213: 1963367944966820444
+    second: boss_nightborne_die_18
+  - first:
+      213: -1409299460553510532
+    second: boss_nightborne_die_19
+  - first:
+      213: -8183294583948496844
+    second: boss_nightborne_die_20
+  - first:
+      213: -444462860072464364
+    second: boss_nightborne_die_21
+  - first:
+      213: 8949378552444383025
+    second: boss_nightborne_die_22
+  - first:
+      213: 238904914554840292
+    second: boss_nightborne_die_23
+  - first:
+      213: 2748336596936043190
+    second: boss_nightborne_die_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_nightborne_die_0
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 0
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a1f80af63ca6730800000000000000
+      internalID: 3993218903819885105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_1
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 0
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa8d86dbb7dc3770800000000000000
+      internalID: 8591979390874520226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_2
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1
+        width: 73
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f995ce445a646d30800000000000000
+      internalID: 4423777644316039670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_3
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 50
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e86c7d0f72c0ee0800000000000000
+      internalID: -1293615077596426723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_4
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 5
+        width: 68
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a010a676979831130800000000000000
+      internalID: 3536321286935019786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_5
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 51
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eee0daf6d35d4dd0800000000000000
+      internalID: -2500250035324653855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_6
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 7
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7e87e89e626d140800000000000000
+      internalID: 4744022042040919972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 14
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222fc6e85a4015440800000000000000
+      internalID: 4922720976798282274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 14
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97638b82ce9dda30800000000000000
+      internalID: 4241720982454364059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_9
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 14
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012e43cebeb086c70800000000000000
+      internalID: 8964428166189081104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0d4d0659c02ed10800000000000000
+      internalID: 2153297407550738629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc38d6e443df08660800000000000000
+      internalID: 7386181789983540172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_12
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb47e23b0e8e9fbf0800000000000000
+      internalID: -289944649212201794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_13
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d1efeaaaff06c30800000000000000
+      internalID: 4350758348585311646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d37d54a4d908d9e0800000000000000
+      internalID: -1596515259007536168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_15
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 14
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32a03ab73e463dc0800000000000000
+      internalID: -3659651645938032066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_16
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 8
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f81e14929a8f6d40800000000000000
+      internalID: 5579830825490192633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_17
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 8
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d8821b985502420800000000000000
+      internalID: 2603174634491252105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_18
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 8
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52d22b5eb84f3b10800000000000000
+      internalID: 1963367944966820444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_19
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 11
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71fe8f7b99217ce0800000000000000
+      internalID: -1409299460553510532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_20
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 15
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4303f5fcee81f6e80800000000000000
+      internalID: -8183294583948496844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_21
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 16
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410d6853263f4d9f0800000000000000
+      internalID: -444462860072464364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_22
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 23
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f62faa064923c70800000000000000
+      internalID: 8949378552444383025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_23
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 22
+        width: 94
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4e22701c2c05300800000000000000
+      internalID: 238904914554840292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_nightborne_die_24
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 0
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba2497d29d042620800000000000000
+      internalID: 2748336596936043190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_nightborne_die_0: 3993218903819885105
+      boss_nightborne_die_1: 8591979390874520226
+      boss_nightborne_die_10: 2153297407550738629
+      boss_nightborne_die_11: 7386181789983540172
+      boss_nightborne_die_12: -289944649212201794
+      boss_nightborne_die_13: 4350758348585311646
+      boss_nightborne_die_14: -1596515259007536168
+      boss_nightborne_die_15: -3659651645938032066
+      boss_nightborne_die_16: 5579830825490192633
+      boss_nightborne_die_17: 2603174634491252105
+      boss_nightborne_die_18: 1963367944966820444
+      boss_nightborne_die_19: -1409299460553510532
+      boss_nightborne_die_2: 4423777644316039670
+      boss_nightborne_die_20: -8183294583948496844
+      boss_nightborne_die_21: -444462860072464364
+      boss_nightborne_die_22: 8949378552444383025
+      boss_nightborne_die_23: 238904914554840292
+      boss_nightborne_die_24: 2748336596936043190
+      boss_nightborne_die_3: -1293615077596426723
+      boss_nightborne_die_4: 3536321286935019786
+      boss_nightborne_die_5: -2500250035324653855
+      boss_nightborne_die_6: 4744022042040919972
+      boss_nightborne_die_7: 4922720976798282274
+      boss_nightborne_die_8: 4241720982454364059
+      boss_nightborne_die_9: 8964428166189081104
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 90eac4eef67ac464b9b683a8cb6aabc0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8616287262217242563
+    second: fx_shadowimp_0
+  - first:
+      213: -1183564989991719902
+    second: fx_shadowimp_1
+  - first:
+      213: 8985697534436458232
+    second: fx_shadowimp_2
+  - first:
+      213: 6145417785172019354
+    second: fx_shadowimp_3
+  - first:
+      213: -5210328045345837094
+    second: fx_shadowimp_4
+  - first:
+      213: -5103397769863338817
+    second: fx_shadowimp_5
+  - first:
+      213: -7369311211443448733
+    second: fx_shadowimp_6
+  - first:
+      213: -3872144393979903729
+    second: fx_shadowimp_7
+  - first:
+      213: -3673168052862234189
+    second: fx_shadowimp_8
+  - first:
+      213: 4567174009893132292
+    second: fx_shadowimp_9
+  - first:
+      213: -6519576122978086870
+    second: fx_shadowimp_10
+  - first:
+      213: -7995637257551025316
+    second: fx_shadowimp_11
+  - first:
+      213: 1959810358308812710
+    second: fx_shadowimp_12
+  - first:
+      213: 1291543530096812111
+    second: fx_shadowimp_13
+  - first:
+      213: 7280146245985939808
+    second: fx_shadowimp_14
+  - first:
+      213: 7326236572592961335
+    second: fx_shadowimp_15
+  - first:
+      213: 8285062666511826671
+    second: fx_shadowimp_16
+  - first:
+      213: -5904370156185390424
+    second: fx_shadowimp_17
+  - first:
+      213: 5257366930528297086
+    second: fx_shadowimp_18
+  - first:
+      213: 146486692194851934
+    second: fx_shadowimp_19
+  - first:
+      213: -8893736016912676943
+    second: fx_shadowimp_20
+  - first:
+      213: 8961509179541509912
+    second: fx_shadowimp_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_shadowimp_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 17
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3871d4d26ccc6880800000000000000
+      internalID: -8616287262217242563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 10
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c64f299e1239fe0800000000000000
+      internalID: -1183564989991719902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_2
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 16
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe303f9c4c93bc70800000000000000
+      internalID: 8985697534436458232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 12
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98cb817ae8e84550800000000000000
+      internalID: 6145417785172019354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 8
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfe7ed8f3231b7b0800000000000000
+      internalID: -5210328045345837094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 7
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb466cb64c61d29b0800000000000000
+      internalID: -5103397769863338817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_6
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 34
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3641c9a5f72fab990800000000000000
+      internalID: -7369311211443448733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_7
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 9
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01cecd6031634ac0800000000000000
+      internalID: -3872144393979903729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_8
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 7
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b155d00e19460dc0800000000000000
+      internalID: -3673168052862234189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_9
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 27
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4089317609cd16f30800000000000000
+      internalID: 4567174009893132292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_10
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 9
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20d5cfee00d585a0800000000000000
+      internalID: -6519576122978086870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_11
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 34
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5beac6e64ac90190800000000000000
+      internalID: -7995637257551025316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_12
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 7
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7b02a2325a23b10800000000000000
+      internalID: 1959810358308812710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 25
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40ef5b6ffb7ce110800000000000000
+      internalID: 1291543530096812111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_14
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 27
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061b2e85076480560800000000000000
+      internalID: 7280146245985939808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_15
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 13
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737f0e1c8550ca560800000000000000
+      internalID: 7326236572592961335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 35
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeb94b59947af270800000000000000
+      internalID: 8285062666511826671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_17
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 13
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2f62a20a67f0ea0800000000000000
+      internalID: -5904370156185390424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70660c5e5be5f840800000000000000
+      internalID: 5257366930528297086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_19
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 26
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c9894dedc680200800000000000000
+      internalID: 146486692194851934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_20
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 12
+        width: 223
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b782d1b63a139480800000000000000
+      internalID: -8893736016912676943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shadowimp_21
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 12
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81759f16e1dad5c70800000000000000
+      internalID: 8961509179541509912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_shadowimp_0: -8616287262217242563
+      fx_shadowimp_1: -1183564989991719902
+      fx_shadowimp_10: -6519576122978086870
+      fx_shadowimp_11: -7995637257551025316
+      fx_shadowimp_12: 1959810358308812710
+      fx_shadowimp_13: 1291543530096812111
+      fx_shadowimp_14: 7280146245985939808
+      fx_shadowimp_15: 7326236572592961335
+      fx_shadowimp_16: 8285062666511826671
+      fx_shadowimp_17: -5904370156185390424
+      fx_shadowimp_18: 5257366930528297086
+      fx_shadowimp_19: 146486692194851934
+      fx_shadowimp_2: 8985697534436458232
+      fx_shadowimp_20: -8893736016912676943
+      fx_shadowimp_21: 8961509179541509912
+      fx_shadowimp_3: 6145417785172019354
+      fx_shadowimp_4: -5210328045345837094
+      fx_shadowimp_5: -5103397769863338817
+      fx_shadowimp_6: -7369311211443448733
+      fx_shadowimp_7: -3872144393979903729
+      fx_shadowimp_8: -3673168052862234189
+      fx_shadowimp_9: 4567174009893132292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

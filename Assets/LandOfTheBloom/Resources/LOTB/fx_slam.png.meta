@@ -1,0 +1,2067 @@
+fileFormatVersion: 2
+guid: effb772e8dcda4d4cb9ad4b2ac43b35a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3387659791759181653
+    second: fx_slam_0
+  - first:
+      213: -6615483914840839875
+    second: fx_slam_1
+  - first:
+      213: 8835890407584354987
+    second: fx_slam_2
+  - first:
+      213: 8217321772738303120
+    second: fx_slam_3
+  - first:
+      213: 1228354362644259628
+    second: fx_slam_4
+  - first:
+      213: 5606218986338269249
+    second: fx_slam_5
+  - first:
+      213: 4919094446568187215
+    second: fx_slam_6
+  - first:
+      213: 7969801108529847674
+    second: fx_slam_7
+  - first:
+      213: -5461355485724809583
+    second: fx_slam_8
+  - first:
+      213: 2824755770388331739
+    second: fx_slam_9
+  - first:
+      213: 2878840163650520591
+    second: fx_slam_10
+  - first:
+      213: 4468279822551027403
+    second: fx_slam_11
+  - first:
+      213: -2944379244429672873
+    second: fx_slam_12
+  - first:
+      213: 4023794868303406213
+    second: fx_slam_13
+  - first:
+      213: 7343803027980473585
+    second: fx_slam_14
+  - first:
+      213: 376500319461743183
+    second: fx_slam_15
+  - first:
+      213: 4636244272273391090
+    second: fx_slam_16
+  - first:
+      213: -192938278148213023
+    second: fx_slam_17
+  - first:
+      213: -3370541754506704686
+    second: fx_slam_18
+  - first:
+      213: -6024557368930596671
+    second: fx_slam_19
+  - first:
+      213: 7345454332667743412
+    second: fx_slam_20
+  - first:
+      213: -8638497358976399586
+    second: fx_slam_21
+  - first:
+      213: -3606039227057417362
+    second: fx_slam_22
+  - first:
+      213: 762049880387368485
+    second: fx_slam_23
+  - first:
+      213: 4790302169869767582
+    second: fx_slam_24
+  - first:
+      213: -3658361014436104942
+    second: fx_slam_25
+  - first:
+      213: 2641879686654308046
+    second: fx_slam_26
+  - first:
+      213: -5552248182988404781
+    second: fx_slam_27
+  - first:
+      213: -8990102637326879065
+    second: fx_slam_28
+  - first:
+      213: -2001581227316941956
+    second: fx_slam_29
+  - first:
+      213: 398450453883229482
+    second: fx_slam_30
+  - first:
+      213: 3433452370843631181
+    second: fx_slam_31
+  - first:
+      213: 5654423549672315302
+    second: fx_slam_32
+  - first:
+      213: -7086339753906099161
+    second: fx_slam_33
+  - first:
+      213: 1318368087016782008
+    second: fx_slam_34
+  - first:
+      213: -442315118323205996
+    second: fx_slam_35
+  - first:
+      213: 3144679744175144004
+    second: fx_slam_36
+  - first:
+      213: 8040268408554747107
+    second: fx_slam_37
+  - first:
+      213: -1196868508821678106
+    second: fx_slam_38
+  - first:
+      213: 6499032232383933103
+    second: fx_slam_39
+  - first:
+      213: 2440326431876520638
+    second: fx_slam_40
+  - first:
+      213: 3483583451341444287
+    second: fx_slam_41
+  - first:
+      213: 3082652621699591145
+    second: fx_slam_42
+  - first:
+      213: -5955420743599488935
+    second: fx_slam_43
+  - first:
+      213: 3137671045720435003
+    second: fx_slam_44
+  - first:
+      213: -1264198186697778674
+    second: fx_slam_45
+  - first:
+      213: -7077293247488684110
+    second: fx_slam_46
+  - first:
+      213: 3001411246196931515
+    second: fx_slam_47
+  - first:
+      213: 5481826896985195533
+    second: fx_slam_48
+  - first:
+      213: -875843817398339364
+    second: fx_slam_49
+  - first:
+      213: -8030389896379302104
+    second: fx_slam_50
+  - first:
+      213: -2834137033924952458
+    second: fx_slam_51
+  - first:
+      213: 8164222765316552103
+    second: fx_slam_52
+  - first:
+      213: -7653994271045482291
+    second: fx_slam_53
+  - first:
+      213: 1010936073895308625
+    second: fx_slam_54
+  - first:
+      213: 3542158580971849855
+    second: fx_slam_55
+  - first:
+      213: -453823331536445821
+    second: fx_slam_56
+  - first:
+      213: -38812805378423128
+    second: fx_slam_57
+  - first:
+      213: 5268912751006845316
+    second: fx_slam_58
+  - first:
+      213: 2009130861529856444
+    second: fx_slam_59
+  - first:
+      213: 1972704516302090251
+    second: fx_slam_60
+  - first:
+      213: -5694835034246022741
+    second: fx_slam_61
+  - first:
+      213: 2966807249856324777
+    second: fx_slam_62
+  - first:
+      213: -207206421919900689
+    second: fx_slam_63
+  - first:
+      213: -3538403111274166624
+    second: fx_slam_64
+  - first:
+      213: 3798213152167869788
+    second: fx_slam_65
+  - first:
+      213: 3437675506020360486
+    second: fx_slam_66
+  - first:
+      213: -1818617374458832324
+    second: fx_slam_67
+  - first:
+      213: 5232477034864173190
+    second: fx_slam_68
+  - first:
+      213: 696485754856607317
+    second: fx_slam_69
+  - first:
+      213: 6162284394831880107
+    second: fx_slam_70
+  - first:
+      213: -3559286158599913528
+    second: fx_slam_71
+  - first:
+      213: -2887393305629176680
+    second: fx_slam_72
+  - first:
+      213: -3876571590392816796
+    second: fx_slam_73
+  - first:
+      213: 2400787519591305477
+    second: fx_slam_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_slam_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 104
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5570eabc1a2630f20800000000000000
+      internalID: 3387659791759181653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_1
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 44
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39e9960e641134a0800000000000000
+      internalID: -6615483914840839875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_2
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 37
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2d85ad2836f9a70800000000000000
+      internalID: 8835890407584354987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_3
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09456257d9ac90270800000000000000
+      internalID: 8217321772738303120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 44
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2366b3e8cdfb0110800000000000000
+      internalID: 1228354362644259628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_5
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1483ebd077a4dcd40800000000000000
+      internalID: 5606218986338269249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_6
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 42
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f452b403652244440800000000000000
+      internalID: 4919094446568187215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_7
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 39
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d9f64e1eb6a9e60800000000000000
+      internalID: 7969801108529847674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_8
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196ed390f1e5534b0800000000000000
+      internalID: -5461355485724809583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_9
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc3b3f286c833720800000000000000
+      internalID: 2824755770388331739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_10
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 46
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06448740e1b3f720800000000000000
+      internalID: 2878840163650520591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_11
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 44
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce033c13d4820e30800000000000000
+      internalID: 4468279822551027403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_12
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e7cbb5da67327d0800000000000000
+      internalID: -2944379244429672873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_13
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 51
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584a34e1d1467d730800000000000000
+      internalID: 4023794868303406213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_14
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4d63fd1fd6ae560800000000000000
+      internalID: 7343803027980473585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_15
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 55
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a9657bb09993500800000000000000
+      internalID: 376500319461743183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_16
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 5
+        width: 81
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd7bcc0a9f375040800000000000000
+      internalID: 4636244272273391090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_17
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 7
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6766388ab825df0800000000000000
+      internalID: -192938278148213023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_18
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d88106d12e6931d0800000000000000
+      internalID: -3370541754506704686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_19
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 38
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c80eef0ef8746ca0800000000000000
+      internalID: -6024557368930596671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_20
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 33
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcc3843ccb40f560800000000000000
+      internalID: 7345454332667743412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_21
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 43
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17cf05bb64ed1880800000000000000
+      internalID: -8638497358976399586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_22
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 38
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e635e19bd66c4fdc0800000000000000
+      internalID: -3606039227057417362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_23
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5263e952458539a00800000000000000
+      internalID: 762049880387368485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_24
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 40
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93ded181729a7240800000000000000
+      internalID: 4790302169869767582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_25
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 40
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215f56a4a04ea3dc0800000000000000
+      internalID: -3658361014436104942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_26
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 46
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecea956e397d9a420800000000000000
+      internalID: 2641879686654308046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_27
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 6
+        width: 79
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d70b24d1b372f2b0800000000000000
+      internalID: -5552248182988404781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_28
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 44
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a634df684dbc3380800000000000000
+      internalID: -8990102637326879065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_29
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 41
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7beea48a74f834e0800000000000000
+      internalID: -2001581227316941956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_30
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 8
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a259d44a394978500800000000000000
+      internalID: 398450453883229482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_31
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 40
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e7b557db216af20800000000000000
+      internalID: 3433452370843631181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_32
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a952df824c887e40800000000000000
+      internalID: 5654423549672315302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_33
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 43
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ca2b2f98348ad90800000000000000
+      internalID: -7086339753906099161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_34
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 3
+        width: 87
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8b8d54ac8cb4210800000000000000
+      internalID: 1318368087016782008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_35
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 8
+        width: 101
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4987f8d4eb49cd9f0800000000000000
+      internalID: -442315118323205996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_36
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 8
+        width: 87
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cfcebe09524ab20800000000000000
+      internalID: 3144679744175144004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_37
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e473b6b485c49f60800000000000000
+      internalID: 8040268408554747107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_38
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 7
+        width: 89
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e715d8be6ed36fe0800000000000000
+      internalID: -1196868508821678106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_39
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaee0bc163313a50800000000000000
+      internalID: 6499032232383933103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_40
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba1ffbd5f7cdd120800000000000000
+      internalID: 2440326431876520638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_41
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 7
+        width: 87
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4d2a231bc285030800000000000000
+      internalID: 3483583451341444287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_42
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eba4521a38c7ca20800000000000000
+      internalID: 3082652621699591145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_43
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 8
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95082c903681a5da0800000000000000
+      internalID: -5955420743599488935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_44
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39e136213f3b8b20800000000000000
+      internalID: 3137671045720435003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_45
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 32
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a9f2c727aa47ee0800000000000000
+      internalID: -1264198186697778674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_46
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 6
+        width: 75
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf8a2cd94768cd90800000000000000
+      internalID: -7077293247488684110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_47
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb3e6250a727a920800000000000000
+      internalID: 3001411246196931515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_48
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 30
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d040cf2d48c531c40800000000000000
+      internalID: 5481826896985195533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_49
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 7
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8ff3140b068d3f0800000000000000
+      internalID: -875843817398339364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_50
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 7
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ffc62afe25e8090800000000000000
+      internalID: -8030389896379302104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_51
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 9
+        width: 65
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ebf10326f1ba8d0800000000000000
+      internalID: -2834137033924952458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_52
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 20
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b9d169552d4170800000000000000
+      internalID: 8164222765316552103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_53
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 14
+        width: 51
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8857953cc87c590800000000000000
+      internalID: -7653994271045482291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_54
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 20
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d6827c001970e00800000000000000
+      internalID: 1010936073895308625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_55
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 14
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78cde45676482130800000000000000
+      internalID: 3542158580971849855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_56
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 14
+        width: 267
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e5cfc9512b3b9f0800000000000000
+      internalID: -453823331536445821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_57
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 8
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6ceaa85fb167ff0800000000000000
+      internalID: -38812805378423128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_58
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 8
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4890a4c2b30fe1940800000000000000
+      internalID: 5268912751006845316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_59
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 12
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9f2ccafddd1eb10800000000000000
+      internalID: 2009130861529856444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_60
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00bef44e44706b10800000000000000
+      internalID: 1972704516302090251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_61
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 11
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9f05975b1e7f0b0800000000000000
+      internalID: -5694835034246022741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_62
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a46db499773c2920800000000000000
+      internalID: 2966807249856324777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_63
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 8
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febd84a6bdadf1df0800000000000000
+      internalID: -207206421919900689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_64
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 18
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6cd581e1115eec0800000000000000
+      internalID: -3538403111274166624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_65
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 8
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dbe24fcb6f5b430800000000000000
+      internalID: 3798213152167869788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_66
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 20
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621a76db8a315bf20800000000000000
+      internalID: 3437675506020360486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_67
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a17052229f2c6e0800000000000000
+      internalID: -1818617374458832324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_68
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680e77ee32e7d9840800000000000000
+      internalID: 5232477034864173190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_69
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e09599a1a6aa900800000000000000
+      internalID: 696485754856607317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_70
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 20
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf13e60205d48550800000000000000
+      internalID: 6162284394831880107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_71
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 13
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfffaeb810ea9ec0800000000000000
+      internalID: -3559286158599913528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_72
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 15
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cc12b261bede7d0800000000000000
+      internalID: -2887393305629176680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_73
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 15
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bd3407da6a33ac0800000000000000
+      internalID: -3876571590392816796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_slam_74
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 17
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5015e66778f415120800000000000000
+      internalID: 2400787519591305477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_slam_0: 3387659791759181653
+      fx_slam_1: -6615483914840839875
+      fx_slam_10: 2878840163650520591
+      fx_slam_11: 4468279822551027403
+      fx_slam_12: -2944379244429672873
+      fx_slam_13: 4023794868303406213
+      fx_slam_14: 7343803027980473585
+      fx_slam_15: 376500319461743183
+      fx_slam_16: 4636244272273391090
+      fx_slam_17: -192938278148213023
+      fx_slam_18: -3370541754506704686
+      fx_slam_19: -6024557368930596671
+      fx_slam_2: 8835890407584354987
+      fx_slam_20: 7345454332667743412
+      fx_slam_21: -8638497358976399586
+      fx_slam_22: -3606039227057417362
+      fx_slam_23: 762049880387368485
+      fx_slam_24: 4790302169869767582
+      fx_slam_25: -3658361014436104942
+      fx_slam_26: 2641879686654308046
+      fx_slam_27: -5552248182988404781
+      fx_slam_28: -8990102637326879065
+      fx_slam_29: -2001581227316941956
+      fx_slam_3: 8217321772738303120
+      fx_slam_30: 398450453883229482
+      fx_slam_31: 3433452370843631181
+      fx_slam_32: 5654423549672315302
+      fx_slam_33: -7086339753906099161
+      fx_slam_34: 1318368087016782008
+      fx_slam_35: -442315118323205996
+      fx_slam_36: 3144679744175144004
+      fx_slam_37: 8040268408554747107
+      fx_slam_38: -1196868508821678106
+      fx_slam_39: 6499032232383933103
+      fx_slam_4: 1228354362644259628
+      fx_slam_40: 2440326431876520638
+      fx_slam_41: 3483583451341444287
+      fx_slam_42: 3082652621699591145
+      fx_slam_43: -5955420743599488935
+      fx_slam_44: 3137671045720435003
+      fx_slam_45: -1264198186697778674
+      fx_slam_46: -7077293247488684110
+      fx_slam_47: 3001411246196931515
+      fx_slam_48: 5481826896985195533
+      fx_slam_49: -875843817398339364
+      fx_slam_5: 5606218986338269249
+      fx_slam_50: -8030389896379302104
+      fx_slam_51: -2834137033924952458
+      fx_slam_52: 8164222765316552103
+      fx_slam_53: -7653994271045482291
+      fx_slam_54: 1010936073895308625
+      fx_slam_55: 3542158580971849855
+      fx_slam_56: -453823331536445821
+      fx_slam_57: -38812805378423128
+      fx_slam_58: 5268912751006845316
+      fx_slam_59: 2009130861529856444
+      fx_slam_6: 4919094446568187215
+      fx_slam_60: 1972704516302090251
+      fx_slam_61: -5694835034246022741
+      fx_slam_62: 2966807249856324777
+      fx_slam_63: -207206421919900689
+      fx_slam_64: -3538403111274166624
+      fx_slam_65: 3798213152167869788
+      fx_slam_66: 3437675506020360486
+      fx_slam_67: -1818617374458832324
+      fx_slam_68: 5232477034864173190
+      fx_slam_69: 696485754856607317
+      fx_slam_7: 7969801108529847674
+      fx_slam_70: 6162284394831880107
+      fx_slam_71: -3559286158599913528
+      fx_slam_72: -2887393305629176680
+      fx_slam_73: -3876571590392816796
+      fx_slam_74: 2400787519591305477
+      fx_slam_8: -5461355485724809583
+      fx_slam_9: 2824755770388331739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

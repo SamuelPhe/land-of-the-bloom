@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 2e8393afa91476648955b645b2cd6dc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1678778730329318869
+    second: bg_village_siang_4_0
+  - first:
+      213: -7500360151787392366
+    second: bg_village_siang_4_1
+  - first:
+      213: -9146846346221019972
+    second: bg_village_siang_4_2
+  - first:
+      213: 6889624756614555026
+    second: bg_village_siang_4_3
+  - first:
+      213: -3995993986984638780
+    second: bg_village_siang_4_4
+  - first:
+      213: -1538887174875889543
+    second: bg_village_siang_4_5
+  - first:
+      213: -7470215042788425095
+    second: bg_village_siang_4_6
+  - first:
+      213: 5500155624796049300
+    second: bg_village_siang_4_7
+  - first:
+      213: 4127672304735278609
+    second: bg_village_siang_4_8
+  - first:
+      213: 1319814760829539258
+    second: bg_village_siang_4_9
+  - first:
+      213: 3612512309171406707
+    second: bg_village_siang_4_10
+  - first:
+      213: 5531631353871695057
+    second: bg_village_siang_4_11
+  - first:
+      213: 8988961171283750830
+    second: bg_village_siang_4_12
+  - first:
+      213: -2222484697154567927
+    second: bg_village_siang_4_13
+  - first:
+      213: 2038302614896429577
+    second: bg_village_siang_4_14
+  - first:
+      213: -2928456063297593215
+    second: bg_village_siang_4_15
+  - first:
+      213: 5996849771565111243
+    second: bg_village_siang_4_16
+  - first:
+      213: 4664123943448508411
+    second: bg_village_siang_4_17
+  - first:
+      213: -1215635812627453857
+    second: bg_village_siang_4_18
+  - first:
+      213: -6819289498680014964
+    second: bg_village_siang_4_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_village_siang_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 205
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a5d3aa3a7c3b8e0800000000000000
+      internalID: -1678778730329318869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 135
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292b7393e2e59e790800000000000000
+      internalID: -7500360151787392366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 135
+        width: 255
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc9a6ec5bfdf0180800000000000000
+      internalID: -9146846346221019972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 137
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2956fbd963ddc9f50800000000000000
+      internalID: 6889624756614555026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 135
+        width: 191
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c60f29f3a06b88c0800000000000000
+      internalID: -3995993986984638780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_5
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 135
+        width: 126
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9704e109446c4aae0800000000000000
+      internalID: -1538887174875889543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 135
+        width: 65
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97201da5ff6745890800000000000000
+      internalID: -7470215042788425095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_7
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc551566a745c40800000000000000
+      internalID: 5500155624796049300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 137
+        width: 92
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116d6f08710784930800000000000000
+      internalID: 4127672304735278609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_9
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 135
+        width: 291
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3df84488ce05210800000000000000
+      internalID: 1319814760829539258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_10
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 137
+        width: 118
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37743e62ec8322230800000000000000
+      internalID: 3612512309171406707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_11
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 135
+        width: 234
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc7fe3986d44cc40800000000000000
+      internalID: 5531631353871695057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_12
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafa52a4f843fbc70800000000000000
+      internalID: 8988961171283750830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_13
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 135
+        width: 125
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9014c5371f52821e0800000000000000
+      internalID: -2222484697154567927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_14
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 135
+        width: 152
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ac6a9cd61894c10800000000000000
+      internalID: 2038302614896429577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_15
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 135
+        width: 262
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180eeced9b80c57d0800000000000000
+      internalID: -2928456063297593215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_16
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 135
+        width: 229
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc755853817193350800000000000000
+      internalID: 5996849771565111243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_17
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 135
+        width: 233
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf774a5d30c4ab040800000000000000
+      internalID: 4664123943448508411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_18
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 135
+        width: 134
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58e81c4ba1312fe0800000000000000
+      internalID: -1215635812627453857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_siang_4_19
+      rect:
+        serializedVersion: 2
+        x: 2729
+        y: 135
+        width: 511
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8740a2c4540d51a0800000000000000
+      internalID: -6819289498680014964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_village_siang_4_0: -1678778730329318869
+      bg_village_siang_4_1: -7500360151787392366
+      bg_village_siang_4_10: 3612512309171406707
+      bg_village_siang_4_11: 5531631353871695057
+      bg_village_siang_4_12: 8988961171283750830
+      bg_village_siang_4_13: -2222484697154567927
+      bg_village_siang_4_14: 2038302614896429577
+      bg_village_siang_4_15: -2928456063297593215
+      bg_village_siang_4_16: 5996849771565111243
+      bg_village_siang_4_17: 4664123943448508411
+      bg_village_siang_4_18: -1215635812627453857
+      bg_village_siang_4_19: -6819289498680014964
+      bg_village_siang_4_2: -9146846346221019972
+      bg_village_siang_4_3: 6889624756614555026
+      bg_village_siang_4_4: -3995993986984638780
+      bg_village_siang_4_5: -1538887174875889543
+      bg_village_siang_4_6: -7470215042788425095
+      bg_village_siang_4_7: 5500155624796049300
+      bg_village_siang_4_8: 4127672304735278609
+      bg_village_siang_4_9: 1319814760829539258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

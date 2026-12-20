@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 36741c044e2f40a46be4987aff28a1fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9012285423758494993
+    second: fx_shspikes_0
+  - first:
+      213: 7560650512617777308
+    second: fx_shspikes_1
+  - first:
+      213: 8659910447861347747
+    second: fx_shspikes_2
+  - first:
+      213: 3698957703000610983
+    second: fx_shspikes_3
+  - first:
+      213: 5299653302724301793
+    second: fx_shspikes_4
+  - first:
+      213: -675818565300091821
+    second: fx_shspikes_5
+  - first:
+      213: 8852344730133452526
+    second: fx_shspikes_6
+  - first:
+      213: -4876484076406235374
+    second: fx_shspikes_7
+  - first:
+      213: 6194315313445855644
+    second: fx_shspikes_8
+  - first:
+      213: -7939912943553305265
+    second: fx_shspikes_9
+  - first:
+      213: 8502728461017214411
+    second: fx_shspikes_10
+  - first:
+      213: -9132858074994950848
+    second: fx_shspikes_11
+  - first:
+      213: -1268146384366847708
+    second: fx_shspikes_12
+  - first:
+      213: -7889533369422051786
+    second: fx_shspikes_13
+  - first:
+      213: -5109492502369499880
+    second: fx_shspikes_14
+  - first:
+      213: -4001651797218151509
+    second: fx_shspikes_15
+  - first:
+      213: -4016314238602108491
+    second: fx_shspikes_16
+  - first:
+      213: -2610073368658671548
+    second: fx_shspikes_17
+  - first:
+      213: 5874624190063990827
+    second: fx_shspikes_18
+  - first:
+      213: -3017780037317755271
+    second: fx_shspikes_19
+  - first:
+      213: -3518832889343038423
+    second: fx_shspikes_20
+  - first:
+      213: 8753163074904510095
+    second: fx_shspikes_21
+  - first:
+      213: -1365826829768381274
+    second: fx_shspikes_22
+  - first:
+      213: 3052708778144160030
+    second: fx_shspikes_23
+  - first:
+      213: -5964319975330459123
+    second: fx_shspikes_24
+  - first:
+      213: 3611189423535455706
+    second: fx_shspikes_25
+  - first:
+      213: -314997580684339993
+    second: fx_shspikes_26
+  - first:
+      213: -8909963556023366930
+    second: fx_shspikes_27
+  - first:
+      213: 3988033502721413492
+    second: fx_shspikes_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_shspikes_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2b17ef72eede280800000000000000
+      internalID: -9012285423758494993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_1
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 0
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98257b4593dce860800000000000000
+      internalID: 7560650512617777308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_2
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1
+        width: 113
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5387f8bae2e2870800000000000000
+      internalID: 8659910447861347747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_3
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1
+        width: 116
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8db86de66555330800000000000000
+      internalID: 3698957703000610983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_4
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1
+        width: 119
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e39b9d99962c8940800000000000000
+      internalID: 5299653302724301793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_5
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3548ca278920f96f0800000000000000
+      internalID: -675818565300091821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_6
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6d7ec51a8d9da70800000000000000
+      internalID: 8852344730133452526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_7
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 1
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f15f8b19f335cb0800000000000000
+      internalID: -4876484076406235374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_8
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 1
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91e3bc65f0a6f550800000000000000
+      internalID: 6194315313445855644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_9
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45aafbce33cfc190800000000000000
+      internalID: -7939912943553305265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_10
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 1
+        width: 121
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcde8846c72cff570800000000000000
+      internalID: 8502728461017214411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_11
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d3edff7f1914180800000000000000
+      internalID: -9132858074994950848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_12
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4293e941593a66ee0800000000000000
+      internalID: -1268146384366847708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_13
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1
+        width: 112
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6360208733fb28290800000000000000
+      internalID: -7889533369422051786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_14
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 15
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8158ebde3af6719b0800000000000000
+      internalID: -5109492502369499880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_15
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 1
+        width: 69
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3320064e64778c0800000000000000
+      internalID: -4001651797218151509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_16
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b127c5ba7f2348c0800000000000000
+      internalID: -4016314238602108491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_17
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 4
+        width: 167
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4488467991827cbd0800000000000000
+      internalID: -2610073368658671548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_18
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 7
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b285ea5639bd68150800000000000000
+      internalID: 5874624190063990827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_19
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 4
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ef8618b01be16d0800000000000000
+      internalID: -3017780037317755271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_20
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 7
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c2fb671289a2fc0800000000000000
+      internalID: -3518832889343038423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_21
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 4
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ecfbcb07b797970800000000000000
+      internalID: 8753163074904510095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_22
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 4
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac25fa1cbb9b0de0800000000000000
+      internalID: -1365826829768381274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_23
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 2
+        width: 51
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19dff3b5766d5a20800000000000000
+      internalID: 3052708778144160030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_24
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 7
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0259af259a7a3da0800000000000000
+      internalID: -5964319975330459123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_25
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 2
+        width: 47
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add7a76d5a58d1230800000000000000
+      internalID: 3611189423535455706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_26
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 2
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4d33a8e57e0abf0800000000000000
+      internalID: -314997580684339993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_27
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 2
+        width: 60
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea0d815a53795480800000000000000
+      internalID: -8909963556023366930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shspikes_28
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1
+        width: 303
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471111a5757585730800000000000000
+      internalID: 3988033502721413492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_shspikes_0: -9012285423758494993
+      fx_shspikes_1: 7560650512617777308
+      fx_shspikes_10: 8502728461017214411
+      fx_shspikes_11: -9132858074994950848
+      fx_shspikes_12: -1268146384366847708
+      fx_shspikes_13: -7889533369422051786
+      fx_shspikes_14: -5109492502369499880
+      fx_shspikes_15: -4001651797218151509
+      fx_shspikes_16: -4016314238602108491
+      fx_shspikes_17: -2610073368658671548
+      fx_shspikes_18: 5874624190063990827
+      fx_shspikes_19: -3017780037317755271
+      fx_shspikes_2: 8659910447861347747
+      fx_shspikes_20: -3518832889343038423
+      fx_shspikes_21: 8753163074904510095
+      fx_shspikes_22: -1365826829768381274
+      fx_shspikes_23: 3052708778144160030
+      fx_shspikes_24: -5964319975330459123
+      fx_shspikes_25: 3611189423535455706
+      fx_shspikes_26: -314997580684339993
+      fx_shspikes_27: -8909963556023366930
+      fx_shspikes_28: 3988033502721413492
+      fx_shspikes_3: 3698957703000610983
+      fx_shspikes_4: 5299653302724301793
+      fx_shspikes_5: -675818565300091821
+      fx_shspikes_6: 8852344730133452526
+      fx_shspikes_7: -4876484076406235374
+      fx_shspikes_8: 6194315313445855644
+      fx_shspikes_9: -7939912943553305265
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

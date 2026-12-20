@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: a87a8afde9b5d5449888d62df8ce4920
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7891016346931252599
+    second: fx_boom_0
+  - first:
+      213: -8454465809563273126
+    second: fx_boom_1
+  - first:
+      213: -7102473345131800266
+    second: fx_boom_2
+  - first:
+      213: -3953439151082855288
+    second: fx_boom_3
+  - first:
+      213: 4776506772165498178
+    second: fx_boom_4
+  - first:
+      213: 1828603495336049761
+    second: fx_boom_5
+  - first:
+      213: 7161859868678739978
+    second: fx_boom_6
+  - first:
+      213: -1166911673181474235
+    second: fx_boom_7
+  - first:
+      213: -5027232922237791700
+    second: fx_boom_8
+  - first:
+      213: -4808073415342254273
+    second: fx_boom_9
+  - first:
+      213: -1595732905844561736
+    second: fx_boom_10
+  - first:
+      213: -7833744258916339353
+    second: fx_boom_11
+  - first:
+      213: -7742814509169451284
+    second: fx_boom_12
+  - first:
+      213: -5680782211759488217
+    second: fx_boom_13
+  - first:
+      213: -7212608417244981713
+    second: fx_boom_14
+  - first:
+      213: -7650457608718694601
+    second: fx_boom_15
+  - first:
+      213: 4198568657879043434
+    second: fx_boom_16
+  - first:
+      213: 74492172670754330
+    second: fx_boom_17
+  - first:
+      213: 3330962694257795870
+    second: fx_boom_18
+  - first:
+      213: -6966318567776335965
+    second: fx_boom_19
+  - first:
+      213: 7488193112197960706
+    second: fx_boom_20
+  - first:
+      213: -5655922625053155252
+    second: fx_boom_21
+  - first:
+      213: 6977012615480421324
+    second: fx_boom_22
+  - first:
+      213: -338397796951961519
+    second: fx_boom_23
+  - first:
+      213: -280394626652323098
+    second: fx_boom_24
+  - first:
+      213: -311378138297608234
+    second: fx_boom_25
+  - first:
+      213: -7781124147703822524
+    second: fx_boom_26
+  - first:
+      213: 5281521944269845164
+    second: fx_boom_27
+  - first:
+      213: -3851660295037469108
+    second: fx_boom_28
+  - first:
+      213: 2237519794964767432
+    second: fx_boom_29
+  - first:
+      213: 6838585083592822901
+    second: fx_boom_30
+  - first:
+      213: -3303710567267741626
+    second: fx_boom_31
+  - first:
+      213: -3905310142779308891
+    second: fx_boom_32
+  - first:
+      213: -3418304203363402902
+    second: fx_boom_33
+  - first:
+      213: 130617967959185041
+    second: fx_boom_34
+  - first:
+      213: 5413569960867671291
+    second: fx_boom_35
+  - first:
+      213: -1444558525809797289
+    second: fx_boom_36
+  - first:
+      213: 4895832487160839231
+    second: fx_boom_37
+  - first:
+      213: 4301505490363165583
+    second: fx_boom_38
+  - first:
+      213: 6872119231263148373
+    second: fx_boom_39
+  - first:
+      213: -6118189275447071777
+    second: fx_boom_40
+  - first:
+      213: -5865509478383198750
+    second: fx_boom_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_boom_0
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d43a32f85828d60800000000000000
+      internalID: 7891016346931252599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 52
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58bb4fc324bbaa80800000000000000
+      internalID: -8454465809563273126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_2
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 47
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6391db48f12fe6d90800000000000000
+      internalID: -7102473345131800266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 19
+        width: 65
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884a59ec9009229c0800000000000000
+      internalID: -3953439151082855288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_4
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 18
+        width: 67
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2451c2e2a9f894240800000000000000
+      internalID: 4776506772165498178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_5
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 33
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cfa8ec031806910800000000000000
+      internalID: 1828603495336049761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 34
+        width: 53
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08d8bbfa99046360800000000000000
+      internalID: 7161859868678739978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_7
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 2
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542f2cb040c4ecfe0800000000000000
+      internalID: -1166911673181474235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_8
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 40
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c221edaea4eab3ab0800000000000000
+      internalID: -5027232922237791700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_9
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 42
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f379688f3ba464db0800000000000000
+      internalID: -4808073415342254273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_10
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 4
+        width: 74
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8abbe6061dad9e0800000000000000
+      internalID: -1595732905844561736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_11
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 8
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761390af913f84390800000000000000
+      internalID: -7833744258916339353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_12
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 10
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceed6332a3ffb8490800000000000000
+      internalID: -7742814509169451284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_13
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 43
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723c7bd2daec921b0800000000000000
+      internalID: -5680782211759488217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_14
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 40
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26de1acbdaa7eb90800000000000000
+      internalID: -7212608417244981713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_15
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 15
+        width: 63
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7374327b65d14d590800000000000000
+      internalID: -7650457608718694601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_16
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 37
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d08f903ff444a30800000000000000
+      internalID: 4198568657879043434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_17
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 3
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e56928c36a80100800000000000000
+      internalID: 74492172670754330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_18
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 38
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1360571ce4f93e20800000000000000
+      internalID: 3330962694257795870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 5
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7cb77fb2aa25f90800000000000000
+      internalID: -6966318567776335965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_20
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204161e16f76be760800000000000000
+      internalID: 7488193112197960706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40ac90c6502281b0800000000000000
+      internalID: -5655922625053155252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_22
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 46
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb212b020453d060800000000000000
+      internalID: 6977012615480421324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_23
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 0
+        width: 54
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15057ef1ff4cd4bf0800000000000000
+      internalID: -338397796951961519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_24
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c5799296db1cf0800000000000000
+      internalID: -280394626652323098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_25
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 0
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7d2f3ab33cdabf0800000000000000
+      internalID: -311378138297608234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_26
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44746e650d4e30490800000000000000
+      internalID: -7781124147703822524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_27
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 0
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca272a1c93cbb4940800000000000000
+      internalID: 5281521944269845164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_28
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 5
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4eb0de5e572c8ac0800000000000000
+      internalID: -3851660295037469108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_29
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2a7cc06644d0f10800000000000000
+      internalID: 2237519794964767432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_30
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570d5d1b6e887ee50800000000000000
+      internalID: 6838585083592822901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6405d4d2ebcd622d0800000000000000
+      internalID: -3303710567267741626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_32
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4c8e9cd1d8dc9c0800000000000000
+      internalID: -3905310142779308891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_33
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bbc40207ebf80d0800000000000000
+      internalID: -3418304203363402902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 0
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1969d7d895c00d100800000000000000
+      internalID: 130617967959185041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_35
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc2e34723dd02b40800000000000000
+      internalID: 5413569960867671291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_36
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 0
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75758d3aca5e3fbe0800000000000000
+      internalID: -1444558525809797289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_37
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cf90535bd71f340800000000000000
+      internalID: 4895832487160839231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_38
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b2d70047402bb30800000000000000
+      internalID: 4301505490363165583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_39
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 0
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5590291e70cae5f50800000000000000
+      internalID: 6872119231263148373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_40
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 0
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb6f500543d71ba0800000000000000
+      internalID: -6118189275447071777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_boom_41
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed584ac436899ea0800000000000000
+      internalID: -5865509478383198750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_boom_0: 7891016346931252599
+      fx_boom_1: -8454465809563273126
+      fx_boom_10: -1595732905844561736
+      fx_boom_11: -7833744258916339353
+      fx_boom_12: -7742814509169451284
+      fx_boom_13: -5680782211759488217
+      fx_boom_14: -7212608417244981713
+      fx_boom_15: -7650457608718694601
+      fx_boom_16: 4198568657879043434
+      fx_boom_17: 74492172670754330
+      fx_boom_18: 3330962694257795870
+      fx_boom_19: -6966318567776335965
+      fx_boom_2: -7102473345131800266
+      fx_boom_20: 7488193112197960706
+      fx_boom_21: -5655922625053155252
+      fx_boom_22: 6977012615480421324
+      fx_boom_23: -338397796951961519
+      fx_boom_24: -280394626652323098
+      fx_boom_25: -311378138297608234
+      fx_boom_26: -7781124147703822524
+      fx_boom_27: 5281521944269845164
+      fx_boom_28: -3851660295037469108
+      fx_boom_29: 2237519794964767432
+      fx_boom_3: -3953439151082855288
+      fx_boom_30: 6838585083592822901
+      fx_boom_31: -3303710567267741626
+      fx_boom_32: -3905310142779308891
+      fx_boom_33: -3418304203363402902
+      fx_boom_34: 130617967959185041
+      fx_boom_35: 5413569960867671291
+      fx_boom_36: -1444558525809797289
+      fx_boom_37: 4895832487160839231
+      fx_boom_38: 4301505490363165583
+      fx_boom_39: 6872119231263148373
+      fx_boom_4: 4776506772165498178
+      fx_boom_40: -6118189275447071777
+      fx_boom_41: -5865509478383198750
+      fx_boom_5: 1828603495336049761
+      fx_boom_6: 7161859868678739978
+      fx_boom_7: -1166911673181474235
+      fx_boom_8: -5027232922237791700
+      fx_boom_9: -4808073415342254273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

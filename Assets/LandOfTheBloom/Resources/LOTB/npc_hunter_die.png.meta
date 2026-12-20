@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 11d62fe85a301684c8b32f515363972a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8759184628141891901
+    second: npc_hunter_die_0
+  - first:
+      213: -97214232490971362
+    second: npc_hunter_die_1
+  - first:
+      213: -1003766935316774988
+    second: npc_hunter_die_2
+  - first:
+      213: 2046187142748173638
+    second: npc_hunter_die_3
+  - first:
+      213: 7619344180441587940
+    second: npc_hunter_die_4
+  - first:
+      213: -3406936380898731917
+    second: npc_hunter_die_5
+  - first:
+      213: -2644180774737792329
+    second: npc_hunter_die_6
+  - first:
+      213: 5862843915991593242
+    second: npc_hunter_die_7
+  - first:
+      213: -2417888834091514160
+    second: npc_hunter_die_8
+  - first:
+      213: -2193199095771212091
+    second: npc_hunter_die_9
+  - first:
+      213: -4349940184686354903
+    second: npc_hunter_die_10
+  - first:
+      213: 8578413304946532772
+    second: npc_hunter_die_11
+  - first:
+      213: 3645931922477106933
+    second: npc_hunter_die_12
+  - first:
+      213: 7758522143950397512
+    second: npc_hunter_die_13
+  - first:
+      213: -7167268753903447244
+    second: npc_hunter_die_14
+  - first:
+      213: -8963072350992506077
+    second: npc_hunter_die_15
+  - first:
+      213: -5355081185674630097
+    second: npc_hunter_die_16
+  - first:
+      213: 5215397380534422115
+    second: npc_hunter_die_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: npc_hunter_die_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 11
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31a57ad200ee8970800000000000000
+      internalID: 8759184628141891901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 11
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f634dab20a6aef0800000000000000
+      internalID: -97214232490971362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_2
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 11
+        width: 48
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf392f5a47e112f0800000000000000
+      internalID: -1003766935316774988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_3
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 11
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645f97b7d54856c10800000000000000
+      internalID: 2046187142748173638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_4
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 12
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e029a0c9295db960800000000000000
+      internalID: 7619344180441587940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_5
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 29
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3781d2c896128b0d0800000000000000
+      internalID: -3406936380898731917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_6
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 10
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b236d7489bfd4bd0800000000000000
+      internalID: -2644180774737792329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_7
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 11
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a113d3a9a710d5150800000000000000
+      internalID: 5862843915991593242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_8
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 11
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d687997aeee17ed0800000000000000
+      internalID: -2417888834091514160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_9
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 11
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c659deda013091e0800000000000000
+      internalID: -2193199095771212091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_10
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 11
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e9291f278e1a3c0800000000000000
+      internalID: -4349940184686354903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_11
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 11
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1a2d15375ac0770800000000000000
+      internalID: 8578413304946532772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_12
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 11
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6418a34c3f89230800000000000000
+      internalID: 3645931922477106933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_13
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 11
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8406a2498cecbab60800000000000000
+      internalID: 7758522143950397512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_14
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 11
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43314d9ca0fb88c90800000000000000
+      internalID: -7167268753903447244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_15
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 11
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32367f66f25cc9380800000000000000
+      internalID: -8963072350992506077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_16
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 11
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c6c78b80eeea5b0800000000000000
+      internalID: -5355081185674630097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_hunter_die_17
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 16
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ac1450940d06840800000000000000
+      internalID: 5215397380534422115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      npc_hunter_die_0: 8759184628141891901
+      npc_hunter_die_1: -97214232490971362
+      npc_hunter_die_10: -4349940184686354903
+      npc_hunter_die_11: 8578413304946532772
+      npc_hunter_die_12: 3645931922477106933
+      npc_hunter_die_13: 7758522143950397512
+      npc_hunter_die_14: -7167268753903447244
+      npc_hunter_die_15: -8963072350992506077
+      npc_hunter_die_16: -5355081185674630097
+      npc_hunter_die_17: 5215397380534422115
+      npc_hunter_die_2: -1003766935316774988
+      npc_hunter_die_3: 2046187142748173638
+      npc_hunter_die_4: 7619344180441587940
+      npc_hunter_die_5: -3406936380898731917
+      npc_hunter_die_6: -2644180774737792329
+      npc_hunter_die_7: 5862843915991593242
+      npc_hunter_die_8: -2417888834091514160
+      npc_hunter_die_9: -2193199095771212091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

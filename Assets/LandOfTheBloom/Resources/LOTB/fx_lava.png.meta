@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 9bd39aec69d5fc040b786d8bde74db45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7488993952698752259
+    second: fx_lava_0
+  - first:
+      213: 112476286590298390
+    second: fx_lava_1
+  - first:
+      213: 8579980248511815447
+    second: fx_lava_2
+  - first:
+      213: 3718364869584863833
+    second: fx_lava_3
+  - first:
+      213: -9080713120638608621
+    second: fx_lava_4
+  - first:
+      213: -295561035758818082
+    second: fx_lava_5
+  - first:
+      213: -8489300325384399864
+    second: fx_lava_6
+  - first:
+      213: 4576485613945064256
+    second: fx_lava_7
+  - first:
+      213: 8204274433825341207
+    second: fx_lava_8
+  - first:
+      213: -4341002304817919641
+    second: fx_lava_9
+  - first:
+      213: -3676680532598570955
+    second: fx_lava_10
+  - first:
+      213: 3947663882646289545
+    second: fx_lava_11
+  - first:
+      213: 5758558363849400296
+    second: fx_lava_12
+  - first:
+      213: 3674282898101665264
+    second: fx_lava_13
+  - first:
+      213: -1126340728850848177
+    second: fx_lava_14
+  - first:
+      213: 3032262228694106955
+    second: fx_lava_15
+  - first:
+      213: -5823826982992381463
+    second: fx_lava_16
+  - first:
+      213: 7646521610700305206
+    second: fx_lava_17
+  - first:
+      213: 5847126229464793607
+    second: fx_lava_18
+  - first:
+      213: -8507548313842364890
+    second: fx_lava_19
+  - first:
+      213: 4206722503760139976
+    second: fx_lava_20
+  - first:
+      213: -788155766542518497
+    second: fx_lava_21
+  - first:
+      213: 8602992831640284694
+    second: fx_lava_22
+  - first:
+      213: 8210161735941240338
+    second: fx_lava_23
+  - first:
+      213: 5552725134866420347
+    second: fx_lava_24
+  - first:
+      213: 7013458465883798070
+    second: fx_lava_25
+  - first:
+      213: -8273717953722990963
+    second: fx_lava_26
+  - first:
+      213: -6769798082677430999
+    second: fx_lava_27
+  - first:
+      213: -3153376362873253330
+    second: fx_lava_28
+  - first:
+      213: 2147747103903706471
+    second: fx_lava_29
+  - first:
+      213: 5250871103894978750
+    second: fx_lava_30
+  - first:
+      213: 7121478993847083643
+    second: fx_lava_31
+  - first:
+      213: -5017531692721819560
+    second: fx_lava_32
+  - first:
+      213: -7490082788818214726
+    second: fx_lava_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_lava_0
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 0
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2a75cadafb11890800000000000000
+      internalID: -7488993952698752259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_1
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619aed336989f8100800000000000000
+      internalID: 112476286590298390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_2
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 0
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f1a6cc396321770800000000000000
+      internalID: 8579980248511815447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1
+        width: 56
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952c5ece5294a9330800000000000000
+      internalID: 3718364869584863833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b5b194783daf180800000000000000
+      internalID: -9080713120638608621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_5
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc262ecdc4f5ebf0800000000000000
+      internalID: -295561035758818082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_6
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 2
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804dad11552ff2a80800000000000000
+      internalID: -8489300325384399864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_7
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 3
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b81ea2b61f28f30800000000000000
+      internalID: 4576485613945064256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 32
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f7af321207bd170800000000000000
+      internalID: 8204274433825341207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_9
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 27
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7690d244769a1c3c0800000000000000
+      internalID: -4341002304817919641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_10
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 22
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5304ed5198ec9fcc0800000000000000
+      internalID: -3676680532598570955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 21
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c75c9b26be8c630800000000000000
+      internalID: 3947663882646289545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_12
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 0
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef199f52528aef40800000000000000
+      internalID: 5758558363849400296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_13
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 23
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd74a124dcadf230800000000000000
+      internalID: 3674282898101665264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_14
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 7
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f466ac0231f6e50f0800000000000000
+      internalID: -1126340728850848177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_15
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43852f6e62c41a20800000000000000
+      internalID: 3032262228694106955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_16
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 7
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e97765073c9d2fa0800000000000000
+      internalID: -5823826982992381463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_17
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 5
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633b32554e6ed1a60800000000000000
+      internalID: 7646521610700305206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7024e18835a252150800000000000000
+      internalID: 5847126229464793607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_19
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 0
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ec3fb22ed1fe980800000000000000
+      internalID: -8507548313842364890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_20
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 3
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6d34934d7416a30800000000000000
+      internalID: 4206722503760139976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_21
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 7
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17be839188ef05f0800000000000000
+      internalID: -788155766542518497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_22
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 0
+        width: 61
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ea6275668f36770800000000000000
+      internalID: 8602992831640284694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_23
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 0
+        width: 61
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216384b799a50f170800000000000000
+      internalID: 8210161735941240338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_24
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1
+        width: 61
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72981f271e3f0d40800000000000000
+      internalID: 5552725134866420347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_25
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab5f9d05fc45160800000000000000
+      internalID: 7013458465883798070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_26
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eb19c6b59dd2d80800000000000000
+      internalID: -8273717953722990963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_27
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 6
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92524e00388dc02a0800000000000000
+      internalID: -6769798082677430999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_28
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 3
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2293dfb7e4fc34d0800000000000000
+      internalID: -3153376362873253330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_29
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 6
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ded8b9c945ecd10800000000000000
+      internalID: 2147747103903706471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_30
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 9
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0060dd277ded840800000000000000
+      internalID: 5250871103894978750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_31
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7269a7e96394d260800000000000000
+      internalID: 7121478993847083643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_32
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 3
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8503d0e62852e5ab0800000000000000
+      internalID: -5017531692721819560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lava_33
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 6
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab029324361ed0890800000000000000
+      internalID: -7490082788818214726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_lava_0: -7488993952698752259
+      fx_lava_1: 112476286590298390
+      fx_lava_10: -3676680532598570955
+      fx_lava_11: 3947663882646289545
+      fx_lava_12: 5758558363849400296
+      fx_lava_13: 3674282898101665264
+      fx_lava_14: -1126340728850848177
+      fx_lava_15: 3032262228694106955
+      fx_lava_16: -5823826982992381463
+      fx_lava_17: 7646521610700305206
+      fx_lava_18: 5847126229464793607
+      fx_lava_19: -8507548313842364890
+      fx_lava_2: 8579980248511815447
+      fx_lava_20: 4206722503760139976
+      fx_lava_21: -788155766542518497
+      fx_lava_22: 8602992831640284694
+      fx_lava_23: 8210161735941240338
+      fx_lava_24: 5552725134866420347
+      fx_lava_25: 7013458465883798070
+      fx_lava_26: -8273717953722990963
+      fx_lava_27: -6769798082677430999
+      fx_lava_28: -3153376362873253330
+      fx_lava_29: 2147747103903706471
+      fx_lava_3: 3718364869584863833
+      fx_lava_30: 5250871103894978750
+      fx_lava_31: 7121478993847083643
+      fx_lava_32: -5017531692721819560
+      fx_lava_33: -7490082788818214726
+      fx_lava_4: -9080713120638608621
+      fx_lava_5: -295561035758818082
+      fx_lava_6: -8489300325384399864
+      fx_lava_7: 4576485613945064256
+      fx_lava_8: 8204274433825341207
+      fx_lava_9: -4341002304817919641
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

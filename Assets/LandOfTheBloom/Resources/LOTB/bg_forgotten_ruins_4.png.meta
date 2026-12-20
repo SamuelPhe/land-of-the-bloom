@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: ef3c5d04c9d6ef94f93c28887815b6b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2120485185880001437
+    second: bg_forgotten_ruins_4_0
+  - first:
+      213: 8123864495576677118
+    second: bg_forgotten_ruins_4_1
+  - first:
+      213: -1824346433231276936
+    second: bg_forgotten_ruins_4_2
+  - first:
+      213: -487594865690708325
+    second: bg_forgotten_ruins_4_3
+  - first:
+      213: 8310772163138963975
+    second: bg_forgotten_ruins_4_4
+  - first:
+      213: 3198585244644406197
+    second: bg_forgotten_ruins_4_5
+  - first:
+      213: 7519844139382669000
+    second: bg_forgotten_ruins_4_6
+  - first:
+      213: 1540305162070362425
+    second: bg_forgotten_ruins_4_7
+  - first:
+      213: 3516627109077937952
+    second: bg_forgotten_ruins_4_8
+  - first:
+      213: 8107608336137311855
+    second: bg_forgotten_ruins_4_9
+  - first:
+      213: -3971725086864447040
+    second: bg_forgotten_ruins_4_10
+  - first:
+      213: -7172325905829272170
+    second: bg_forgotten_ruins_4_11
+  - first:
+      213: -1467921691979472586
+    second: bg_forgotten_ruins_4_12
+  - first:
+      213: -3108326902623160460
+    second: bg_forgotten_ruins_4_13
+  - first:
+      213: -7953011779735898035
+    second: bg_forgotten_ruins_4_14
+  - first:
+      213: -4509640516704617392
+    second: bg_forgotten_ruins_4_15
+  - first:
+      213: 43038597478175297
+    second: bg_forgotten_ruins_4_16
+  - first:
+      213: 6918817469425321533
+    second: bg_forgotten_ruins_4_17
+  - first:
+      213: 5064049157815105867
+    second: bg_forgotten_ruins_4_18
+  - first:
+      213: 4255923152159941933
+    second: bg_forgotten_ruins_4_19
+  - first:
+      213: 1430125333191733985
+    second: bg_forgotten_ruins_4_20
+  - first:
+      213: -6437279710583541754
+    second: bg_forgotten_ruins_4_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 135
+        width: 102
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364f42055f58292e0800000000000000
+      internalID: -2120485185880001437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 135
+        width: 128
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa714677b3cdb070800000000000000
+      internalID: 8123864495576677118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 135
+        width: 243
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874bff3b59e9ea6e0800000000000000
+      internalID: -1824346433231276936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 135
+        width: 97
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9673349d07bb39f0800000000000000
+      internalID: -487594865690708325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_4
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 348
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a4a11004bc55370800000000000000
+      internalID: 8310772163138963975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_5
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 135
+        width: 225
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3f5da4558a36c20800000000000000
+      internalID: 3198585244644406197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_6
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 135
+        width: 141
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cef436276adb5860800000000000000
+      internalID: 7519844139382669000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_7
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 135
+        width: 127
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93987ee4263406510800000000000000
+      internalID: 1540305162070362425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_8
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 135
+        width: 97
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f691c49b19dc030800000000000000
+      internalID: 3516627109077937952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_9
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 348
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66d57563d2048070800000000000000
+      internalID: 8107608336137311855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_10
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 135
+        width: 102
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9efeb931991e8c0800000000000000
+      internalID: -3971725086864447040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_11
+      rect:
+        serializedVersion: 2
+        x: 2422
+        y: 135
+        width: 243
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695e6b9d697c67c90800000000000000
+      internalID: -7172325905829272170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_12
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 135
+        width: 225
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631297f9ff4e0abe0800000000000000
+      internalID: -1467921691979472586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_13
+      rect:
+        serializedVersion: 2
+        x: 3097
+        y: 135
+        width: 141
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4773b5396210dd4d0800000000000000
+      internalID: -3108326902623160460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_14
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 135
+        width: 123
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4838565ce931a190800000000000000
+      internalID: -7953011779735898035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_15
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 135
+        width: 196
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cbc19d7d98a61c0800000000000000
+      internalID: -4509640516704617392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_16
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 135
+        width: 137
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142515a5067e89000800000000000000
+      internalID: 43038597478175297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 135
+        width: 189
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d360ddab4d3940060800000000000000
+      internalID: 6918817469425321533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_18
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 135
+        width: 122
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b497fa8e0ed174640800000000000000
+      internalID: 5064049157815105867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_19
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 135
+        width: 137
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25aadbde83101b30800000000000000
+      internalID: 4255923152159941933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_20
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 135
+        width: 189
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e23e25d963d8d310800000000000000
+      internalID: 1430125333191733985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_forgotten_ruins_4_21
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 135
+        width: 196
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600b6da95303aa6a0800000000000000
+      internalID: -6437279710583541754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_forgotten_ruins_4_0: -2120485185880001437
+      bg_forgotten_ruins_4_1: 8123864495576677118
+      bg_forgotten_ruins_4_10: -3971725086864447040
+      bg_forgotten_ruins_4_11: -7172325905829272170
+      bg_forgotten_ruins_4_12: -1467921691979472586
+      bg_forgotten_ruins_4_13: -3108326902623160460
+      bg_forgotten_ruins_4_14: -7953011779735898035
+      bg_forgotten_ruins_4_15: -4509640516704617392
+      bg_forgotten_ruins_4_16: 43038597478175297
+      bg_forgotten_ruins_4_17: 6918817469425321533
+      bg_forgotten_ruins_4_18: 5064049157815105867
+      bg_forgotten_ruins_4_19: 4255923152159941933
+      bg_forgotten_ruins_4_2: -1824346433231276936
+      bg_forgotten_ruins_4_20: 1430125333191733985
+      bg_forgotten_ruins_4_21: -6437279710583541754
+      bg_forgotten_ruins_4_3: -487594865690708325
+      bg_forgotten_ruins_4_4: 8310772163138963975
+      bg_forgotten_ruins_4_5: 3198585244644406197
+      bg_forgotten_ruins_4_6: 7519844139382669000
+      bg_forgotten_ruins_4_7: 1540305162070362425
+      bg_forgotten_ruins_4_8: 3516627109077937952
+      bg_forgotten_ruins_4_9: 8107608336137311855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

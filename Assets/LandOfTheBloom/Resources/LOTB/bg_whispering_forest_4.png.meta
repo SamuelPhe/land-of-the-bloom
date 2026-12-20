@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 4c938d96055992a4b9a84ea7bf57ea47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1142275358094296618
+    second: bg_whispering_forest_4_0
+  - first:
+      213: 5814725419284237874
+    second: bg_whispering_forest_4_1
+  - first:
+      213: -3227009740072185805
+    second: bg_whispering_forest_4_2
+  - first:
+      213: 1182425150023316586
+    second: bg_whispering_forest_4_3
+  - first:
+      213: -2539192728132760168
+    second: bg_whispering_forest_4_4
+  - first:
+      213: 9091012892551792612
+    second: bg_whispering_forest_4_5
+  - first:
+      213: -1863930149336615459
+    second: bg_whispering_forest_4_6
+  - first:
+      213: -9194327191312908924
+    second: bg_whispering_forest_4_7
+  - first:
+      213: 6651471010776057220
+    second: bg_whispering_forest_4_8
+  - first:
+      213: -1656256637056817891
+    second: bg_whispering_forest_4_9
+  - first:
+      213: -3309389720424971246
+    second: bg_whispering_forest_4_10
+  - first:
+      213: 4658284700394336866
+    second: bg_whispering_forest_4_11
+  - first:
+      213: -1418147503857048544
+    second: bg_whispering_forest_4_12
+  - first:
+      213: 4575441923394841436
+    second: bg_whispering_forest_4_13
+  - first:
+      213: -9031688698067810905
+    second: bg_whispering_forest_4_14
+  - first:
+      213: -55665959628682552
+    second: bg_whispering_forest_4_15
+  - first:
+      213: 5011702871047177631
+    second: bg_whispering_forest_4_16
+  - first:
+      213: -7729070090018597171
+    second: bg_whispering_forest_4_17
+  - first:
+      213: 5702059544273690632
+    second: bg_whispering_forest_4_18
+  - first:
+      213: -7280499691709068954
+    second: bg_whispering_forest_4_19
+  - first:
+      213: 3587345799435213217
+    second: bg_whispering_forest_4_20
+  - first:
+      213: -5614623682069472169
+    second: bg_whispering_forest_4_21
+  - first:
+      213: 8806790933378978756
+    second: bg_whispering_forest_4_22
+  - first:
+      213: -7909759960617050834
+    second: bg_whispering_forest_4_23
+  - first:
+      213: -7140220076832394124
+    second: bg_whispering_forest_4_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 135
+        width: 284
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d97b152d92d520f0800000000000000
+      internalID: -1142275358094296618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 135
+        width: 126
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e0fda06fd02b050800000000000000
+      internalID: 5814725419284237874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 135
+        width: 110
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33095442dbb5733d0800000000000000
+      internalID: -3227009740072185805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_3
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 135
+        width: 150
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64b0a0c861d86010800000000000000
+      internalID: 1182425150023316586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_4
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 135
+        width: 156
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d446fbaa9f2ccd0800000000000000
+      internalID: -2539192728132760168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_5
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 135
+        width: 118
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7cb0d3f04c92e70800000000000000
+      internalID: 9091012892551792612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_6
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 135
+        width: 129
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd576aa976df126e0800000000000000
+      internalID: -1863930149336615459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_7
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 135
+        width: 88
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d34151220376080800000000000000
+      internalID: -9194327191312908924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_8
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 135
+        width: 91
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4858d1fa4a5ce4c50800000000000000
+      internalID: 6651471010776057220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_9
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 228
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1568532d5bc309e0800000000000000
+      internalID: -1656256637056817891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_10
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 135
+        width: 241
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2148dba459fa212d0800000000000000
+      internalID: -3309389720424971246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_11
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 135
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26234ad114d85a040800000000000000
+      internalID: 4658284700394336866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_12
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 135
+        width: 126
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0246e71eb5ab15ce0800000000000000
+      internalID: -1418147503857048544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_13
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 135
+        width: 150
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b2166003c3f7f30800000000000000
+      internalID: 4575441923394841436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_14
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 135
+        width: 118
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a502c52bfef8a280800000000000000
+      internalID: -9031688698067810905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_15
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 135
+        width: 91
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca404aca1c3a3ff0800000000000000
+      internalID: -55665959628682552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_16
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 135
+        width: 88
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95829445352d8540800000000000000
+      internalID: 5011702871047177631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_17
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 135
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6585814b3dcb490800000000000000
+      internalID: -7729070090018597171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_18
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 135
+        width: 284
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8002f88d1f8c12f40800000000000000
+      internalID: 5702059544273690632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_19
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 135
+        width: 110
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6690758aa1876fa90800000000000000
+      internalID: -7280499691709068954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_20
+      rect:
+        serializedVersion: 2
+        x: 2706
+        y: 135
+        width: 156
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a953dd7fffc8c130800000000000000
+      internalID: 3587345799435213217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_21
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 135
+        width: 130
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cd0ca3289d412b0800000000000000
+      internalID: -5614623682069472169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_22
+      rect:
+        serializedVersion: 2
+        x: 2997
+        y: 135
+        width: 242
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c35f2b81b1083a70800000000000000
+      internalID: 8806790933378978756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_23
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 183
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d10d83933ea3290800000000000000
+      internalID: -7909759960617050834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_whispering_forest_4_24
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 183
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474fa4eaba7d8ec90800000000000000
+      internalID: -7140220076832394124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_whispering_forest_4_0: -1142275358094296618
+      bg_whispering_forest_4_1: 5814725419284237874
+      bg_whispering_forest_4_10: -3309389720424971246
+      bg_whispering_forest_4_11: 4658284700394336866
+      bg_whispering_forest_4_12: -1418147503857048544
+      bg_whispering_forest_4_13: 4575441923394841436
+      bg_whispering_forest_4_14: -9031688698067810905
+      bg_whispering_forest_4_15: -55665959628682552
+      bg_whispering_forest_4_16: 5011702871047177631
+      bg_whispering_forest_4_17: -7729070090018597171
+      bg_whispering_forest_4_18: 5702059544273690632
+      bg_whispering_forest_4_19: -7280499691709068954
+      bg_whispering_forest_4_2: -3227009740072185805
+      bg_whispering_forest_4_20: 3587345799435213217
+      bg_whispering_forest_4_21: -5614623682069472169
+      bg_whispering_forest_4_22: 8806790933378978756
+      bg_whispering_forest_4_23: -7909759960617050834
+      bg_whispering_forest_4_24: -7140220076832394124
+      bg_whispering_forest_4_3: 1182425150023316586
+      bg_whispering_forest_4_4: -2539192728132760168
+      bg_whispering_forest_4_5: 9091012892551792612
+      bg_whispering_forest_4_6: -1863930149336615459
+      bg_whispering_forest_4_7: -9194327191312908924
+      bg_whispering_forest_4_8: 6651471010776057220
+      bg_whispering_forest_4_9: -1656256637056817891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

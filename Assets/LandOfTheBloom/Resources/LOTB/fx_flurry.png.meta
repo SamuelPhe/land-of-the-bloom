@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: eb9d71ca135e57a42996dcbed36b2b1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8716621791297379397
+    second: fx_flurry_0
+  - first:
+      213: -1308981693809732347
+    second: fx_flurry_1
+  - first:
+      213: -3522042487694725891
+    second: fx_flurry_2
+  - first:
+      213: 7898276190047599506
+    second: fx_flurry_3
+  - first:
+      213: -155477205058772897
+    second: fx_flurry_4
+  - first:
+      213: 2425000676110709771
+    second: fx_flurry_5
+  - first:
+      213: 5884862743619241111
+    second: fx_flurry_6
+  - first:
+      213: 133489431109844819
+    second: fx_flurry_7
+  - first:
+      213: 2506728620143545244
+    second: fx_flurry_8
+  - first:
+      213: -4348586741101972278
+    second: fx_flurry_9
+  - first:
+      213: -195363994549638728
+    second: fx_flurry_10
+  - first:
+      213: -386643811197316675
+    second: fx_flurry_11
+  - first:
+      213: 3987013683048732420
+    second: fx_flurry_12
+  - first:
+      213: 8161381661586775551
+    second: fx_flurry_13
+  - first:
+      213: -4319069349319770578
+    second: fx_flurry_14
+  - first:
+      213: -3628567098744327703
+    second: fx_flurry_15
+  - first:
+      213: 8659924530625693442
+    second: fx_flurry_16
+  - first:
+      213: -4893735080489274929
+    second: fx_flurry_17
+  - first:
+      213: 967406205523595940
+    second: fx_flurry_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_flurry_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 32
+        width: 53
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c95b72659a7f870800000000000000
+      internalID: 8716621791297379397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 27
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5055bf2b51095dde0800000000000000
+      internalID: -1308981693809732347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 35
+        width: 50
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc6f1d94013f1fc0800000000000000
+      internalID: -3522042487694725891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_3
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b76b519505c9d60800000000000000
+      internalID: 7898276190047599506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 32
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f502dc54e42a7ddf0800000000000000
+      internalID: -155477205058772897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 21
+        width: 56
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0439a7444557a120800000000000000
+      internalID: 2425000676110709771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_6
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 19
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7940b596c7b3ba150800000000000000
+      internalID: 5884862743619241111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_7
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 31
+        width: 55
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f329a2eef3ad100800000000000000
+      internalID: 133489431109844819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_8
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 28
+        width: 59
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b06f71660b9c220800000000000000
+      internalID: 2506728620143545244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_9
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 11
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b4a51667b6a3c0800000000000000
+      internalID: -4348586741101972278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 13
+        width: 69
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9a7f66b7de94df0800000000000000
+      internalID: -195363994549638728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_11
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 8
+        width: 295
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db11bf2908d52aaf0800000000000000
+      internalID: -386643811197316675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 15
+        width: 53
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407ddb412d7b45730800000000000000
+      internalID: 3987013683048732420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 15
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd544f516d034170800000000000000
+      internalID: 8161381661586775551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 16
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e74896f459f04c0800000000000000
+      internalID: -4319069349319770578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_15
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 17
+        width: 49
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1bcabd27db4adc0800000000000000
+      internalID: -3628567098744327703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_16
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 28
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207c2a57a7b3e2870800000000000000
+      internalID: 8659924530625693442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_17
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 15
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1b1965fd5f51cb0800000000000000
+      internalID: -4893735080489274929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_flurry_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 19
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a21eb181daec6d00800000000000000
+      internalID: 967406205523595940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_flurry_0: 8716621791297379397
+      fx_flurry_1: -1308981693809732347
+      fx_flurry_10: -195363994549638728
+      fx_flurry_11: -386643811197316675
+      fx_flurry_12: 3987013683048732420
+      fx_flurry_13: 8161381661586775551
+      fx_flurry_14: -4319069349319770578
+      fx_flurry_15: -3628567098744327703
+      fx_flurry_16: 8659924530625693442
+      fx_flurry_17: -4893735080489274929
+      fx_flurry_18: 967406205523595940
+      fx_flurry_2: -3522042487694725891
+      fx_flurry_3: 7898276190047599506
+      fx_flurry_4: -155477205058772897
+      fx_flurry_5: 2425000676110709771
+      fx_flurry_6: 5884862743619241111
+      fx_flurry_7: 133489431109844819
+      fx_flurry_8: 2506728620143545244
+      fx_flurry_9: -4348586741101972278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

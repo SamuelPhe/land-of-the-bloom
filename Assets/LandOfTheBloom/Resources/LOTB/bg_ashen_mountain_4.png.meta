@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 42406ab75d31e744ab463298aea35d5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4792028011400943541
+    second: bg_ashen_mountain_4_0
+  - first:
+      213: 6560499989499592465
+    second: bg_ashen_mountain_4_1
+  - first:
+      213: 6562923041178653204
+    second: bg_ashen_mountain_4_2
+  - first:
+      213: 7113162981663236935
+    second: bg_ashen_mountain_4_3
+  - first:
+      213: -7662201532002084502
+    second: bg_ashen_mountain_4_4
+  - first:
+      213: 4336997286804122677
+    second: bg_ashen_mountain_4_5
+  - first:
+      213: 8563582503138609281
+    second: bg_ashen_mountain_4_6
+  - first:
+      213: 9048023078119792358
+    second: bg_ashen_mountain_4_7
+  - first:
+      213: -6174157550547218540
+    second: bg_ashen_mountain_4_8
+  - first:
+      213: -1622574852573202496
+    second: bg_ashen_mountain_4_9
+  - first:
+      213: -8988626560962920163
+    second: bg_ashen_mountain_4_10
+  - first:
+      213: -8599466609061680331
+    second: bg_ashen_mountain_4_11
+  - first:
+      213: 2595659410779312767
+    second: bg_ashen_mountain_4_12
+  - first:
+      213: 7222877036000941902
+    second: bg_ashen_mountain_4_13
+  - first:
+      213: 776791389393707414
+    second: bg_ashen_mountain_4_14
+  - first:
+      213: -5576531429428935552
+    second: bg_ashen_mountain_4_15
+  - first:
+      213: 2917955530939899440
+    second: bg_ashen_mountain_4_16
+  - first:
+      213: 4232057246019569927
+    second: bg_ashen_mountain_4_17
+  - first:
+      213: -5308855084090629419
+    second: bg_ashen_mountain_4_18
+  - first:
+      213: 3981171526147467828
+    second: bg_ashen_mountain_4_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 161
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48a9b2b9eb4f7db0800000000000000
+      internalID: -4792028011400943541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 135
+        width: 169
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fb31f3bf39b0b50800000000000000
+      internalID: 6560499989499592465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_2
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 135
+        width: 161
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4121eadebbf241b50800000000000000
+      internalID: 6562923041178653204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_3
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 135
+        width: 144
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743ee7f6b0807b260800000000000000
+      internalID: 7113162981663236935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_4
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 135
+        width: 188
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69df8f7d446aa590800000000000000
+      internalID: -7662201532002084502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_5
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 135
+        width: 114
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ceacfcd0c103c30800000000000000
+      internalID: 4336997286804122677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_6
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 135
+        width: 202
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188c3503ae4f7d670800000000000000
+      internalID: 8563582503138609281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_7
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 135
+        width: 213
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eeddd21d09019d70800000000000000
+      internalID: 9048023078119792358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_8
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 135
+        width: 142
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f465c7b6cf05aa0800000000000000
+      internalID: -6174157550547218540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_9
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 135
+        width: 109
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c774e2b4c47b79e0800000000000000
+      internalID: -1622574852573202496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_10
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 135
+        width: 169
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d110a2f34cbf14380800000000000000
+      internalID: -8988626560962920163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_11
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 135
+        width: 144
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bab055eae88a880800000000000000
+      internalID: -8599466609061680331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_12
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 135
+        width: 114
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7296615b72a50420800000000000000
+      internalID: 2595659410779312767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_13
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 135
+        width: 213
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4799235560dc3460800000000000000
+      internalID: 7222877036000941902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_14
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 135
+        width: 109
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691e46d27a7b7ca00800000000000000
+      internalID: 776791389393707414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_15
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 135
+        width: 160
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084461ee53e2c92b0800000000000000
+      internalID: -5576531429428935552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_16
+      rect:
+        serializedVersion: 2
+        x: 2540
+        y: 135
+        width: 161
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e1f0c6819ae7820800000000000000
+      internalID: 2917955530939899440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_17
+      rect:
+        serializedVersion: 2
+        x: 2704
+        y: 135
+        width: 188
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7094d1294a94bba30800000000000000
+      internalID: 4232057246019569927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_18
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 135
+        width: 202
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d260c4bd682356b0800000000000000
+      internalID: -5308855084090629419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_ashen_mountain_4_19
+      rect:
+        serializedVersion: 2
+        x: 3097
+        y: 135
+        width: 142
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a6bede866ff3730800000000000000
+      internalID: 3981171526147467828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_ashen_mountain_4_0: -4792028011400943541
+      bg_ashen_mountain_4_1: 6560499989499592465
+      bg_ashen_mountain_4_10: -8988626560962920163
+      bg_ashen_mountain_4_11: -8599466609061680331
+      bg_ashen_mountain_4_12: 2595659410779312767
+      bg_ashen_mountain_4_13: 7222877036000941902
+      bg_ashen_mountain_4_14: 776791389393707414
+      bg_ashen_mountain_4_15: -5576531429428935552
+      bg_ashen_mountain_4_16: 2917955530939899440
+      bg_ashen_mountain_4_17: 4232057246019569927
+      bg_ashen_mountain_4_18: -5308855084090629419
+      bg_ashen_mountain_4_19: 3981171526147467828
+      bg_ashen_mountain_4_2: 6562923041178653204
+      bg_ashen_mountain_4_3: 7113162981663236935
+      bg_ashen_mountain_4_4: -7662201532002084502
+      bg_ashen_mountain_4_5: 4336997286804122677
+      bg_ashen_mountain_4_6: 8563582503138609281
+      bg_ashen_mountain_4_7: 9048023078119792358
+      bg_ashen_mountain_4_8: -6174157550547218540
+      bg_ashen_mountain_4_9: -1622574852573202496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

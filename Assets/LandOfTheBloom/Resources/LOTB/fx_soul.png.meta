@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: cf1e7328ee3d89d4696339fd7fdb9f04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1121096398119837189
+    second: fx_soul_0
+  - first:
+      213: -2156056685372000763
+    second: fx_soul_1
+  - first:
+      213: -1536648589545106377
+    second: fx_soul_2
+  - first:
+      213: -446510819991485988
+    second: fx_soul_3
+  - first:
+      213: -192584758674266948
+    second: fx_soul_4
+  - first:
+      213: 1252440861926406951
+    second: fx_soul_5
+  - first:
+      213: 7858023445214917835
+    second: fx_soul_6
+  - first:
+      213: -4875917953549265149
+    second: fx_soul_7
+  - first:
+      213: 4643070289593670150
+    second: fx_soul_8
+  - first:
+      213: -3714425479676472560
+    second: fx_soul_9
+  - first:
+      213: 1192177561640246435
+    second: fx_soul_10
+  - first:
+      213: -79961910737887865
+    second: fx_soul_11
+  - first:
+      213: -4368830843075658769
+    second: fx_soul_12
+  - first:
+      213: -3558743351222463078
+    second: fx_soul_13
+  - first:
+      213: 2302073386609059676
+    second: fx_soul_14
+  - first:
+      213: 8077407424244445369
+    second: fx_soul_15
+  - first:
+      213: -8909902391061624604
+    second: fx_soul_16
+  - first:
+      213: -178263000398461135
+    second: fx_soul_17
+  - first:
+      213: -5837078993479640700
+    second: fx_soul_18
+  - first:
+      213: 2939436319896625119
+    second: fx_soul_19
+  - first:
+      213: 2378438966241185763
+    second: fx_soul_20
+  - first:
+      213: 6385636771682327651
+    second: fx_soul_21
+  - first:
+      213: -1719995086911520028
+    second: fx_soul_22
+  - first:
+      213: -4641051682434886104
+    second: fx_soul_23
+  - first:
+      213: 360074650603859165
+    second: fx_soul_24
+  - first:
+      213: 5281279025332513057
+    second: fx_soul_25
+  - first:
+      213: -5573850923198462573
+    second: fx_soul_26
+  - first:
+      213: 3243042893507161418
+    second: fx_soul_27
+  - first:
+      213: -1628932349653994097
+    second: fx_soul_28
+  - first:
+      213: -201974342085575965
+    second: fx_soul_29
+  - first:
+      213: 7610401784582734921
+    second: fx_soul_30
+  - first:
+      213: 8904651189081282499
+    second: fx_soul_31
+  - first:
+      213: 1205012248343248567
+    second: fx_soul_32
+  - first:
+      213: -4538949233262642220
+    second: fx_soul_33
+  - first:
+      213: 1712693626677534490
+    second: fx_soul_34
+  - first:
+      213: 8153228806380186414
+    second: fx_soul_35
+  - first:
+      213: -3753099134550529770
+    second: fx_soul_36
+  - first:
+      213: 5868453059076934619
+    second: fx_soul_37
+  - first:
+      213: -509579919022773728
+    second: fx_soul_38
+  - first:
+      213: 7203071577981710504
+    second: fx_soul_39
+  - first:
+      213: -532438532889518729
+    second: fx_soul_40
+  - first:
+      213: 5472966334368361006
+    second: fx_soul_41
+  - first:
+      213: 7233257620321600930
+    second: fx_soul_42
+  - first:
+      213: -6610794552285877073
+    second: fx_soul_43
+  - first:
+      213: 2900564772134041335
+    second: fx_soul_44
+  - first:
+      213: 2410393507554488964
+    second: fx_soul_45
+  - first:
+      213: 8601331057121341887
+    second: fx_soul_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_soul_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 64
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1e81704c01170f0800000000000000
+      internalID: -1121096398119837189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 62
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506bbc03ed52412e0800000000000000
+      internalID: -2156056685372000763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_2
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 60
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7341f83df3abcaae0800000000000000
+      internalID: -1536648589545106377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_3
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 55
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd10a0266ccadc9f0800000000000000
+      internalID: -446510819991485988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 57
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4e01eae2dc35df0800000000000000
+      internalID: -192584758674266948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_5
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 50
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bbe450450916110800000000000000
+      internalID: 1252440861926406951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_6
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 53
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4f9b890be4d0d60800000000000000
+      internalID: 7858023445214917835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_7
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 44
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3071fb87472455cb0800000000000000
+      internalID: -4875917953549265149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_8
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 48
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a966e04df7f6040800000000000000
+      internalID: 4643070289593670150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_9
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 14
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0135933c4b5b37cc0800000000000000
+      internalID: -3714425479676472560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_10
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 15
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac12c60d277b8010800000000000000
+      internalID: 1192177561640246435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_11
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 15
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d18ead01be3eef0800000000000000
+      internalID: -79961910737887865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_12
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 13
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb74bace7bce53c0800000000000000
+      internalID: -4368830843075658769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_13
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 9
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a951a9fe6cdcc9ec0800000000000000
+      internalID: -3558743351222463078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_14
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 49
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57a6b75c8b92ff10800000000000000
+      internalID: 2302073386609059676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_15
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 20
+        width: 178
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b07134a147b81070800000000000000
+      internalID: 8077407424244445369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_16
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e84e556bfaa95480800000000000000
+      internalID: -8909902391061624604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 34
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13787a0eebea68df0800000000000000
+      internalID: -178263000398461135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_18
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48950c3e4978efea0800000000000000
+      internalID: -5837078993479640700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_19
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 35
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfd15752c9fac820800000000000000
+      internalID: 2939436319896625119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_20
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efc0c663a9e10120800000000000000
+      internalID: 2378438966241185763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_21
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 37
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c1cc0bfc65e9850800000000000000
+      internalID: 6385636771682327651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_22
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2c835d4995128e0800000000000000
+      internalID: -1719995086911520028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_23
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 40
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8265d3c851ca79fb0800000000000000
+      internalID: -4641051682434886104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 30
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcadd9acfd3ff400800000000000000
+      internalID: 360074650603859165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_25
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 39
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1296aa8ca4fda4940800000000000000
+      internalID: 5281279025332513057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_26
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 17
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395c5cbed14b5a2b0800000000000000
+      internalID: -5573850923198462573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_27
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 23
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d69da445a910d20800000000000000
+      internalID: 3243042893507161418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_28
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 18
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f853bbf88aed469e0800000000000000
+      internalID: -1628932349653994097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_29
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 43
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eafe3ee761723df0800000000000000
+      internalID: -201974342085575965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 32
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9448d08f9149d9960800000000000000
+      internalID: 7610401784582734921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_31
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 30
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c713fdd31da39b70800000000000000
+      internalID: 8904651189081282499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_32
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 22
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be7e74614019b010800000000000000
+      internalID: 1205012248343248567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_33
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 19
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db39d188b96201c0800000000000000
+      internalID: -4538949233262642220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_34
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 13
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f903b77c5b4c710800000000000000
+      internalID: 1712693626677534490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_35
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 18
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2be5c8d666162170800000000000000
+      internalID: 8153228806380186414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_36
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 13
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6192a4ec8305aebc0800000000000000
+      internalID: -3753099134550529770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_37
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 19
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbc55ff6fee07150800000000000000
+      internalID: 5868453059076934619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_38
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 21
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02aa9f573cb9de8f0800000000000000
+      internalID: -509579919022773728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_39
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0ff49cf6376f360800000000000000
+      internalID: 7203071577981710504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_40
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dd36ea9f56c98f0800000000000000
+      internalID: -532438532889518729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_41
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 7
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aa2b352e1e3fb40800000000000000
+      internalID: 5472966334368361006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_42
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 9
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a508247b71b16460800000000000000
+      internalID: 7233257620321600930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_43
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 11
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faca9e3516db144a0800000000000000
+      internalID: -6610794552285877073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_44
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 10
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6bf0bda40e04820800000000000000
+      internalID: 2900564772134041335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_45
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 12
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48271b2df10737120800000000000000
+      internalID: 2410393507554488964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_soul_46
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 14
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b04f46011e5770800000000000000
+      internalID: 8601331057121341887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_soul_0: -1121096398119837189
+      fx_soul_1: -2156056685372000763
+      fx_soul_10: 1192177561640246435
+      fx_soul_11: -79961910737887865
+      fx_soul_12: -4368830843075658769
+      fx_soul_13: -3558743351222463078
+      fx_soul_14: 2302073386609059676
+      fx_soul_15: 8077407424244445369
+      fx_soul_16: -8909902391061624604
+      fx_soul_17: -178263000398461135
+      fx_soul_18: -5837078993479640700
+      fx_soul_19: 2939436319896625119
+      fx_soul_2: -1536648589545106377
+      fx_soul_20: 2378438966241185763
+      fx_soul_21: 6385636771682327651
+      fx_soul_22: -1719995086911520028
+      fx_soul_23: -4641051682434886104
+      fx_soul_24: 360074650603859165
+      fx_soul_25: 5281279025332513057
+      fx_soul_26: -5573850923198462573
+      fx_soul_27: 3243042893507161418
+      fx_soul_28: -1628932349653994097
+      fx_soul_29: -201974342085575965
+      fx_soul_3: -446510819991485988
+      fx_soul_30: 7610401784582734921
+      fx_soul_31: 8904651189081282499
+      fx_soul_32: 1205012248343248567
+      fx_soul_33: -4538949233262642220
+      fx_soul_34: 1712693626677534490
+      fx_soul_35: 8153228806380186414
+      fx_soul_36: -3753099134550529770
+      fx_soul_37: 5868453059076934619
+      fx_soul_38: -509579919022773728
+      fx_soul_39: 7203071577981710504
+      fx_soul_4: -192584758674266948
+      fx_soul_40: -532438532889518729
+      fx_soul_41: 5472966334368361006
+      fx_soul_42: 7233257620321600930
+      fx_soul_43: -6610794552285877073
+      fx_soul_44: 2900564772134041335
+      fx_soul_45: 2410393507554488964
+      fx_soul_46: 8601331057121341887
+      fx_soul_5: 1252440861926406951
+      fx_soul_6: 7858023445214917835
+      fx_soul_7: -4875917953549265149
+      fx_soul_8: 4643070289593670150
+      fx_soul_9: -3714425479676472560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

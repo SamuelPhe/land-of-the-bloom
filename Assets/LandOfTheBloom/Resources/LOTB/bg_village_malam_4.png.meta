@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 48a734508d59fa84287c6ace5c5b78a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6976622328699077194
+    second: bg_village_malam_4_0
+  - first:
+      213: 46587116097110219
+    second: bg_village_malam_4_1
+  - first:
+      213: -8206673705317568669
+    second: bg_village_malam_4_2
+  - first:
+      213: 8329788162844581812
+    second: bg_village_malam_4_3
+  - first:
+      213: 8017833692645937226
+    second: bg_village_malam_4_4
+  - first:
+      213: -6040622957041818064
+    second: bg_village_malam_4_5
+  - first:
+      213: 2074519609447098996
+    second: bg_village_malam_4_6
+  - first:
+      213: 7748954887738787090
+    second: bg_village_malam_4_7
+  - first:
+      213: -6797975300398798384
+    second: bg_village_malam_4_8
+  - first:
+      213: -7645060176181904101
+    second: bg_village_malam_4_9
+  - first:
+      213: -6693735648734980279
+    second: bg_village_malam_4_10
+  - first:
+      213: 4118117640476972953
+    second: bg_village_malam_4_11
+  - first:
+      213: 3965086751120793802
+    second: bg_village_malam_4_12
+  - first:
+      213: -4809733052386388396
+    second: bg_village_malam_4_13
+  - first:
+      213: 8637006272495899652
+    second: bg_village_malam_4_14
+  - first:
+      213: -1789361418936596370
+    second: bg_village_malam_4_15
+  - first:
+      213: 1759490214437080554
+    second: bg_village_malam_4_16
+  - first:
+      213: -1481947366562682505
+    second: bg_village_malam_4_17
+  - first:
+      213: 7959987277597179764
+    second: bg_village_malam_4_18
+  - first:
+      213: 7859070497314889578
+    second: bg_village_malam_4_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_village_malam_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 205
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd35dda4fe0e2f90800000000000000
+      internalID: -6976622328699077194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 135
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0041a3cb285a000800000000000000
+      internalID: 46587116097110219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 135
+        width: 255
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fe10feeb90c1e80800000000000000
+      internalID: -8206673705317568669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 137
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfda94733a599370800000000000000
+      internalID: 8329788162844581812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 135
+        width: 191
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40d15e5341154f60800000000000000
+      internalID: 8017833692645937226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_5
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 135
+        width: 126
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036e377dc656b2ca0800000000000000
+      internalID: -6040622957041818064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 135
+        width: 65
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a2da0f79c2acc10800000000000000
+      internalID: 2074519609447098996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_7
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21582382a61d98b60800000000000000
+      internalID: 7748954887738787090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 137
+        width: 92
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9a9d34b7db8a1a0800000000000000
+      internalID: -6797975300398798384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_9
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 135
+        width: 291
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d3138664a47e590800000000000000
+      internalID: -7645060176181904101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_10
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 137
+        width: 118
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94758c474e21b13a0800000000000000
+      internalID: -6693735648734980279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_11
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 135
+        width: 234
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99756efdc2e762930800000000000000
+      internalID: 4118117640476972953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_12
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0a9286461d60730800000000000000
+      internalID: 3965086751120793802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_13
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 135
+        width: 125
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456dd0c9545604db0800000000000000
+      internalID: -4809733052386388396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_14
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 135
+        width: 152
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40450faa17fccd770800000000000000
+      internalID: 8637006272495899652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_15
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 135
+        width: 262
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68ce791549ea27e0800000000000000
+      internalID: -1789361418936596370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_16
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 135
+        width: 229
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed4c412707fa6810800000000000000
+      internalID: 1759490214437080554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_17
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 135
+        width: 233
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779a438c8b01f6be0800000000000000
+      internalID: -1481947366562682505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_18
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 135
+        width: 134
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ffec1514e877e60800000000000000
+      internalID: 7959987277597179764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_malam_4_19
+      rect:
+        serializedVersion: 2
+        x: 2729
+        y: 135
+        width: 511
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fd4396af6011d60800000000000000
+      internalID: 7859070497314889578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_village_malam_4_0: -6976622328699077194
+      bg_village_malam_4_1: 46587116097110219
+      bg_village_malam_4_10: -6693735648734980279
+      bg_village_malam_4_11: 4118117640476972953
+      bg_village_malam_4_12: 3965086751120793802
+      bg_village_malam_4_13: -4809733052386388396
+      bg_village_malam_4_14: 8637006272495899652
+      bg_village_malam_4_15: -1789361418936596370
+      bg_village_malam_4_16: 1759490214437080554
+      bg_village_malam_4_17: -1481947366562682505
+      bg_village_malam_4_18: 7959987277597179764
+      bg_village_malam_4_19: 7859070497314889578
+      bg_village_malam_4_2: -8206673705317568669
+      bg_village_malam_4_3: 8329788162844581812
+      bg_village_malam_4_4: 8017833692645937226
+      bg_village_malam_4_5: -6040622957041818064
+      bg_village_malam_4_6: 2074519609447098996
+      bg_village_malam_4_7: 7748954887738787090
+      bg_village_malam_4_8: -6797975300398798384
+      bg_village_malam_4_9: -7645060176181904101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

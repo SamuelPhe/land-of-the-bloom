@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: aace2b7dc615c5f409f4906f1238b809
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3459993022367784195
+    second: fx_fireimp_0
+  - first:
+      213: 752438584394393483
+    second: fx_fireimp_1
+  - first:
+      213: 3986616473055450854
+    second: fx_fireimp_2
+  - first:
+      213: -1005191094805556767
+    second: fx_fireimp_3
+  - first:
+      213: -6762185619305848058
+    second: fx_fireimp_4
+  - first:
+      213: -8893491321342005325
+    second: fx_fireimp_5
+  - first:
+      213: -576292685244567927
+    second: fx_fireimp_6
+  - first:
+      213: 2604441509205795055
+    second: fx_fireimp_7
+  - first:
+      213: 8658866354817501439
+    second: fx_fireimp_8
+  - first:
+      213: -6179334307379116453
+    second: fx_fireimp_9
+  - first:
+      213: -1393770785900215531
+    second: fx_fireimp_10
+  - first:
+      213: -5285621225602247662
+    second: fx_fireimp_11
+  - first:
+      213: -8277629522018382359
+    second: fx_fireimp_12
+  - first:
+      213: 7335633245414594595
+    second: fx_fireimp_13
+  - first:
+      213: -4967935712504000540
+    second: fx_fireimp_14
+  - first:
+      213: 3063503599773322523
+    second: fx_fireimp_15
+  - first:
+      213: 5028800951628562623
+    second: fx_fireimp_16
+  - first:
+      213: -4664217038361397966
+    second: fx_fireimp_17
+  - first:
+      213: -3856518651998622130
+    second: fx_fireimp_18
+  - first:
+      213: -5181125764986957369
+    second: fx_fireimp_19
+  - first:
+      213: -4562661965252446918
+    second: fx_fireimp_20
+  - first:
+      213: 3238029885566612060
+    second: fx_fireimp_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_fireimp_0
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 0
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ddf8f625d540030800000000000000
+      internalID: 3459993022367784195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_1
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 0
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87202ae7e2317a00800000000000000
+      internalID: 752438584394393483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_2
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 0
+        width: 47
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6d03c6f8e435730800000000000000
+      internalID: 3986616473055450854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_3
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 34
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e19ab66608dc02f0800000000000000
+      internalID: -1005191094805556767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_4
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 11
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6032500c104e722a0800000000000000
+      internalID: -6762185619305848058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_5
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 56
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfe36253c8f39480800000000000000
+      internalID: -8893491321342005325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_6
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 8
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e67592bd89008f0800000000000000
+      internalID: -576292685244567927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_7
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 10
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe06e72f0c5d42420800000000000000
+      internalID: 2604441509205795055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_8
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 10
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff88a74b2197a2870800000000000000
+      internalID: 8658866354817501439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_9
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 10
+        width: 56
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56884cdf289e3aa0800000000000000
+      internalID: -6179334307379116453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 10
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513c910dad458ace0800000000000000
+      internalID: -1393770785900215531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_11
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 8
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21496beef73b5a6b0800000000000000
+      internalID: -5285621225602247662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_12
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edcec57ec3ff1d80800000000000000
+      internalID: -8277629522018382359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_13
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 2
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3289b7322976dc560800000000000000
+      internalID: 7335633245414594595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_14
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 0
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efc83d6ac85e0bb0800000000000000
+      internalID: -4967935712504000540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_15
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 42
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d8e98fa40c38a20800000000000000
+      internalID: 3063503599773322523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb087ff52d3e9c540800000000000000
+      internalID: 5028800951628562623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 28
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235f421d05f554fb0800000000000000
+      internalID: -4664217038361397966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_18
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 30
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e24fdf7b4ea7ac0800000000000000
+      internalID: -3856518651998622130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_19
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 19
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c114594191f818b0800000000000000
+      internalID: -5181125764986957369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_20
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 13
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3531fadd1b2ea0c0800000000000000
+      internalID: -4562661965252446918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fireimp_21
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 19
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52fb4d660bcfec20800000000000000
+      internalID: 3238029885566612060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_fireimp_0: 3459993022367784195
+      fx_fireimp_1: 752438584394393483
+      fx_fireimp_10: -1393770785900215531
+      fx_fireimp_11: -5285621225602247662
+      fx_fireimp_12: -8277629522018382359
+      fx_fireimp_13: 7335633245414594595
+      fx_fireimp_14: -4967935712504000540
+      fx_fireimp_15: 3063503599773322523
+      fx_fireimp_16: 5028800951628562623
+      fx_fireimp_17: -4664217038361397966
+      fx_fireimp_18: -3856518651998622130
+      fx_fireimp_19: -5181125764986957369
+      fx_fireimp_2: 3986616473055450854
+      fx_fireimp_20: -4562661965252446918
+      fx_fireimp_21: 3238029885566612060
+      fx_fireimp_3: -1005191094805556767
+      fx_fireimp_4: -6762185619305848058
+      fx_fireimp_5: -8893491321342005325
+      fx_fireimp_6: -576292685244567927
+      fx_fireimp_7: 2604441509205795055
+      fx_fireimp_8: 8658866354817501439
+      fx_fireimp_9: -6179334307379116453
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

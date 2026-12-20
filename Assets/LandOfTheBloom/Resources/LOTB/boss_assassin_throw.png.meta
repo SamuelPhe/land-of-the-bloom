@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 78d9e3f07e1e6c045985e4b9d802dfec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4387897261448162788
+    second: boss_assassin_throw_0
+  - first:
+      213: -1563865034711010077
+    second: boss_assassin_throw_1
+  - first:
+      213: 2342858199480771338
+    second: boss_assassin_throw_2
+  - first:
+      213: -6223809706810116933
+    second: boss_assassin_throw_3
+  - first:
+      213: -2883822333159941359
+    second: boss_assassin_throw_4
+  - first:
+      213: 7228386377769343022
+    second: boss_assassin_throw_5
+  - first:
+      213: -7914662253909469047
+    second: boss_assassin_throw_6
+  - first:
+      213: -2884445234721633889
+    second: boss_assassin_throw_7
+  - first:
+      213: -1565837503383744499
+    second: boss_assassin_throw_8
+  - first:
+      213: -4878595890408126971
+    second: boss_assassin_throw_9
+  - first:
+      213: 1816070294453293492
+    second: boss_assassin_throw_10
+  - first:
+      213: 3912708357794626216
+    second: boss_assassin_throw_11
+  - first:
+      213: -2758028432465536440
+    second: boss_assassin_throw_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_assassin_throw_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2
+        width: 39
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12197450be0b13c0800000000000000
+      internalID: -4387897261448162788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 3
+        width: 38
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4756169090c4ae0800000000000000
+      internalID: -1563865034711010077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 3
+        width: 38
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03a9239e11838020800000000000000
+      internalID: 2342858199480771338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3
+        width: 39
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb474fbfb0690a9a0800000000000000
+      internalID: -6223809706810116933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 2
+        width: 52
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bd9acfdda9af7d0800000000000000
+      internalID: -2883822333159941359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_5
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2
+        width: 52
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28d63aec13605460800000000000000
+      internalID: 7228386377769343022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_6
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 2
+        width: 44
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988988e1d98792290800000000000000
+      internalID: -7914662253909469047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_7
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 2
+        width: 42
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99495a675468f7d0800000000000000
+      internalID: -2884445234721633889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_8
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2
+        width: 41
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00d3da3617054ae0800000000000000
+      internalID: -1565837503383744499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_9
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 2
+        width: 40
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5060b85b2eebb4cb0800000000000000
+      internalID: -4878595890408126971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_10
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 2
+        width: 39
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b117049f4af33910800000000000000
+      internalID: 1816070294453293492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_11
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 2
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aafc00658bbc4630800000000000000
+      internalID: 3912708357794626216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_assassin_throw_12
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 2
+        width: 39
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ad67ad0c389b9d0800000000000000
+      internalID: -2758028432465536440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_assassin_throw_0: -4387897261448162788
+      boss_assassin_throw_1: -1563865034711010077
+      boss_assassin_throw_10: 1816070294453293492
+      boss_assassin_throw_11: 3912708357794626216
+      boss_assassin_throw_12: -2758028432465536440
+      boss_assassin_throw_2: 2342858199480771338
+      boss_assassin_throw_3: -6223809706810116933
+      boss_assassin_throw_4: -2883822333159941359
+      boss_assassin_throw_5: 7228386377769343022
+      boss_assassin_throw_6: -7914662253909469047
+      boss_assassin_throw_7: -2884445234721633889
+      boss_assassin_throw_8: -1565837503383744499
+      boss_assassin_throw_9: -4878595890408126971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

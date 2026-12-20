@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 7e94d5c03536cc349b2916e51217083e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4220849057072160409
+    second: fx_tclap_0
+  - first:
+      213: -592404306725798601
+    second: fx_tclap_1
+  - first:
+      213: 6619628277873824098
+    second: fx_tclap_2
+  - first:
+      213: -4044829672468845827
+    second: fx_tclap_3
+  - first:
+      213: -5216554383276027146
+    second: fx_tclap_4
+  - first:
+      213: 5818554749786989925
+    second: fx_tclap_5
+  - first:
+      213: 5554883583150893752
+    second: fx_tclap_6
+  - first:
+      213: -8824165031134310826
+    second: fx_tclap_7
+  - first:
+      213: -8527935789745583662
+    second: fx_tclap_8
+  - first:
+      213: -687110088569880091
+    second: fx_tclap_9
+  - first:
+      213: -6108017402593413739
+    second: fx_tclap_10
+  - first:
+      213: -829958434008667230
+    second: fx_tclap_11
+  - first:
+      213: 8584144961745029800
+    second: fx_tclap_12
+  - first:
+      213: 9116090588300166805
+    second: fx_tclap_13
+  - first:
+      213: 7472037114807954302
+    second: fx_tclap_14
+  - first:
+      213: -1636867592508455523
+    second: fx_tclap_15
+  - first:
+      213: 67573293968269433
+    second: fx_tclap_16
+  - first:
+      213: -6653536015639985422
+    second: fx_tclap_17
+  - first:
+      213: 1951412291289119479
+    second: fx_tclap_18
+  - first:
+      213: -2686958097716568934
+    second: fx_tclap_19
+  - first:
+      213: -9085352807539182848
+    second: fx_tclap_20
+  - first:
+      213: 3953647658461327622
+    second: fx_tclap_21
+  - first:
+      213: 3771704246688681626
+    second: fx_tclap_22
+  - first:
+      213: 2832976468686176095
+    second: fx_tclap_23
+  - first:
+      213: 2157421299259648037
+    second: fx_tclap_24
+  - first:
+      213: -7843135600008470061
+    second: fx_tclap_25
+  - first:
+      213: -8913338623631720852
+    second: fx_tclap_26
+  - first:
+      213: 1860886765237951537
+    second: fx_tclap_27
+  - first:
+      213: -4325092147839041651
+    second: fx_tclap_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_tclap_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 37
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e1459bad7739a30800000000000000
+      internalID: 4220849057072160409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 20
+        width: 63
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d7236fb6b57c7f0800000000000000
+      internalID: -592404306725798601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_2
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 26
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261dccfa8d4addb50800000000000000
+      internalID: 6619628277873824098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 22
+        width: 66
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfae883e7d0edd7c0800000000000000
+      internalID: -4044829672468845827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 17
+        width: 79
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f253594d631b97b0800000000000000
+      internalID: -5216554383276027146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_5
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 24
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565273787b8afb050800000000000000
+      internalID: 5818554749786989925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_6
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 50
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8baab561039e61d40800000000000000
+      internalID: 5554883583150893752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_7
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 29
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ec0d718a44a8580800000000000000
+      internalID: -8824165031134310826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_8
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 48
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9cfd8059fa6a980800000000000000
+      internalID: -8527935789745583662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_9
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 25
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e18431d305e676f0800000000000000
+      internalID: -687110088569880091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_10
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 16
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595f384b886fb3ba0800000000000000
+      internalID: -6108017402593413739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_11
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 56
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abe29a93356b74f0800000000000000
+      internalID: -829958434008667230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_12
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 44
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa8549ac52012770800000000000000
+      internalID: 8584144961745029800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_13
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 33
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596c9e7471cd28e70800000000000000
+      internalID: 9116090588300166805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_14
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 24
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ba9a8da2202b760800000000000000
+      internalID: 7472037114807954302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_15
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 45
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d954f2cd89da849e0800000000000000
+      internalID: -1636867592508455523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_16
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 28
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97028478d8110f000800000000000000
+      internalID: 67573293968269433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_17
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 28
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2c287ee34e9a3a0800000000000000
+      internalID: -6653536015639985422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_18
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 35
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa7e90d32fc41b10800000000000000
+      internalID: 1951412291289119479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_19
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 15
+        width: 251
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c9e33a8d106bad0800000000000000
+      internalID: -2686958097716568934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_20
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 15
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003778ff1c75ae180800000000000000
+      internalID: -9085352807539182848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_21
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60174a9199d2ed630800000000000000
+      internalID: 3953647658461327622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_22
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 16
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e06bd6709c75430800000000000000
+      internalID: 3771704246688681626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_23
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f7419a611c05720800000000000000
+      internalID: 2832976468686176095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_24
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 14
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528ab3dbd33b0fd10800000000000000
+      internalID: 2157421299259648037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_25
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1664cf9b5972390800000000000000
+      internalID: -7843135600008470061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_26
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e79a72fb57d4480800000000000000
+      internalID: -8913338623631720852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_27
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cdb3157a233d910800000000000000
+      internalID: 1860886765237951537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_tclap_28
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ff83b5b9f2af3c0800000000000000
+      internalID: -4325092147839041651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_tclap_0: 4220849057072160409
+      fx_tclap_1: -592404306725798601
+      fx_tclap_10: -6108017402593413739
+      fx_tclap_11: -829958434008667230
+      fx_tclap_12: 8584144961745029800
+      fx_tclap_13: 9116090588300166805
+      fx_tclap_14: 7472037114807954302
+      fx_tclap_15: -1636867592508455523
+      fx_tclap_16: 67573293968269433
+      fx_tclap_17: -6653536015639985422
+      fx_tclap_18: 1951412291289119479
+      fx_tclap_19: -2686958097716568934
+      fx_tclap_2: 6619628277873824098
+      fx_tclap_20: -9085352807539182848
+      fx_tclap_21: 3953647658461327622
+      fx_tclap_22: 3771704246688681626
+      fx_tclap_23: 2832976468686176095
+      fx_tclap_24: 2157421299259648037
+      fx_tclap_25: -7843135600008470061
+      fx_tclap_26: -8913338623631720852
+      fx_tclap_27: 1860886765237951537
+      fx_tclap_28: -4325092147839041651
+      fx_tclap_3: -4044829672468845827
+      fx_tclap_4: -5216554383276027146
+      fx_tclap_5: 5818554749786989925
+      fx_tclap_6: 5554883583150893752
+      fx_tclap_7: -8824165031134310826
+      fx_tclap_8: -8527935789745583662
+      fx_tclap_9: -687110088569880091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

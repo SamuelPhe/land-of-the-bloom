@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 3dc9374601bfd404ab4717f1ffc1ce5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -149011485880669335
+    second: fx_rockshat_0
+  - first:
+      213: -5076079838870813707
+    second: fx_rockshat_1
+  - first:
+      213: -8297307863540993870
+    second: fx_rockshat_2
+  - first:
+      213: 7972461001094100943
+    second: fx_rockshat_3
+  - first:
+      213: 6687123659766307433
+    second: fx_rockshat_4
+  - first:
+      213: 1280444578286682022
+    second: fx_rockshat_5
+  - first:
+      213: 2564557159583030484
+    second: fx_rockshat_6
+  - first:
+      213: 1685786277317289015
+    second: fx_rockshat_7
+  - first:
+      213: 7311781161246125418
+    second: fx_rockshat_8
+  - first:
+      213: -474624532963540804
+    second: fx_rockshat_9
+  - first:
+      213: -8313300816169804077
+    second: fx_rockshat_10
+  - first:
+      213: 6414985318177470181
+    second: fx_rockshat_11
+  - first:
+      213: -4229039940489103603
+    second: fx_rockshat_12
+  - first:
+      213: -2820688972766909882
+    second: fx_rockshat_13
+  - first:
+      213: 738714666295649154
+    second: fx_rockshat_14
+  - first:
+      213: 4973266355506947771
+    second: fx_rockshat_15
+  - first:
+      213: 7876024522830492866
+    second: fx_rockshat_16
+  - first:
+      213: 3554358301554387141
+    second: fx_rockshat_17
+  - first:
+      213: -7851242815639608805
+    second: fx_rockshat_18
+  - first:
+      213: -442139940712915654
+    second: fx_rockshat_19
+  - first:
+      213: -491855252570977283
+    second: fx_rockshat_20
+  - first:
+      213: 465083423471396539
+    second: fx_rockshat_21
+  - first:
+      213: -5899907720405394569
+    second: fx_rockshat_22
+  - first:
+      213: -1439166193830919891
+    second: fx_rockshat_23
+  - first:
+      213: 9050218025087470102
+    second: fx_rockshat_24
+  - first:
+      213: -6303357368840409658
+    second: fx_rockshat_25
+  - first:
+      213: -4183947068772551041
+    second: fx_rockshat_26
+  - first:
+      213: 8049218081493309788
+    second: fx_rockshat_27
+  - first:
+      213: -294978879899272579
+    second: fx_rockshat_28
+  - first:
+      213: 8930806157035776785
+    second: fx_rockshat_29
+  - first:
+      213: -4880253004976464182
+    second: fx_rockshat_30
+  - first:
+      213: 9002834252461078342
+    second: fx_rockshat_31
+  - first:
+      213: 377796582275585236
+    second: fx_rockshat_32
+  - first:
+      213: 413267978605859898
+    second: fx_rockshat_33
+  - first:
+      213: 2239794440488372784
+    second: fx_rockshat_34
+  - first:
+      213: -7964687854340384645
+    second: fx_rockshat_35
+  - first:
+      213: 6604863308438913978
+    second: fx_rockshat_36
+  - first:
+      213: 4364033915022548772
+    second: fx_rockshat_37
+  - first:
+      213: -2502476481489867491
+    second: fx_rockshat_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_rockshat_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 11
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b21a4d7da9eedf0800000000000000
+      internalID: -149011485880669335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f34590e7442e89b0800000000000000
+      internalID: -5076079838870813707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b07599857a0adc80800000000000000
+      internalID: -8297307863540993870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_3
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 29
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc77ed36a0fd3ae60800000000000000
+      internalID: 7972461001094100943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_4
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 24
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a1b75e98f6dcc50800000000000000
+      internalID: 6687123659766307433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_5
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 30
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af3a535f8d05c110800000000000000
+      internalID: 1280444578286682022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_6
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 27
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc91272623279320800000000000000
+      internalID: 2564557159583030484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_7
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 7
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734a9b200bd156710800000000000000
+      internalID: 1685786277317289015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_8
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 34
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6de7770a3aa87560800000000000000
+      internalID: 7311781161246125418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_9
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 28
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0c50f708bc969f0800000000000000
+      internalID: -474624532963540804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_10
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 32
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dedb3514f831ac80800000000000000
+      internalID: -8313300816169804077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_11
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 26
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e67059a82b960950800000000000000
+      internalID: 6414985318177470181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 28
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07353e949e6f45c0800000000000000
+      internalID: -4229039940489103603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_13
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 23
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64aed5ce256ead8d0800000000000000
+      internalID: -2820688972766909882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_14
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 11
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2836cea3311704a00800000000000000
+      internalID: 738714666295649154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_15
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 3
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6a46d9667940540800000000000000
+      internalID: 4973266355506947771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_16
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 6
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4b39513924d4d60800000000000000
+      internalID: 7876024522830492866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_17
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 8
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c82c902b0e935130800000000000000
+      internalID: 3554358301554387141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 23
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12a670c148ca0390800000000000000
+      internalID: -7851242815639608805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_19
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 7
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d5bc401143dd9f0800000000000000
+      internalID: -442139940712915654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_20
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 8
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbc895f0449c29f0800000000000000
+      internalID: -491855252570977283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_21
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 7
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb66fe6d8ee447600800000000000000
+      internalID: 465083423471396539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_22
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 7
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bd6a5ff215f1ea0800000000000000
+      internalID: -5899907720405394569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_23
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 6
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2105f3c8fd070ce0800000000000000
+      internalID: -1439166193830919891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_24
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 7
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a0d2df755d89d70800000000000000
+      internalID: 9050218025087470102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_25
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 6
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd2de1aed9f588a0800000000000000
+      internalID: -6303357368840409658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_26
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 15
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7676c6fe42afe5c0800000000000000
+      internalID: -4183947068772551041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_27
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 7
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c595f03d23194bf60800000000000000
+      internalID: 8049218081493309788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_28
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 10
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a7c57854608ebf0800000000000000
+      internalID: -294978879899272579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_29
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 6
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b2df3e1e890fb70800000000000000
+      internalID: 8930806157035776785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_30
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 5
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace5858afbbd54cb0800000000000000
+      internalID: -4880253004976464182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_31
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 6
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64779a5bd0e70fc70800000000000000
+      internalID: 9002834252461078342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_32
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 6
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d494eb6df33e3500800000000000000
+      internalID: 377796582275585236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_33
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 5
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3498d579093cb500800000000000000
+      internalID: 413267978605859898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_34
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 6
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a443b3d29551f10800000000000000
+      internalID: 2239794440488372784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_35
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 5
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b785c2f589eb77190800000000000000
+      internalID: -7964687854340384645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_36
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 6
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab343895f2039ab50800000000000000
+      internalID: 6604863308438913978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_37
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 5
+        width: 45
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f1dac59b9209c30800000000000000
+      internalID: 4364033915022548772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_rockshat_38
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 5
+        width: 88
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de60616ea654dd0800000000000000
+      internalID: -2502476481489867491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_rockshat_0: -149011485880669335
+      fx_rockshat_1: -5076079838870813707
+      fx_rockshat_10: -8313300816169804077
+      fx_rockshat_11: 6414985318177470181
+      fx_rockshat_12: -4229039940489103603
+      fx_rockshat_13: -2820688972766909882
+      fx_rockshat_14: 738714666295649154
+      fx_rockshat_15: 4973266355506947771
+      fx_rockshat_16: 7876024522830492866
+      fx_rockshat_17: 3554358301554387141
+      fx_rockshat_18: -7851242815639608805
+      fx_rockshat_19: -442139940712915654
+      fx_rockshat_2: -8297307863540993870
+      fx_rockshat_20: -491855252570977283
+      fx_rockshat_21: 465083423471396539
+      fx_rockshat_22: -5899907720405394569
+      fx_rockshat_23: -1439166193830919891
+      fx_rockshat_24: 9050218025087470102
+      fx_rockshat_25: -6303357368840409658
+      fx_rockshat_26: -4183947068772551041
+      fx_rockshat_27: 8049218081493309788
+      fx_rockshat_28: -294978879899272579
+      fx_rockshat_29: 8930806157035776785
+      fx_rockshat_3: 7972461001094100943
+      fx_rockshat_30: -4880253004976464182
+      fx_rockshat_31: 9002834252461078342
+      fx_rockshat_32: 377796582275585236
+      fx_rockshat_33: 413267978605859898
+      fx_rockshat_34: 2239794440488372784
+      fx_rockshat_35: -7964687854340384645
+      fx_rockshat_36: 6604863308438913978
+      fx_rockshat_37: 4364033915022548772
+      fx_rockshat_38: -2502476481489867491
+      fx_rockshat_4: 6687123659766307433
+      fx_rockshat_5: 1280444578286682022
+      fx_rockshat_6: 2564557159583030484
+      fx_rockshat_7: 1685786277317289015
+      fx_rockshat_8: 7311781161246125418
+      fx_rockshat_9: -474624532963540804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: 99a44778add64ee45b1bc322ffcc07eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6951922183421643332
+    second: fx_crater_0
+  - first:
+      213: 3617134448375880505
+    second: fx_crater_1
+  - first:
+      213: -5369899137502899310
+    second: fx_crater_2
+  - first:
+      213: 3352892474610597294
+    second: fx_crater_3
+  - first:
+      213: 1340217048776939027
+    second: fx_crater_4
+  - first:
+      213: -9111004690121461975
+    second: fx_crater_5
+  - first:
+      213: 2519181683098287770
+    second: fx_crater_6
+  - first:
+      213: -3729617274813925632
+    second: fx_crater_7
+  - first:
+      213: -8160995673965675283
+    second: fx_crater_8
+  - first:
+      213: -7366616811821941022
+    second: fx_crater_9
+  - first:
+      213: -8025154173315488533
+    second: fx_crater_10
+  - first:
+      213: -3160363506305764017
+    second: fx_crater_11
+  - first:
+      213: 7769749154396132751
+    second: fx_crater_12
+  - first:
+      213: 3262233893127085924
+    second: fx_crater_13
+  - first:
+      213: -5423294102160694
+    second: fx_crater_14
+  - first:
+      213: -6645871024214462143
+    second: fx_crater_15
+  - first:
+      213: -4457777796550245616
+    second: fx_crater_16
+  - first:
+      213: -7784020202074051365
+    second: fx_crater_17
+  - first:
+      213: -3430925250066909339
+    second: fx_crater_18
+  - first:
+      213: -8075722818515962504
+    second: fx_crater_19
+  - first:
+      213: -2692339053836649128
+    second: fx_crater_20
+  - first:
+      213: 8029215868073105625
+    second: fx_crater_21
+  - first:
+      213: 8365383924003255631
+    second: fx_crater_22
+  - first:
+      213: 4845137681051734634
+    second: fx_crater_23
+  - first:
+      213: 5515881320051366971
+    second: fx_crater_24
+  - first:
+      213: -373579035762455696
+    second: fx_crater_25
+  - first:
+      213: 3873501589765954164
+    second: fx_crater_26
+  - first:
+      213: -8856339087735321955
+    second: fx_crater_27
+  - first:
+      213: -3457449818532185014
+    second: fx_crater_28
+  - first:
+      213: 6360598700122873875
+    second: fx_crater_29
+  - first:
+      213: -244724222545803129
+    second: fx_crater_30
+  - first:
+      213: 1821727941147177317
+    second: fx_crater_31
+  - first:
+      213: 5695000202512923012
+    second: fx_crater_32
+  - first:
+      213: -8343127659567514853
+    second: fx_crater_33
+  - first:
+      213: 6702230337146181759
+    second: fx_crater_34
+  - first:
+      213: 5956926610826775831
+    second: fx_crater_35
+  - first:
+      213: -8069055237401692653
+    second: fx_crater_36
+  - first:
+      213: -2216784999244881441
+    second: fx_crater_37
+  - first:
+      213: 7581709157243260281
+    second: fx_crater_38
+  - first:
+      213: 3069238309706893360
+    second: fx_crater_39
+  - first:
+      213: -842085470914376684
+    second: fx_crater_40
+  - first:
+      213: 284163680789331789
+    second: fx_crater_41
+  - first:
+      213: -5570247674739381479
+    second: fx_crater_42
+  - first:
+      213: 7605269207086339470
+    second: fx_crater_43
+  - first:
+      213: 5914808863830127591
+    second: fx_crater_44
+  - first:
+      213: 1938902269439472736
+    second: fx_crater_45
+  - first:
+      213: 1693854329012468451
+    second: fx_crater_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_crater_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 21
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5bef66b9fc58f90800000000000000
+      internalID: -6951922183421643332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 5
+        width: 76
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bd54ccd94a23230800000000000000
+      internalID: 3617134448375880505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 12
+        width: 74
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29396757f294a75b0800000000000000
+      internalID: -5369899137502899310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 8
+        width: 76
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadbe37f0fdd78e20800000000000000
+      internalID: 3352892474610597294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_4
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 40
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316954a1e48699210800000000000000
+      internalID: 1340217048776939027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_5
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 15
+        width: 80
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f646aa1853f8180800000000000000
+      internalID: -9111004690121461975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_6
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e7eb1c46ee5f220800000000000000
+      internalID: 2519181683098287770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_7
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0073e8259dcbd3cc0800000000000000
+      internalID: -3729617274813925632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_8
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decb6cf5ca15ebe80800000000000000
+      internalID: -8160995673965675283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_9
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eebee62a0584c990800000000000000
+      internalID: -7366616811821941022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_10
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 34
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be469c76ccce0a090800000000000000
+      internalID: -8025154173315488533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_11
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 8
+        width: 81
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f457985a2222424d0800000000000000
+      internalID: -3160363506305764017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_12
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 15
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f855ca5a0b1b3db60800000000000000
+      internalID: 7769749154396132751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_13
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 18
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f54161178c54d20800000000000000
+      internalID: 3262233893127085924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_14
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 10
+        width: 64
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca3781fa8bbceff0800000000000000
+      internalID: -5423294102160694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_15
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 15
+        width: 82
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b2aac38f15c3a0800000000000000
+      internalID: -6645871024214462143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_16
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 13
+        width: 85
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013cffc56bac222c0800000000000000
+      internalID: -4457777796550245616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_17
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 13
+        width: 88
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc69e22eda99f390800000000000000
+      internalID: -7784020202074051365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_18
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 28
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567f7d2b9a7e260d0800000000000000
+      internalID: -3430925250066909339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_19
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 32
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875f6d132e44def80800000000000000
+      internalID: -8075722818515962504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_20
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 15
+        width: 77
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85db72925e3e2aad0800000000000000
+      internalID: -2692339053836649128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_21
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d85d699a418d6f60800000000000000
+      internalID: 8029215868073105625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_22
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 29
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f453aff6b50d71470800000000000000
+      internalID: 8365383924003255631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_23
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 33
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d2fedc036d3340800000000000000
+      internalID: 4845137681051734634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_24
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 15
+        width: 78
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cdfd016d85c8c40800000000000000
+      internalID: 5515881320051366971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_25
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 8
+        width: 69
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b88d5a8d7c0daf0800000000000000
+      internalID: -373579035762455696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_26
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 30
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a19e65c2171c530800000000000000
+      internalID: 3873501589765954164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_27
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a0129c586f71580800000000000000
+      internalID: -8856339087735321955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_28
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 18
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c76a955bba400d0800000000000000
+      internalID: -3457449818532185014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_29
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 13
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310a2af51d2654850800000000000000
+      internalID: 6360598700122873875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_30
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 15
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788493fbd909a9cf0800000000000000
+      internalID: -244724222545803129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_31
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5613b7919e3184910800000000000000
+      internalID: 1821727941147177317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_32
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4897f82c284b80f40800000000000000
+      internalID: 5695000202512923012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_33
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 18
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bfdbfe891473c80800000000000000
+      internalID: -8343127659567514853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_34
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 9
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78d1705bfa130d50800000000000000
+      internalID: 6702230337146181759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_35
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dc66ff0314ba250800000000000000
+      internalID: 5956926610826775831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_36
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316baa56305f40090800000000000000
+      internalID: -8069055237401692653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_37
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd12898c9c56c31e0800000000000000
+      internalID: -2216784999244881441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_38
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d8fc31f44a73960800000000000000
+      internalID: 7581709157243260281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_39
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038891d2bff189a20800000000000000
+      internalID: 3069238309706893360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_40
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 10
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c81abc9bf4054f0800000000000000
+      internalID: -842085470914376684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_41
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ff383bc5d81f300800000000000000
+      internalID: 284163680789331789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_42
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 10
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ba634904182b2b0800000000000000
+      internalID: -5570247674739381479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_43
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 9
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851995ac085b8960800000000000000
+      internalID: 7605269207086339470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_44
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e33dead25f951250800000000000000
+      internalID: 5914808863830127591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_45
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0647320675d58ea10800000000000000
+      internalID: 1938902269439472736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_crater_46
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 10
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eabb0ea987c18710800000000000000
+      internalID: 1693854329012468451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_crater_0: -6951922183421643332
+      fx_crater_1: 3617134448375880505
+      fx_crater_10: -8025154173315488533
+      fx_crater_11: -3160363506305764017
+      fx_crater_12: 7769749154396132751
+      fx_crater_13: 3262233893127085924
+      fx_crater_14: -5423294102160694
+      fx_crater_15: -6645871024214462143
+      fx_crater_16: -4457777796550245616
+      fx_crater_17: -7784020202074051365
+      fx_crater_18: -3430925250066909339
+      fx_crater_19: -8075722818515962504
+      fx_crater_2: -5369899137502899310
+      fx_crater_20: -2692339053836649128
+      fx_crater_21: 8029215868073105625
+      fx_crater_22: 8365383924003255631
+      fx_crater_23: 4845137681051734634
+      fx_crater_24: 5515881320051366971
+      fx_crater_25: -373579035762455696
+      fx_crater_26: 3873501589765954164
+      fx_crater_27: -8856339087735321955
+      fx_crater_28: -3457449818532185014
+      fx_crater_29: 6360598700122873875
+      fx_crater_3: 3352892474610597294
+      fx_crater_30: -244724222545803129
+      fx_crater_31: 1821727941147177317
+      fx_crater_32: 5695000202512923012
+      fx_crater_33: -8343127659567514853
+      fx_crater_34: 6702230337146181759
+      fx_crater_35: 5956926610826775831
+      fx_crater_36: -8069055237401692653
+      fx_crater_37: -2216784999244881441
+      fx_crater_38: 7581709157243260281
+      fx_crater_39: 3069238309706893360
+      fx_crater_4: 1340217048776939027
+      fx_crater_40: -842085470914376684
+      fx_crater_41: 284163680789331789
+      fx_crater_42: -5570247674739381479
+      fx_crater_43: 7605269207086339470
+      fx_crater_44: 5914808863830127591
+      fx_crater_45: 1938902269439472736
+      fx_crater_46: 1693854329012468451
+      fx_crater_5: -9111004690121461975
+      fx_crater_6: 2519181683098287770
+      fx_crater_7: -3729617274813925632
+      fx_crater_8: -8160995673965675283
+      fx_crater_9: -7366616811821941022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

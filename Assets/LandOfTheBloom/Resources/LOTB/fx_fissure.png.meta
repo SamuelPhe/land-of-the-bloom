@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 807baea29f7062d4ba808e66616cf81c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7808031519050883970
+    second: fx_fissure_0
+  - first:
+      213: 1442952891145944989
+    second: fx_fissure_1
+  - first:
+      213: -6989977507856179612
+    second: fx_fissure_2
+  - first:
+      213: 5926261179521732143
+    second: fx_fissure_3
+  - first:
+      213: -8926747046989931333
+    second: fx_fissure_4
+  - first:
+      213: 7724063523860989139
+    second: fx_fissure_5
+  - first:
+      213: -4494055119807494555
+    second: fx_fissure_6
+  - first:
+      213: -1178906859751117521
+    second: fx_fissure_7
+  - first:
+      213: -7361815083265238675
+    second: fx_fissure_8
+  - first:
+      213: -240559485903385978
+    second: fx_fissure_9
+  - first:
+      213: 4635935795654779180
+    second: fx_fissure_10
+  - first:
+      213: -234021893857517922
+    second: fx_fissure_11
+  - first:
+      213: 3415550546192444125
+    second: fx_fissure_12
+  - first:
+      213: -7658407506675581128
+    second: fx_fissure_13
+  - first:
+      213: -1097030709908845148
+    second: fx_fissure_14
+  - first:
+      213: 6369665620779210190
+    second: fx_fissure_15
+  - first:
+      213: -681534270064016235
+    second: fx_fissure_16
+  - first:
+      213: 6364456355792847751
+    second: fx_fissure_17
+  - first:
+      213: 5257384019621338315
+    second: fx_fissure_18
+  - first:
+      213: -6558875188098388374
+    second: fx_fissure_19
+  - first:
+      213: -5100020974389656953
+    second: fx_fissure_20
+  - first:
+      213: 8580601099307092114
+    second: fx_fissure_21
+  - first:
+      213: -7979505304353034630
+    second: fx_fissure_22
+  - first:
+      213: -2575314692625467586
+    second: fx_fissure_23
+  - first:
+      213: 3827968987964399307
+    second: fx_fissure_24
+  - first:
+      213: 2268915747344794638
+    second: fx_fissure_25
+  - first:
+      213: -4213912151327962002
+    second: fx_fissure_26
+  - first:
+      213: 4136200512862657822
+    second: fx_fissure_27
+  - first:
+      213: 4338732962145566029
+    second: fx_fissure_28
+  - first:
+      213: -1033555925863771439
+    second: fx_fissure_29
+  - first:
+      213: 5922636742928308780
+    second: fx_fissure_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_fissure_0
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 2
+        width: 79
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283e4104c43bb5c60800000000000000
+      internalID: 7808031519050883970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 2
+        width: 94
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f70686206660410800000000000000
+      internalID: 1442952891145944989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_2
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 2
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e1348bd7c9efe90800000000000000
+      internalID: -6989977507856179612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_3
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 2
+        width: 106
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e8493e42f4e3250800000000000000
+      internalID: 5926261179521732143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_4
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2
+        width: 104
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcd5605bd2dd1480800000000000000
+      internalID: -8926747046989931333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_5
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 2
+        width: 104
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d44942e9d2613b60800000000000000
+      internalID: 7724063523860989139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_6
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 2
+        width: 104
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56649d6dda8e1a1c0800000000000000
+      internalID: -4494055119807494555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_7
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 2
+        width: 104
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d6349057ea3afe0800000000000000
+      internalID: -1178906859751117521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_8
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 2
+        width: 103
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69dcd3bf2495d990800000000000000
+      internalID: -7361815083265238675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_9
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 21
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac06f0c6c59acf0800000000000000
+      internalID: -240559485903385978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_10
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 3
+        width: 94
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21658d3b07265040800000000000000
+      internalID: 4635935795654779180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_11
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 23
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e55f2d35690ccf0800000000000000
+      internalID: -234021893857517922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_12
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 4
+        width: 85
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda213a1029766f20800000000000000
+      internalID: 3415550546192444125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_13
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fba6bd2fed7b590800000000000000
+      internalID: -7658407506675581128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_14
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 5
+        width: 60
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4034b16096c0f0800000000000000
+      internalID: -1097030709908845148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 3
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec510985229956850800000000000000
+      internalID: 6369665620779210190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_16
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 5
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594449a3134ba86f0800000000000000
+      internalID: -681534270064016235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_17
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 46
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7838283d557135850800000000000000
+      internalID: 6364456355792847751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_18
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2
+        width: 63
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc585939eaf5f840800000000000000
+      internalID: 5257384019621338315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_19
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 8
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ea54f44c13af4a0800000000000000
+      internalID: -6558875188098388374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_20
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 7
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7828672e1f51939b0800000000000000
+      internalID: -5100020974389656953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_21
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 10
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2988683ec3b641770800000000000000
+      internalID: 8580601099307092114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_22
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 9
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e21b2f33a134190800000000000000
+      internalID: -7979505304353034630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_23
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 9
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37f6318ee4a24cd0800000000000000
+      internalID: -2575314692625467586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_24
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 10
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce54da538daf1530800000000000000
+      internalID: 3827968987964399307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_25
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 7
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04c6c9d9decc7f10800000000000000
+      internalID: 2268915747344794638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_26
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 13
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c0561893d2585c0800000000000000
+      internalID: -4213912151327962002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_27
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 11
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d97f0b37cb66930800000000000000
+      internalID: 4136200512862657822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_28
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 11
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4df6f734a6463c30800000000000000
+      internalID: 4338732962145566029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_29
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 12
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2d3678c5218a1f0800000000000000
+      internalID: -1033555925863771439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fissure_30
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 12
+        width: 237
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a1bebfcbe613250800000000000000
+      internalID: 5922636742928308780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_fissure_0: 7808031519050883970
+      fx_fissure_1: 1442952891145944989
+      fx_fissure_10: 4635935795654779180
+      fx_fissure_11: -234021893857517922
+      fx_fissure_12: 3415550546192444125
+      fx_fissure_13: -7658407506675581128
+      fx_fissure_14: -1097030709908845148
+      fx_fissure_15: 6369665620779210190
+      fx_fissure_16: -681534270064016235
+      fx_fissure_17: 6364456355792847751
+      fx_fissure_18: 5257384019621338315
+      fx_fissure_19: -6558875188098388374
+      fx_fissure_2: -6989977507856179612
+      fx_fissure_20: -5100020974389656953
+      fx_fissure_21: 8580601099307092114
+      fx_fissure_22: -7979505304353034630
+      fx_fissure_23: -2575314692625467586
+      fx_fissure_24: 3827968987964399307
+      fx_fissure_25: 2268915747344794638
+      fx_fissure_26: -4213912151327962002
+      fx_fissure_27: 4136200512862657822
+      fx_fissure_28: 4338732962145566029
+      fx_fissure_29: -1033555925863771439
+      fx_fissure_3: 5926261179521732143
+      fx_fissure_30: 5922636742928308780
+      fx_fissure_4: -8926747046989931333
+      fx_fissure_5: 7724063523860989139
+      fx_fissure_6: -4494055119807494555
+      fx_fissure_7: -1178906859751117521
+      fx_fissure_8: -7361815083265238675
+      fx_fissure_9: -240559485903385978
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

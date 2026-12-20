@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 075b184739267424ea640211fd749f24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8897615860878412536
+    second: fx_radiant_0
+  - first:
+      213: 5856311581588659806
+    second: fx_radiant_1
+  - first:
+      213: -6946437590771000014
+    second: fx_radiant_2
+  - first:
+      213: 2256079174977820407
+    second: fx_radiant_3
+  - first:
+      213: 2563226488531293421
+    second: fx_radiant_4
+  - first:
+      213: 7664837062610079298
+    second: fx_radiant_5
+  - first:
+      213: -7531061728078976499
+    second: fx_radiant_6
+  - first:
+      213: 2143079252059289112
+    second: fx_radiant_7
+  - first:
+      213: 2153175317398752154
+    second: fx_radiant_8
+  - first:
+      213: 523121789220149541
+    second: fx_radiant_9
+  - first:
+      213: -6296021460664730158
+    second: fx_radiant_10
+  - first:
+      213: -7525941244137017260
+    second: fx_radiant_11
+  - first:
+      213: -3075222701680770304
+    second: fx_radiant_12
+  - first:
+      213: -3936626900780599097
+    second: fx_radiant_13
+  - first:
+      213: -5515155085323707861
+    second: fx_radiant_14
+  - first:
+      213: 3111884340025224138
+    second: fx_radiant_15
+  - first:
+      213: 8294718734639881793
+    second: fx_radiant_16
+  - first:
+      213: -6987638896565923517
+    second: fx_radiant_17
+  - first:
+      213: -6678132024841840276
+    second: fx_radiant_18
+  - first:
+      213: 1986748663172010661
+    second: fx_radiant_19
+  - first:
+      213: -2507452021116339353
+    second: fx_radiant_20
+  - first:
+      213: -7981172989694055341
+    second: fx_radiant_21
+  - first:
+      213: -1680258171656733751
+    second: fx_radiant_22
+  - first:
+      213: -9005838554936522752
+    second: fx_radiant_23
+  - first:
+      213: -7070197151454361063
+    second: fx_radiant_24
+  - first:
+      213: 8568435726936352790
+    second: fx_radiant_25
+  - first:
+      213: 6823461111810989489
+    second: fx_radiant_26
+  - first:
+      213: -7803133482260815373
+    second: fx_radiant_27
+  - first:
+      213: 2809337411394997989
+    second: fx_radiant_28
+  - first:
+      213: -8772532081809557992
+    second: fx_radiant_29
+  - first:
+      213: -145684329031150190
+    second: fx_radiant_30
+  - first:
+      213: -1539919634525515335
+    second: fx_radiant_31
+  - first:
+      213: -3091809396488752663
+    second: fx_radiant_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_radiant_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805f5702481558480800000000000000
+      internalID: -8897615860878412536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 22
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e199afa5cc54150800000000000000
+      internalID: 5856311581588659806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 11
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d9ca3a0db499f90800000000000000
+      internalID: -6946437590771000014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 8
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f695b17e043f4f10800000000000000
+      internalID: 2256079174977820407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_4
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 5
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de497c729e8629320800000000000000
+      internalID: 2563226488531293421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_5
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 4
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e4f1ac2b8fe5a60800000000000000
+      internalID: 7664837062610079298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_6
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 36
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a2054724b4c7790800000000000000
+      internalID: -7531061728078976499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_7
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816f088a93fbdbd10800000000000000
+      internalID: 2143079252059289112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_8
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 23
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b01bc0b8d91ed10800000000000000
+      internalID: 2153175317398752154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_9
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 33
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529dbb4ee70824700800000000000000
+      internalID: 523121789220149541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_10
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 4
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddb7dad6d900a8a0800000000000000
+      internalID: -6296021460664730158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 55
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45070c6005c7e8790800000000000000
+      internalID: -7525941244137017260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 41
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003c91dfe3d9255d0800000000000000
+      internalID: -3075222701680770304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_13
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 49
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8b9bdd0ba4e59c0800000000000000
+      internalID: -3936626900780599097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_14
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a5712abab3673b0800000000000000
+      internalID: -5515155085323707861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_15
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 33
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbed4dd152af2b20800000000000000
+      internalID: 3111884340025224138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_16
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 31
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14edcf9edb2cc1370800000000000000
+      internalID: 8294718734639881793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_17
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 52
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3415c77127be60f90800000000000000
+      internalID: -6987638896565923517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_18
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 22
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6954204e428253a0800000000000000
+      internalID: -6678132024841840276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_19
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 46
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a299560269529b10800000000000000
+      internalID: 1986748663172010661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b760efbadb33dd0800000000000000
+      internalID: -2507452021116339353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_21
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 33
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ce752b37d2d3190800000000000000
+      internalID: -7981172989694055341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 6
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbf37368168ea8e0800000000000000
+      internalID: -1680258171656733751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_23
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 52
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008cd7c9c85d40380800000000000000
+      internalID: -9005838554936522752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_24
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a8597762d91ed90800000000000000
+      internalID: -7070197151454361063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_25
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 34
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618aec865e239e670800000000000000
+      internalID: 8568435726936352790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_26
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 30
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd9f2c9abdc1be50800000000000000
+      internalID: 6823461111810989489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_27
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 50
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f123eec073b5b390800000000000000
+      internalID: -7803133482260815373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_28
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 5
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee0a6cbd75ccf620800000000000000
+      internalID: 2809337411394997989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_29
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 52
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816f50bec84b14680800000000000000
+      internalID: -8772532081809557992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_30
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 26
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295d1c6efdc6afdf0800000000000000
+      internalID: -145684329031150190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_31
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 12
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b11571504b11aae0800000000000000
+      internalID: -1539919634525515335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_radiant_32
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 10
+        width: 189
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1b2192cbfa715d0800000000000000
+      internalID: -3091809396488752663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_radiant_0: -8897615860878412536
+      fx_radiant_1: 5856311581588659806
+      fx_radiant_10: -6296021460664730158
+      fx_radiant_11: -7525941244137017260
+      fx_radiant_12: -3075222701680770304
+      fx_radiant_13: -3936626900780599097
+      fx_radiant_14: -5515155085323707861
+      fx_radiant_15: 3111884340025224138
+      fx_radiant_16: 8294718734639881793
+      fx_radiant_17: -6987638896565923517
+      fx_radiant_18: -6678132024841840276
+      fx_radiant_19: 1986748663172010661
+      fx_radiant_2: -6946437590771000014
+      fx_radiant_20: -2507452021116339353
+      fx_radiant_21: -7981172989694055341
+      fx_radiant_22: -1680258171656733751
+      fx_radiant_23: -9005838554936522752
+      fx_radiant_24: -7070197151454361063
+      fx_radiant_25: 8568435726936352790
+      fx_radiant_26: 6823461111810989489
+      fx_radiant_27: -7803133482260815373
+      fx_radiant_28: 2809337411394997989
+      fx_radiant_29: -8772532081809557992
+      fx_radiant_3: 2256079174977820407
+      fx_radiant_30: -145684329031150190
+      fx_radiant_31: -1539919634525515335
+      fx_radiant_32: -3091809396488752663
+      fx_radiant_4: 2563226488531293421
+      fx_radiant_5: 7664837062610079298
+      fx_radiant_6: -7531061728078976499
+      fx_radiant_7: 2143079252059289112
+      fx_radiant_8: 2153175317398752154
+      fx_radiant_9: 523121789220149541
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

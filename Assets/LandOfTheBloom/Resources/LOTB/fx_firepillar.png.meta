@@ -1,0 +1,1833 @@
+fileFormatVersion: 2
+guid: 742ce7e09cb3c004da3de00235790dfb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7657543485137635120
+    second: fx_firepillar_0
+  - first:
+      213: -6539496134925324466
+    second: fx_firepillar_1
+  - first:
+      213: -6406161315909176210
+    second: fx_firepillar_2
+  - first:
+      213: -4596554015502884044
+    second: fx_firepillar_3
+  - first:
+      213: -8083283018957437235
+    second: fx_firepillar_4
+  - first:
+      213: -4001048965120069367
+    second: fx_firepillar_5
+  - first:
+      213: -9139112617640244587
+    second: fx_firepillar_6
+  - first:
+      213: 6049828289619510564
+    second: fx_firepillar_7
+  - first:
+      213: -4759329427623005263
+    second: fx_firepillar_8
+  - first:
+      213: -1120360492037200059
+    second: fx_firepillar_9
+  - first:
+      213: -4556498775701859382
+    second: fx_firepillar_10
+  - first:
+      213: 4887468680825194529
+    second: fx_firepillar_11
+  - first:
+      213: -8632446816707832639
+    second: fx_firepillar_12
+  - first:
+      213: 388377906784061561
+    second: fx_firepillar_13
+  - first:
+      213: 8025282368234771211
+    second: fx_firepillar_14
+  - first:
+      213: 4875745578857212449
+    second: fx_firepillar_15
+  - first:
+      213: -2065133051679149399
+    second: fx_firepillar_16
+  - first:
+      213: -4266773458672347953
+    second: fx_firepillar_17
+  - first:
+      213: -9173325319632643012
+    second: fx_firepillar_18
+  - first:
+      213: 5609945596723457713
+    second: fx_firepillar_19
+  - first:
+      213: -589035019874661824
+    second: fx_firepillar_20
+  - first:
+      213: 7709784392821594478
+    second: fx_firepillar_21
+  - first:
+      213: -3699859467611867389
+    second: fx_firepillar_22
+  - first:
+      213: 932576372198851370
+    second: fx_firepillar_23
+  - first:
+      213: -2120955687292214857
+    second: fx_firepillar_24
+  - first:
+      213: -7037579451178300009
+    second: fx_firepillar_25
+  - first:
+      213: 8334972486547784794
+    second: fx_firepillar_26
+  - first:
+      213: 8762788467678000238
+    second: fx_firepillar_27
+  - first:
+      213: 4856506673172906225
+    second: fx_firepillar_28
+  - first:
+      213: 5641121127109809564
+    second: fx_firepillar_29
+  - first:
+      213: -4349762673997195944
+    second: fx_firepillar_30
+  - first:
+      213: -3854325084960093885
+    second: fx_firepillar_31
+  - first:
+      213: -3817249628391819424
+    second: fx_firepillar_32
+  - first:
+      213: 658787897193752747
+    second: fx_firepillar_33
+  - first:
+      213: 3619487234212657756
+    second: fx_firepillar_34
+  - first:
+      213: -3161113058817941176
+    second: fx_firepillar_35
+  - first:
+      213: -4705898924684803756
+    second: fx_firepillar_36
+  - first:
+      213: 188458748944180598
+    second: fx_firepillar_37
+  - first:
+      213: -5607894863460067413
+    second: fx_firepillar_38
+  - first:
+      213: 2416264098622420265
+    second: fx_firepillar_39
+  - first:
+      213: -726802351913016157
+    second: fx_firepillar_40
+  - first:
+      213: 8260400693063722185
+    second: fx_firepillar_41
+  - first:
+      213: 1182448095484279122
+    second: fx_firepillar_42
+  - first:
+      213: 7770818307742845178
+    second: fx_firepillar_43
+  - first:
+      213: -7462562488426214001
+    second: fx_firepillar_44
+  - first:
+      213: 3089021010767944673
+    second: fx_firepillar_45
+  - first:
+      213: 6538315614801680548
+    second: fx_firepillar_46
+  - first:
+      213: -7092391492460526235
+    second: fx_firepillar_47
+  - first:
+      213: 5502361506902617949
+    second: fx_firepillar_48
+  - first:
+      213: 461428249033936255
+    second: fx_firepillar_49
+  - first:
+      213: 2949268289097303186
+    second: fx_firepillar_50
+  - first:
+      213: -2413703881301977424
+    second: fx_firepillar_51
+  - first:
+      213: 1568584156879534586
+    second: fx_firepillar_52
+  - first:
+      213: 8802117049752117382
+    second: fx_firepillar_53
+  - first:
+      213: -7447683016871953790
+    second: fx_firepillar_54
+  - first:
+      213: -1388615076437575608
+    second: fx_firepillar_55
+  - first:
+      213: 7155947713668991747
+    second: fx_firepillar_56
+  - first:
+      213: -7079709762744150557
+    second: fx_firepillar_57
+  - first:
+      213: 8489770448233331459
+    second: fx_firepillar_58
+  - first:
+      213: -8088209362527686041
+    second: fx_firepillar_59
+  - first:
+      213: -1337632803890403733
+    second: fx_firepillar_60
+  - first:
+      213: 6822266357196626673
+    second: fx_firepillar_61
+  - first:
+      213: 3258568863826844311
+    second: fx_firepillar_62
+  - first:
+      213: 7367280919068614849
+    second: fx_firepillar_63
+  - first:
+      213: 5496815078265982178
+    second: fx_firepillar_64
+  - first:
+      213: -4701650720401165604
+    second: fx_firepillar_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_firepillar_0
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3
+        width: 64
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8b34c85c0fab590800000000000000
+      internalID: -7657543485137635120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_1
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 87
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f6cbbb9ea0f35a0800000000000000
+      internalID: -6539496134925324466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_2
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 94
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e647267793eb817a0800000000000000
+      internalID: -6406161315909176210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_3
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 102
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4332e0bf972c530c0800000000000000
+      internalID: -4596554015502884044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6481cdbe862df80800000000000000
+      internalID: -8083283018957437235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_5
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 0
+        width: 54
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901f2192a2b6978c0800000000000000
+      internalID: -4001048965120069367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_6
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 24
+        width: 42
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a434fce795b2180800000000000000
+      internalID: -9139112617640244587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_7
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 87
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42541eaa6ce45f350800000000000000
+      internalID: 6049828289619510564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_8
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 88
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3b7710a1773fdb0800000000000000
+      internalID: -4759329427623005263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_9
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 66
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547adb3811ea370f0800000000000000
+      internalID: -1120360492037200059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_10
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 103
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3d9ce318014c0c0800000000000000
+      internalID: -4556498775701859382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_11
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 90
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128ce6bced6c3d340800000000000000
+      internalID: 4887468680825194529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_12
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 91
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c49dab5b53633880800000000000000
+      internalID: -8632446816707832639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_13
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 92
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978497406abc36500800000000000000
+      internalID: 388377906784061561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_14
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 94
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03d6dc4bc78f5f60800000000000000
+      internalID: 8025282368234771211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_15
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a27fa65c02aa340800000000000000
+      internalID: 4875745578857212449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2feb85e6c2753e0800000000000000
+      internalID: -2065133051679149399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_17
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc415ca452069c4c0800000000000000
+      internalID: -4266773458672347953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c1332693dc1b080800000000000000
+      internalID: -9173325319632643012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bee7f52cc78add40800000000000000
+      internalID: 5609945596723457713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_20
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 62
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a0b1035c353d7f0800000000000000
+      internalID: -589035019874661824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_21
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 67
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e695bfc9e08aefa60800000000000000
+      internalID: 7709784392821594478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_22
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 69
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307f02aba6577acc0800000000000000
+      internalID: -3699859467611867389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 70
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23c5def44d21fc00800000000000000
+      internalID: 932576372198851370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_24
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 73
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b16a9a2a0ad092e0800000000000000
+      internalID: -2120955687292214857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_25
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 74
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dcded96ce755e90800000000000000
+      internalID: -7037579451178300009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_26
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 86
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54c551e055cba370800000000000000
+      internalID: 8334972486547784794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_27
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 77
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6436d12fadab9970800000000000000
+      internalID: 8762788467678000238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_28
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 3
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f009cf9617c56340800000000000000
+      internalID: 4856506673172906225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_29
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 29
+        width: 32
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95d454f6c9494e40800000000000000
+      internalID: 5641121127109809564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_30
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 35
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855d42fd4e982a3c0800000000000000
+      internalID: -4349762673997195944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_31
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 43
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349831e91cfa28ac0800000000000000
+      internalID: -3854325084960093885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_32
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 45
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067b6b800b7660bc0800000000000000
+      internalID: -3817249628391819424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_33
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 47
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba86f822a1c742900800000000000000
+      internalID: 658787897193752747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_34
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 49
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a7e4076700b3230800000000000000
+      internalID: 3619487234212657756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_35
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 51
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841ee4adb687124d0800000000000000
+      internalID: -3161113058817941176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_36
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 53
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45105456cd941beb0800000000000000
+      internalID: -4705898924684803756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_37
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 56
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675e1a1db3a8d9200800000000000000
+      internalID: 188458748944180598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_38
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 26
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba799b56551cc22b0800000000000000
+      internalID: -5607894863460067413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_39
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 29
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9253be1556b488120800000000000000
+      internalID: 2416264098622420265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_40
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 31
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a46e489c11e9e5f0800000000000000
+      internalID: -726802351913016157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_41
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 33
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c424743aa6d2a270800000000000000
+      internalID: 8260400693063722185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_42
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 36
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2597da82746e86010800000000000000
+      internalID: 1182448095484279122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_43
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 26
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af84d1f441e77db60800000000000000
+      internalID: 7770818307742845178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_44
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 38
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d433384f6af6890800000000000000
+      internalID: -7462562488426214001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_45
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb9a823e386eda20800000000000000
+      internalID: 3089021010767944673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_46
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 0
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8d4a10963ccba50800000000000000
+      internalID: 6538315614801680548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_47
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 0
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56543e3c383c29d90800000000000000
+      internalID: -7092391492460526235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_48
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 0
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fa6b443a05c5c40800000000000000
+      internalID: 5502361506902617949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_49
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d8ff83c82576600800000000000000
+      internalID: 461428249033936255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_50
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 21
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29408fe02e7ede820800000000000000
+      internalID: 2949268289097303186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_51
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 3
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6930abb1dc08ed0800000000000000
+      internalID: -2413703881301977424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_52
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 15
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af93c1fdafab4c510800000000000000
+      internalID: 1568584156879534586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_53
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 18
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68062e532d6672a70800000000000000
+      internalID: 8802117049752117382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_54
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 20
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a33a371c384a890800000000000000
+      internalID: -7447683016871953790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_55
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 23
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848bf27f1f5aabce0800000000000000
+      internalID: -1388615076437575608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_56
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b428028880f4360800000000000000
+      internalID: 7155947713668991747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_57
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e515ce0b71dfbd90800000000000000
+      internalID: -7079709762744150557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_58
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 3
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b7e8fed39b1d570800000000000000
+      internalID: 8489770448233331459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_59
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 3
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7627c8d1078e0cf80800000000000000
+      internalID: -8088209362527686041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_60
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 3
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66e33c4d06cf6de0800000000000000
+      internalID: -1337632803890403733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_61
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 3
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa9dcf1b1f8dae50800000000000000
+      internalID: 6822266357196626673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_62
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 3
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a1c84fd13c83d20800000000000000
+      internalID: 3258568863826844311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_63
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 4
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0299d56f6dd3660800000000000000
+      internalID: 7367280919068614849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_64
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 3
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec0e08b03c984c40800000000000000
+      internalID: 5496815078265982178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_firepillar_65
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 4
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd27788849160ceb0800000000000000
+      internalID: -4701650720401165604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_firepillar_0: -7657543485137635120
+      fx_firepillar_1: -6539496134925324466
+      fx_firepillar_10: -4556498775701859382
+      fx_firepillar_11: 4887468680825194529
+      fx_firepillar_12: -8632446816707832639
+      fx_firepillar_13: 388377906784061561
+      fx_firepillar_14: 8025282368234771211
+      fx_firepillar_15: 4875745578857212449
+      fx_firepillar_16: -2065133051679149399
+      fx_firepillar_17: -4266773458672347953
+      fx_firepillar_18: -9173325319632643012
+      fx_firepillar_19: 5609945596723457713
+      fx_firepillar_2: -6406161315909176210
+      fx_firepillar_20: -589035019874661824
+      fx_firepillar_21: 7709784392821594478
+      fx_firepillar_22: -3699859467611867389
+      fx_firepillar_23: 932576372198851370
+      fx_firepillar_24: -2120955687292214857
+      fx_firepillar_25: -7037579451178300009
+      fx_firepillar_26: 8334972486547784794
+      fx_firepillar_27: 8762788467678000238
+      fx_firepillar_28: 4856506673172906225
+      fx_firepillar_29: 5641121127109809564
+      fx_firepillar_3: -4596554015502884044
+      fx_firepillar_30: -4349762673997195944
+      fx_firepillar_31: -3854325084960093885
+      fx_firepillar_32: -3817249628391819424
+      fx_firepillar_33: 658787897193752747
+      fx_firepillar_34: 3619487234212657756
+      fx_firepillar_35: -3161113058817941176
+      fx_firepillar_36: -4705898924684803756
+      fx_firepillar_37: 188458748944180598
+      fx_firepillar_38: -5607894863460067413
+      fx_firepillar_39: 2416264098622420265
+      fx_firepillar_4: -8083283018957437235
+      fx_firepillar_40: -726802351913016157
+      fx_firepillar_41: 8260400693063722185
+      fx_firepillar_42: 1182448095484279122
+      fx_firepillar_43: 7770818307742845178
+      fx_firepillar_44: -7462562488426214001
+      fx_firepillar_45: 3089021010767944673
+      fx_firepillar_46: 6538315614801680548
+      fx_firepillar_47: -7092391492460526235
+      fx_firepillar_48: 5502361506902617949
+      fx_firepillar_49: 461428249033936255
+      fx_firepillar_5: -4001048965120069367
+      fx_firepillar_50: 2949268289097303186
+      fx_firepillar_51: -2413703881301977424
+      fx_firepillar_52: 1568584156879534586
+      fx_firepillar_53: 8802117049752117382
+      fx_firepillar_54: -7447683016871953790
+      fx_firepillar_55: -1388615076437575608
+      fx_firepillar_56: 7155947713668991747
+      fx_firepillar_57: -7079709762744150557
+      fx_firepillar_58: 8489770448233331459
+      fx_firepillar_59: -8088209362527686041
+      fx_firepillar_6: -9139112617640244587
+      fx_firepillar_60: -1337632803890403733
+      fx_firepillar_61: 6822266357196626673
+      fx_firepillar_62: 3258568863826844311
+      fx_firepillar_63: 7367280919068614849
+      fx_firepillar_64: 5496815078265982178
+      fx_firepillar_65: -4701650720401165604
+      fx_firepillar_7: 6049828289619510564
+      fx_firepillar_8: -4759329427623005263
+      fx_firepillar_9: -1120360492037200059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

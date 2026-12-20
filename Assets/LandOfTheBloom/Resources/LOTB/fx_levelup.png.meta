@@ -1,0 +1,2093 @@
+fileFormatVersion: 2
+guid: 1d55561c6920cfb4fb10e7164f41c14c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -68993483070960462
+    second: fx_levelup_0
+  - first:
+      213: 6178964150111133867
+    second: fx_levelup_1
+  - first:
+      213: -986998382093148630
+    second: fx_levelup_2
+  - first:
+      213: 3202660280854500795
+    second: fx_levelup_3
+  - first:
+      213: -5358303688263410385
+    second: fx_levelup_4
+  - first:
+      213: -6338124756063755138
+    second: fx_levelup_5
+  - first:
+      213: 2918944049813268795
+    second: fx_levelup_6
+  - first:
+      213: 474407478296255126
+    second: fx_levelup_7
+  - first:
+      213: -4026877823294995541
+    second: fx_levelup_8
+  - first:
+      213: 5465276800333168155
+    second: fx_levelup_9
+  - first:
+      213: 5737302586356423410
+    second: fx_levelup_10
+  - first:
+      213: -8799160558132812608
+    second: fx_levelup_11
+  - first:
+      213: 1368574848794298990
+    second: fx_levelup_12
+  - first:
+      213: 1943277576422868886
+    second: fx_levelup_13
+  - first:
+      213: -3263905966279077736
+    second: fx_levelup_14
+  - first:
+      213: 2121372763832081299
+    second: fx_levelup_15
+  - first:
+      213: -5332680814564765765
+    second: fx_levelup_16
+  - first:
+      213: 4033076589394886714
+    second: fx_levelup_17
+  - first:
+      213: 7595144548400622643
+    second: fx_levelup_18
+  - first:
+      213: -3325876809008488978
+    second: fx_levelup_19
+  - first:
+      213: -5073048832079386070
+    second: fx_levelup_20
+  - first:
+      213: -5362228670441116384
+    second: fx_levelup_21
+  - first:
+      213: -6457391229206715941
+    second: fx_levelup_22
+  - first:
+      213: -1888486225711516375
+    second: fx_levelup_23
+  - first:
+      213: -1587687725433178654
+    second: fx_levelup_24
+  - first:
+      213: -3651983679524475907
+    second: fx_levelup_25
+  - first:
+      213: -6489673517127195552
+    second: fx_levelup_26
+  - first:
+      213: 4115096862705077143
+    second: fx_levelup_27
+  - first:
+      213: -7286827988854629142
+    second: fx_levelup_28
+  - first:
+      213: 7489502177105880597
+    second: fx_levelup_29
+  - first:
+      213: 3085581811913297213
+    second: fx_levelup_30
+  - first:
+      213: -7629835835737315521
+    second: fx_levelup_31
+  - first:
+      213: 7659237367006141374
+    second: fx_levelup_32
+  - first:
+      213: -5448959767487386537
+    second: fx_levelup_33
+  - first:
+      213: -7487845252638251155
+    second: fx_levelup_34
+  - first:
+      213: 8936313838733011665
+    second: fx_levelup_35
+  - first:
+      213: -4904232239717050473
+    second: fx_levelup_36
+  - first:
+      213: -629154443558773400
+    second: fx_levelup_37
+  - first:
+      213: -7324875131961843413
+    second: fx_levelup_38
+  - first:
+      213: 9092745540736113591
+    second: fx_levelup_39
+  - first:
+      213: -1061282844799062650
+    second: fx_levelup_40
+  - first:
+      213: -8296350715199149243
+    second: fx_levelup_41
+  - first:
+      213: 6172668441016864109
+    second: fx_levelup_42
+  - first:
+      213: 3426981805317602766
+    second: fx_levelup_43
+  - first:
+      213: -684251409725170089
+    second: fx_levelup_44
+  - first:
+      213: -900186051991912053
+    second: fx_levelup_45
+  - first:
+      213: 2585097731886139498
+    second: fx_levelup_46
+  - first:
+      213: -7783786427683676723
+    second: fx_levelup_47
+  - first:
+      213: -5963922068042396084
+    second: fx_levelup_48
+  - first:
+      213: 5778355871207649988
+    second: fx_levelup_49
+  - first:
+      213: -1701554950021554694
+    second: fx_levelup_50
+  - first:
+      213: -9115621632753105165
+    second: fx_levelup_51
+  - first:
+      213: 4589181813909559055
+    second: fx_levelup_52
+  - first:
+      213: 4137180468962286688
+    second: fx_levelup_53
+  - first:
+      213: -2895614344179693761
+    second: fx_levelup_54
+  - first:
+      213: -2802323168788127802
+    second: fx_levelup_55
+  - first:
+      213: -2155290691543185907
+    second: fx_levelup_56
+  - first:
+      213: 4577848151983171809
+    second: fx_levelup_57
+  - first:
+      213: -527671262911233395
+    second: fx_levelup_58
+  - first:
+      213: 4374413306345886807
+    second: fx_levelup_59
+  - first:
+      213: 1712751831663950992
+    second: fx_levelup_60
+  - first:
+      213: 2073752863548404528
+    second: fx_levelup_61
+  - first:
+      213: 742968260483372206
+    second: fx_levelup_62
+  - first:
+      213: -4927268656145744562
+    second: fx_levelup_63
+  - first:
+      213: 7009737309748520366
+    second: fx_levelup_64
+  - first:
+      213: -3228980771175125167
+    second: fx_levelup_65
+  - first:
+      213: 8244542758577086060
+    second: fx_levelup_66
+  - first:
+      213: -3267809050789615174
+    second: fx_levelup_67
+  - first:
+      213: -7148125006957212306
+    second: fx_levelup_68
+  - first:
+      213: 2759761882574319907
+    second: fx_levelup_69
+  - first:
+      213: 5637028711499428266
+    second: fx_levelup_70
+  - first:
+      213: -3693123284712199883
+    second: fx_levelup_71
+  - first:
+      213: -2249778094848355416
+    second: fx_levelup_72
+  - first:
+      213: 2918154415201795092
+    second: fx_levelup_73
+  - first:
+      213: -2916289502380252014
+    second: fx_levelup_74
+  - first:
+      213: 5757462576786996128
+    second: fx_levelup_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_levelup_0
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 20
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0dbdeac2ea0ff0800000000000000
+      internalID: -68993483070960462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_1
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 28
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06f3f282710c550800000000000000
+      internalID: 6178964150111133867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 55
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ed379633a7d42f0800000000000000
+      internalID: -986998382093148630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_3
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 60
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5d5989e82227c20800000000000000
+      internalID: 3202660280854500795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_4
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 75
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dd46e5f2b73a5b0800000000000000
+      internalID: -5358303688263410385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_5
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 71
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74e5bc7d157a08a0800000000000000
+      internalID: -6338124756063755138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_6
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 62
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b392c58e52c228820800000000000000
+      internalID: 2918944049813268795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 69
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a13a6861f659600800000000000000
+      internalID: 474407478296255126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_8
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 60
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba38a9c74f7ad18c0800000000000000
+      internalID: -4026877823294995541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_9
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 53
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1eba0b2b4098db40800000000000000
+      internalID: 5465276800333168155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_10
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 75
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa54b40e4efe9f40800000000000000
+      internalID: 5737302586356423410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_11
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 56
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4add2a71a13e580800000000000000
+      internalID: -8799160558132812608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_12
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 74
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a0beee2972ef210800000000000000
+      internalID: 1368574848794298990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_13
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 77
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697caaae8a8e7fa10800000000000000
+      internalID: 1943277576422868886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_14
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 64
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89058ab01d644b2d0800000000000000
+      internalID: -3263905966279077736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_15
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 66
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b56680a41a07d10800000000000000
+      internalID: 2121372763832081299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_16
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 66
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf835b8d038ef5b0800000000000000
+      internalID: -5332680814564765765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_17
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 46
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3083d63acd58f730800000000000000
+      internalID: 4033076589394886714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_18
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 14
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ce929d9bf576960800000000000000
+      internalID: 7595144548400622643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_19
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 39
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedd658d9ac18d1d0800000000000000
+      internalID: -3325876809008488978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_20
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 54
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aa2b327f8e899b0800000000000000
+      internalID: -5073048832079386070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_21
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 56
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d21fd3f698595b0800000000000000
+      internalID: -5362228670441116384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_22
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 57
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd12967c3ecb266a0800000000000000
+      internalID: -6457391229206715941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_23
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 54
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9253f3988cfbac5e0800000000000000
+      internalID: -1888486225711516375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_24
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 63
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5be47fc6667f9e0800000000000000
+      internalID: -1587687725433178654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_25
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb6b68413c815dc0800000000000000
+      internalID: -3651983679524475907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_26
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 58
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064af57e15c00f5a0800000000000000
+      internalID: -6489673517127195552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_27
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 52
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b4cdd3bc2cb1930800000000000000
+      internalID: 4115096862705077143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_28
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 67
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec12f82d8cffda90800000000000000
+      internalID: -7286827988854629142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_29
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 46
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51629ea8c8e00f760800000000000000
+      internalID: 7489502177105880597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_30
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 47
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d8f705f4032da20800000000000000
+      internalID: 3085581811913297213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_31
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 48
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37e4546bb06d1690800000000000000
+      internalID: -7629835835737315521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_32
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 58
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb9cce0ec31b4a60800000000000000
+      internalID: 7659237367006141374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_33
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 42
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ce48716f76164b0800000000000000
+      internalID: -5448959767487386537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_34
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67e66f3a64d51890800000000000000
+      internalID: -7487845252638251155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_35
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 45
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daa617f61a240c70800000000000000
+      internalID: 8936313838733011665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_36
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79795aff2caa0fbb0800000000000000
+      internalID: -4904232239717050473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_37
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 45
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d12d2fd5bc447f0800000000000000
+      internalID: -629154443558773400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_38
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 49
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21625750e0d85a90800000000000000
+      internalID: -7324875131961843413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_39
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbd794d4ebef2e70800000000000000
+      internalID: 9092745540736113591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_40
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 46
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d298520e09541f0800000000000000
+      internalID: -1061282844799062650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_41
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 43
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b2f700bf07ddc80800000000000000
+      internalID: -8296350715199149243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_42
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 41
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d031f2e39b9a550800000000000000
+      internalID: 6172668441016864109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_43
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 41
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdbea58bc51f8f20800000000000000
+      internalID: 3426981805317602766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_44
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 43
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e554ad7fc0186f0800000000000000
+      internalID: -684251409725170089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_45
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81c24b1e85e183f0800000000000000
+      internalID: -900186051991912053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_46
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 44
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68cdb2d0bc10e320800000000000000
+      internalID: 2585097731886139498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_47
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 41
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd586afb7f6af390800000000000000
+      internalID: -7783786427683676723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_48
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 43
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e48323a74eb3da0800000000000000
+      internalID: -5963922068042396084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_49
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 44
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2ff11cc08d03050800000000000000
+      internalID: 5778355871207649988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_50
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd5826c9ccd268e0800000000000000
+      internalID: -1701554950021554694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_51
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 35
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f682e0fb6ece7180800000000000000
+      internalID: -9115621632753105165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_52
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 2
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0713c39b8c00bf30800000000000000
+      internalID: 4589181813909559055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_53
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 41
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c5e2087b73a6930800000000000000
+      internalID: 4137180468962286688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_54
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37c4a87816b0d7d0800000000000000
+      internalID: -2895614344179693761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_55
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf5982ece52c19d0800000000000000
+      internalID: -2802323168788127802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_56
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06ccd6098ed612e0800000000000000
+      internalID: -2155290691543185907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_57
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8a2a6c3a8c78f30800000000000000
+      internalID: 4577848151983171809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_58
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 35
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d828ef738c55da8f0800000000000000
+      internalID: -527671262911233395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_59
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 4
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7541d79b9b905bc30800000000000000
+      internalID: 4374413306345886807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_60
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cbab267bae4c710800000000000000
+      internalID: 1712751831663950992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_61
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03370cffd3377cc10800000000000000
+      internalID: 2073752863548404528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_62
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4508d42bd8f4a00800000000000000
+      internalID: 742968260483372206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_63
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 11
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d34855343de9bb0800000000000000
+      internalID: -4927268656145744562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_64
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5ec5ca1f6974160800000000000000
+      internalID: 7009737309748520366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_65
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 2
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f2a83b81b5033d0800000000000000
+      internalID: -3228980771175125167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_66
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e918c15ff7a6270800000000000000
+      internalID: 8244542758577086060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_67
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 21
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9e0ed5bf866a2d0800000000000000
+      internalID: -3267809050789615174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_68
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 7
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d8a36bd22cccc90800000000000000
+      internalID: -7148125006957212306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_69
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 2
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32171837fc4ac4620800000000000000
+      internalID: 2759761882574319907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_70
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 24
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1f9913fbfba3e40800000000000000
+      internalID: 5637028711499428266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_71
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 2
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539610780f36fbcc0800000000000000
+      internalID: -3693123284712199883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_72
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 28
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3db191ebe27c0e0800000000000000
+      internalID: -2249778094848355416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_73
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 25
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c37d5cafd5f7820800000000000000
+      internalID: 2918154415201795092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_74
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294ac6416224787d0800000000000000
+      internalID: -2916289502380252014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_levelup_75
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab7ef095bd96ef40800000000000000
+      internalID: 5757462576786996128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_levelup_0: -68993483070960462
+      fx_levelup_1: 6178964150111133867
+      fx_levelup_10: 5737302586356423410
+      fx_levelup_11: -8799160558132812608
+      fx_levelup_12: 1368574848794298990
+      fx_levelup_13: 1943277576422868886
+      fx_levelup_14: -3263905966279077736
+      fx_levelup_15: 2121372763832081299
+      fx_levelup_16: -5332680814564765765
+      fx_levelup_17: 4033076589394886714
+      fx_levelup_18: 7595144548400622643
+      fx_levelup_19: -3325876809008488978
+      fx_levelup_2: -986998382093148630
+      fx_levelup_20: -5073048832079386070
+      fx_levelup_21: -5362228670441116384
+      fx_levelup_22: -6457391229206715941
+      fx_levelup_23: -1888486225711516375
+      fx_levelup_24: -1587687725433178654
+      fx_levelup_25: -3651983679524475907
+      fx_levelup_26: -6489673517127195552
+      fx_levelup_27: 4115096862705077143
+      fx_levelup_28: -7286827988854629142
+      fx_levelup_29: 7489502177105880597
+      fx_levelup_3: 3202660280854500795
+      fx_levelup_30: 3085581811913297213
+      fx_levelup_31: -7629835835737315521
+      fx_levelup_32: 7659237367006141374
+      fx_levelup_33: -5448959767487386537
+      fx_levelup_34: -7487845252638251155
+      fx_levelup_35: 8936313838733011665
+      fx_levelup_36: -4904232239717050473
+      fx_levelup_37: -629154443558773400
+      fx_levelup_38: -7324875131961843413
+      fx_levelup_39: 9092745540736113591
+      fx_levelup_4: -5358303688263410385
+      fx_levelup_40: -1061282844799062650
+      fx_levelup_41: -8296350715199149243
+      fx_levelup_42: 6172668441016864109
+      fx_levelup_43: 3426981805317602766
+      fx_levelup_44: -684251409725170089
+      fx_levelup_45: -900186051991912053
+      fx_levelup_46: 2585097731886139498
+      fx_levelup_47: -7783786427683676723
+      fx_levelup_48: -5963922068042396084
+      fx_levelup_49: 5778355871207649988
+      fx_levelup_5: -6338124756063755138
+      fx_levelup_50: -1701554950021554694
+      fx_levelup_51: -9115621632753105165
+      fx_levelup_52: 4589181813909559055
+      fx_levelup_53: 4137180468962286688
+      fx_levelup_54: -2895614344179693761
+      fx_levelup_55: -2802323168788127802
+      fx_levelup_56: -2155290691543185907
+      fx_levelup_57: 4577848151983171809
+      fx_levelup_58: -527671262911233395
+      fx_levelup_59: 4374413306345886807
+      fx_levelup_6: 2918944049813268795
+      fx_levelup_60: 1712751831663950992
+      fx_levelup_61: 2073752863548404528
+      fx_levelup_62: 742968260483372206
+      fx_levelup_63: -4927268656145744562
+      fx_levelup_64: 7009737309748520366
+      fx_levelup_65: -3228980771175125167
+      fx_levelup_66: 8244542758577086060
+      fx_levelup_67: -3267809050789615174
+      fx_levelup_68: -7148125006957212306
+      fx_levelup_69: 2759761882574319907
+      fx_levelup_7: 474407478296255126
+      fx_levelup_70: 5637028711499428266
+      fx_levelup_71: -3693123284712199883
+      fx_levelup_72: -2249778094848355416
+      fx_levelup_73: 2918154415201795092
+      fx_levelup_74: -2916289502380252014
+      fx_levelup_75: 5757462576786996128
+      fx_levelup_8: -4026877823294995541
+      fx_levelup_9: 5465276800333168155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: 45f579d22398d664ea0661b50b1bb203
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1231079148787499297
+    second: fx_meteor_0
+  - first:
+      213: -6765273838252867961
+    second: fx_meteor_1
+  - first:
+      213: -3615103938986697375
+    second: fx_meteor_2
+  - first:
+      213: 5428307764274029596
+    second: fx_meteor_3
+  - first:
+      213: -4815095131119100507
+    second: fx_meteor_4
+  - first:
+      213: 4714498100336835404
+    second: fx_meteor_5
+  - first:
+      213: 3194154221010742666
+    second: fx_meteor_6
+  - first:
+      213: 5319265021528102230
+    second: fx_meteor_7
+  - first:
+      213: -8443148626360718006
+    second: fx_meteor_8
+  - first:
+      213: 4163089280193730782
+    second: fx_meteor_9
+  - first:
+      213: 7322576591444059382
+    second: fx_meteor_10
+  - first:
+      213: 6724549048341695330
+    second: fx_meteor_11
+  - first:
+      213: 3155326192223660192
+    second: fx_meteor_12
+  - first:
+      213: 8592466403955994804
+    second: fx_meteor_13
+  - first:
+      213: 7114093350291796352
+    second: fx_meteor_14
+  - first:
+      213: -5448223840265329944
+    second: fx_meteor_15
+  - first:
+      213: -4853690991510984954
+    second: fx_meteor_16
+  - first:
+      213: -602301701750337973
+    second: fx_meteor_17
+  - first:
+      213: -6037594519627584336
+    second: fx_meteor_18
+  - first:
+      213: -2875734380900629524
+    second: fx_meteor_19
+  - first:
+      213: -2061273252054618355
+    second: fx_meteor_20
+  - first:
+      213: -8370736624919417326
+    second: fx_meteor_21
+  - first:
+      213: -9195156355727119269
+    second: fx_meteor_22
+  - first:
+      213: -1437112840814917199
+    second: fx_meteor_23
+  - first:
+      213: 6108291377039936860
+    second: fx_meteor_24
+  - first:
+      213: 3127255294909719063
+    second: fx_meteor_25
+  - first:
+      213: 3198198615106749400
+    second: fx_meteor_26
+  - first:
+      213: -1932579966541890086
+    second: fx_meteor_27
+  - first:
+      213: 3577650418328507924
+    second: fx_meteor_28
+  - first:
+      213: 8986327732639363779
+    second: fx_meteor_29
+  - first:
+      213: -2451573565566284782
+    second: fx_meteor_30
+  - first:
+      213: -2465570021702334704
+    second: fx_meteor_31
+  - first:
+      213: -548593711220654681
+    second: fx_meteor_32
+  - first:
+      213: 4209251517392338795
+    second: fx_meteor_33
+  - first:
+      213: 3653224021541430601
+    second: fx_meteor_34
+  - first:
+      213: -9068407444336802056
+    second: fx_meteor_35
+  - first:
+      213: 4371512588907172009
+    second: fx_meteor_36
+  - first:
+      213: -8074176613196817412
+    second: fx_meteor_37
+  - first:
+      213: 2488574104828378020
+    second: fx_meteor_38
+  - first:
+      213: 3845029498241610282
+    second: fx_meteor_39
+  - first:
+      213: -7122387444166361097
+    second: fx_meteor_40
+  - first:
+      213: -7862044709272480562
+    second: fx_meteor_41
+  - first:
+      213: -6637837721177962820
+    second: fx_meteor_42
+  - first:
+      213: 2112752291446353528
+    second: fx_meteor_43
+  - first:
+      213: -2316458058279487502
+    second: fx_meteor_44
+  - first:
+      213: 6937426453292891839
+    second: fx_meteor_45
+  - first:
+      213: 4486745951614948817
+    second: fx_meteor_46
+  - first:
+      213: 8855065663051079628
+    second: fx_meteor_47
+  - first:
+      213: -9027623972738778659
+    second: fx_meteor_48
+  - first:
+      213: 5196577304833645579
+    second: fx_meteor_49
+  - first:
+      213: -2479528708352604874
+    second: fx_meteor_50
+  - first:
+      213: -3641803308100747407
+    second: fx_meteor_51
+  - first:
+      213: 411466827127744029
+    second: fx_meteor_52
+  - first:
+      213: -3827830010476714279
+    second: fx_meteor_53
+  - first:
+      213: 9123510315113769496
+    second: fx_meteor_54
+  - first:
+      213: 21152668084220366
+    second: fx_meteor_55
+  - first:
+      213: -8799826814806011080
+    second: fx_meteor_56
+  - first:
+      213: -6317806743845170399
+    second: fx_meteor_57
+  - first:
+      213: 2865874310941128602
+    second: fx_meteor_58
+  - first:
+      213: 5866248047499614540
+    second: fx_meteor_59
+  - first:
+      213: 5269628342530385483
+    second: fx_meteor_60
+  - first:
+      213: -5203515177832070291
+    second: fx_meteor_61
+  - first:
+      213: 7370727237202641931
+    second: fx_meteor_62
+  - first:
+      213: 2448227527951331129
+    second: fx_meteor_63
+  - first:
+      213: 6375399631910121634
+    second: fx_meteor_64
+  - first:
+      213: 938410419938781014
+    second: fx_meteor_65
+  - first:
+      213: 1499450597646781455
+    second: fx_meteor_66
+  - first:
+      213: 6102317984845631413
+    second: fx_meteor_67
+  - first:
+      213: 7653648574924753931
+    second: fx_meteor_68
+  - first:
+      213: 8596970401735127067
+    second: fx_meteor_69
+  - first:
+      213: -7718639286300420182
+    second: fx_meteor_70
+  - first:
+      213: 4937860748240059892
+    second: fx_meteor_71
+  - first:
+      213: 6890529577382578967
+    second: fx_meteor_72
+  - first:
+      213: -6976610173928275838
+    second: fx_meteor_73
+  - first:
+      213: 8900746005898377294
+    second: fx_meteor_74
+  - first:
+      213: 4372172632421563908
+    second: fx_meteor_75
+  - first:
+      213: -313260477090391594
+    second: fx_meteor_76
+  - first:
+      213: -2896101832776838769
+    second: fx_meteor_77
+  - first:
+      213: -3961203854604531860
+    second: fx_meteor_78
+  - first:
+      213: 8084424767891460263
+    second: fx_meteor_79
+  - first:
+      213: 4718804551116666278
+    second: fx_meteor_80
+  - first:
+      213: 1420064454398256056
+    second: fx_meteor_81
+  - first:
+      213: 1098731218981575693
+    second: fx_meteor_82
+  - first:
+      213: -5655864296220334182
+    second: fx_meteor_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_meteor_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 82
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde712669045aeee0800000000000000
+      internalID: -1231079148787499297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 67
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78eb1beb94bec12a0800000000000000
+      internalID: -6765273838252867961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_2
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 53
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d15920f1294ddc0800000000000000
+      internalID: -3615103938986697375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_3
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 38
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c146c05b629355b40800000000000000
+      internalID: 5428307764274029596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_4
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 23
+        width: 52
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5addeed5d785d2db0800000000000000
+      internalID: -4815095131119100507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 8
+        width: 77
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bb4d43b034d6140800000000000000
+      internalID: 4714498100336835404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_6
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 68
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8de825375ae35c20800000000000000
+      internalID: 3194154221010742666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_7
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655d75aba53d1d940800000000000000
+      internalID: 5319265021528102230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_8
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 72
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d21fbde09e3da80800000000000000
+      internalID: -8443148626360718006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_9
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 88
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed81f22b4a346c930800000000000000
+      internalID: 4163089280193730782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_10
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 73
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f42d9dfc940f9560800000000000000
+      internalID: 7322576591444059382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_11
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b09153bb5625d50800000000000000
+      internalID: 6724549048341695330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_12
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 89
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a82af54478f9cb20800000000000000
+      internalID: 3155326192223660192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_13
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 75
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b076486ba29e3770800000000000000
+      internalID: 8592466403955994804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_14
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 88
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0817c13c5365ab260800000000000000
+      internalID: 7114093350291796352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_15
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 75
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2ab2088450464b0800000000000000
+      internalID: -5448223840265329944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_16
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 44
+        width: 52
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607697952c934acb0800000000000000
+      internalID: -4853690991510984954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_17
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 65
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ece8b1bc134a7f0800000000000000
+      internalID: -602301701750337973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_18
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 54
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bca0cfd5c7263ca0800000000000000
+      internalID: -6037594519627584336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_19
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 0
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce34a0e11d65718d0800000000000000
+      internalID: -2875734380900629524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_20
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 0
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f254af5e2e463e0800000000000000
+      internalID: -2061273252054618355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_21
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 71
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e6353c36b25db80800000000000000
+      internalID: -8370736624919417326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_22
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 0
+        width: 87
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ca5b2330e346080800000000000000
+      internalID: -9195156355727119269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_23
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 73
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b903154c795e0ce0800000000000000
+      internalID: -1437112840814917199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_24
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 90
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d0c01f4a205c450800000000000000
+      internalID: 6108291377039936860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_25
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 26
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712ad0f2f1e366b20800000000000000
+      internalID: 3127255294909719063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_26
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 33
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3859612b8426c20800000000000000
+      internalID: 3198198615106749400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_27
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 69
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addfb3a72c81e25e0800000000000000
+      internalID: -1932579966541890086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_28
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 9
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4169ffaa91e56a130800000000000000
+      internalID: 3577650418328507924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_29
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 12
+        width: 37
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2f5331679d5bc70800000000000000
+      internalID: 8986327732639363779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_30
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 53
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c0fa3c4d24afdd0800000000000000
+      internalID: -2451573565566284782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_31
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1
+        width: 92
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017849fd02988cdd0800000000000000
+      internalID: -2465570021702334704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_32
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 21
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adfdac1de00368f0800000000000000
+      internalID: -548593711220654681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_33
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 16
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fb17814f34a6a30800000000000000
+      internalID: 4209251517392338795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_34
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 34
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945a6e854ebd2b230800000000000000
+      internalID: 3653224021541430601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_35
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 56
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f60cc1d97b862280800000000000000
+      internalID: -9068407444336802056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_36
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0d5f0d98bbaac30800000000000000
+      internalID: 4371512588907172009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_37
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 93
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb13ac2623c2ff80800000000000000
+      internalID: -8074176613196817412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_38
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 0
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abf78b96f0398220800000000000000
+      internalID: 2488574104828378020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_39
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 4
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22f691f4f94c5530800000000000000
+      internalID: 3845029498241610282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_40
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 15
+        width: 83
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fff2c50b52382d90800000000000000
+      internalID: -7122387444166361097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_41
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 30
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec41397edf764e290800000000000000
+      internalID: -7862044709272480562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_42
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 47
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6cf78e2c9a1e3a0800000000000000
+      internalID: -6637837721177962820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_43
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e6d06e301025d10800000000000000
+      internalID: 2112752291446353528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_44
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7f82b4ba94adfd0800000000000000
+      internalID: -2316458058279487502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_45
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 38
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbebbeb6a90b64060800000000000000
+      internalID: 6937426453292891839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_46
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 43
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d55e63dbaf144e30800000000000000
+      internalID: 4486745951614948817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_47
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 48
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf1beced4383ea70800000000000000
+      internalID: 8855065663051079628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_48
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9ba13c3df67b280800000000000000
+      internalID: -9027623972738778659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_49
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c577ea683fd1840800000000000000
+      internalID: 5196577304833645579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_50
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6358240e6c1f69dd0800000000000000
+      internalID: -2479528708352604874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_51
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 26
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fffc6bf27b57dc0800000000000000
+      internalID: -3641803308100747407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_52
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 28
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d166ec336e2d5b500800000000000000
+      internalID: 411466827127744029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_53
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 36
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6a4fcd2e0d0eac0800000000000000
+      internalID: -3827830010476714279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_54
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 31
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ae7fc0b483d9e70800000000000000
+      internalID: 9123510315113769496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_55
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec136335d362b4000800000000000000
+      internalID: 21152668084220366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_56
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 26
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833d78aa22cb0e580800000000000000
+      internalID: -8799826814806011080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_57
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 9
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1239a895d34a258a0800000000000000
+      internalID: -6317806743845170399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_58
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 9
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9730927081a5c720800000000000000
+      internalID: 2865874310941128602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_59
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 9
+        width: 57
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c491b8bb489196150800000000000000
+      internalID: 5866248047499614540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_60
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 19
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46aadece0b712940800000000000000
+      internalID: 5269628342530385483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_61
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 21
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6347f1e38669c7b0800000000000000
+      internalID: -5203515177832070291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_62
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 15
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0482c5de551a4660800000000000000
+      internalID: 7370727237202641931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_63
+      rect:
+        serializedVersion: 2
+        x: 2149
+        y: 12
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f2fd427f9d9f120800000000000000
+      internalID: 2448227527951331129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_64
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 25
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0b829df28f97850800000000000000
+      internalID: 6375399631910121634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_65
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657e9f51e47e50d00800000000000000
+      internalID: 938410419938781014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_66
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ccbf6cf5e1fc410800000000000000
+      internalID: 1499450597646781455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_67
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf833130e9cfa450800000000000000
+      internalID: 6102317984845631413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_68
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 11
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c801004d8373a60800000000000000
+      internalID: 7653648574924753931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_69
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 9
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1038fb18039e4770800000000000000
+      internalID: 8596970401735127067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_70
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 8
+        width: 48
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa750b6d672e1e490800000000000000
+      internalID: -7718639286300420182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_71
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 14
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd7139403ec68440800000000000000
+      internalID: 4937860748240059892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_72
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 8
+        width: 47
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b063e942410af50800000000000000
+      internalID: 6890529577382578967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_73
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 15
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28001aea20a1e2f90800000000000000
+      internalID: -6976610173928275838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_74
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 10
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48bc8d855dc58b70800000000000000
+      internalID: 8900746005898377294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_75
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 8
+        width: 44
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40efb2c28d31dac30800000000000000
+      internalID: 4372172632421563908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_76
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 9
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d99bdc714317abf0800000000000000
+      internalID: -313260477090391594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_77
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 8
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f819aff2abafec7d0800000000000000
+      internalID: -2896101832776838769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_78
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 11
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c678363e41af609c0800000000000000
+      internalID: -3961203854604531860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_79
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 14
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05a874e75a13070800000000000000
+      internalID: 8084424767891460263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_80
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 11
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53ec9ecbf8c7140800000000000000
+      internalID: 4718804551116666278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_81
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 9
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b32192f81515b310800000000000000
+      internalID: 1420064454398256056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_82
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 9
+        width: 58
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c570be83a7f3f00800000000000000
+      internalID: 1098731218981575693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_meteor_83
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 10
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97e8fd73655281b0800000000000000
+      internalID: -5655864296220334182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_meteor_0: -1231079148787499297
+      fx_meteor_1: -6765273838252867961
+      fx_meteor_10: 7322576591444059382
+      fx_meteor_11: 6724549048341695330
+      fx_meteor_12: 3155326192223660192
+      fx_meteor_13: 8592466403955994804
+      fx_meteor_14: 7114093350291796352
+      fx_meteor_15: -5448223840265329944
+      fx_meteor_16: -4853690991510984954
+      fx_meteor_17: -602301701750337973
+      fx_meteor_18: -6037594519627584336
+      fx_meteor_19: -2875734380900629524
+      fx_meteor_2: -3615103938986697375
+      fx_meteor_20: -2061273252054618355
+      fx_meteor_21: -8370736624919417326
+      fx_meteor_22: -9195156355727119269
+      fx_meteor_23: -1437112840814917199
+      fx_meteor_24: 6108291377039936860
+      fx_meteor_25: 3127255294909719063
+      fx_meteor_26: 3198198615106749400
+      fx_meteor_27: -1932579966541890086
+      fx_meteor_28: 3577650418328507924
+      fx_meteor_29: 8986327732639363779
+      fx_meteor_3: 5428307764274029596
+      fx_meteor_30: -2451573565566284782
+      fx_meteor_31: -2465570021702334704
+      fx_meteor_32: -548593711220654681
+      fx_meteor_33: 4209251517392338795
+      fx_meteor_34: 3653224021541430601
+      fx_meteor_35: -9068407444336802056
+      fx_meteor_36: 4371512588907172009
+      fx_meteor_37: -8074176613196817412
+      fx_meteor_38: 2488574104828378020
+      fx_meteor_39: 3845029498241610282
+      fx_meteor_4: -4815095131119100507
+      fx_meteor_40: -7122387444166361097
+      fx_meteor_41: -7862044709272480562
+      fx_meteor_42: -6637837721177962820
+      fx_meteor_43: 2112752291446353528
+      fx_meteor_44: -2316458058279487502
+      fx_meteor_45: 6937426453292891839
+      fx_meteor_46: 4486745951614948817
+      fx_meteor_47: 8855065663051079628
+      fx_meteor_48: -9027623972738778659
+      fx_meteor_49: 5196577304833645579
+      fx_meteor_5: 4714498100336835404
+      fx_meteor_50: -2479528708352604874
+      fx_meteor_51: -3641803308100747407
+      fx_meteor_52: 411466827127744029
+      fx_meteor_53: -3827830010476714279
+      fx_meteor_54: 9123510315113769496
+      fx_meteor_55: 21152668084220366
+      fx_meteor_56: -8799826814806011080
+      fx_meteor_57: -6317806743845170399
+      fx_meteor_58: 2865874310941128602
+      fx_meteor_59: 5866248047499614540
+      fx_meteor_6: 3194154221010742666
+      fx_meteor_60: 5269628342530385483
+      fx_meteor_61: -5203515177832070291
+      fx_meteor_62: 7370727237202641931
+      fx_meteor_63: 2448227527951331129
+      fx_meteor_64: 6375399631910121634
+      fx_meteor_65: 938410419938781014
+      fx_meteor_66: 1499450597646781455
+      fx_meteor_67: 6102317984845631413
+      fx_meteor_68: 7653648574924753931
+      fx_meteor_69: 8596970401735127067
+      fx_meteor_7: 5319265021528102230
+      fx_meteor_70: -7718639286300420182
+      fx_meteor_71: 4937860748240059892
+      fx_meteor_72: 6890529577382578967
+      fx_meteor_73: -6976610173928275838
+      fx_meteor_74: 8900746005898377294
+      fx_meteor_75: 4372172632421563908
+      fx_meteor_76: -313260477090391594
+      fx_meteor_77: -2896101832776838769
+      fx_meteor_78: -3961203854604531860
+      fx_meteor_79: 8084424767891460263
+      fx_meteor_8: -8443148626360718006
+      fx_meteor_80: 4718804551116666278
+      fx_meteor_81: 1420064454398256056
+      fx_meteor_82: 1098731218981575693
+      fx_meteor_83: -5655864296220334182
+      fx_meteor_9: 4163089280193730782
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

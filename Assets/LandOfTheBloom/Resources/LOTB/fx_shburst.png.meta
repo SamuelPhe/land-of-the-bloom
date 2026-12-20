@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: f0f2cf4813a5cfd488d6b5933d09c301
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5835545692069478604
+    second: fx_shburst_0
+  - first:
+      213: -5368295395167984998
+    second: fx_shburst_1
+  - first:
+      213: 5880519400895699175
+    second: fx_shburst_2
+  - first:
+      213: -1773203781114317373
+    second: fx_shburst_3
+  - first:
+      213: -7730933642526154720
+    second: fx_shburst_4
+  - first:
+      213: 3767967033686697589
+    second: fx_shburst_5
+  - first:
+      213: 216678268151810849
+    second: fx_shburst_6
+  - first:
+      213: 293041661468586768
+    second: fx_shburst_7
+  - first:
+      213: 847231855885211753
+    second: fx_shburst_8
+  - first:
+      213: -8921280414846059256
+    second: fx_shburst_9
+  - first:
+      213: -6866567776882118592
+    second: fx_shburst_10
+  - first:
+      213: 4641190094717363315
+    second: fx_shburst_11
+  - first:
+      213: -7985359795840123853
+    second: fx_shburst_12
+  - first:
+      213: 3741383121011953124
+    second: fx_shburst_13
+  - first:
+      213: 8654116198899142836
+    second: fx_shburst_14
+  - first:
+      213: 8026013662328565734
+    second: fx_shburst_15
+  - first:
+      213: -5604055875694593834
+    second: fx_shburst_16
+  - first:
+      213: 5517230249218238886
+    second: fx_shburst_17
+  - first:
+      213: 7527237443365125831
+    second: fx_shburst_18
+  - first:
+      213: 6862370446028659437
+    second: fx_shburst_19
+  - first:
+      213: -7188056776517331250
+    second: fx_shburst_20
+  - first:
+      213: -3088400884996899631
+    second: fx_shburst_21
+  - first:
+      213: 4101201056090543282
+    second: fx_shburst_22
+  - first:
+      213: -4159096576225548727
+    second: fx_shburst_23
+  - first:
+      213: 4428416915509628896
+    second: fx_shburst_24
+  - first:
+      213: -7349750773251856538
+    second: fx_shburst_25
+  - first:
+      213: -8869388720094311159
+    second: fx_shburst_26
+  - first:
+      213: 9049828524280281280
+    second: fx_shburst_27
+  - first:
+      213: -5997615564939439211
+    second: fx_shburst_28
+  - first:
+      213: -2919781232300743537
+    second: fx_shburst_29
+  - first:
+      213: -5841183202379368525
+    second: fx_shburst_30
+  - first:
+      213: 8176635481722857349
+    second: fx_shburst_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_shburst_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 40
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0cc5e83e50cf050800000000000000
+      internalID: 5835545692069478604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 21
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92a5a1d7cbff75b0800000000000000
+      internalID: -5368295395167984998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_2
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 29
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e85e212d3dcb9150800000000000000
+      internalID: 5880519400895699175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 15
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c53d405e805467e0800000000000000
+      internalID: -1773203781114317373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_4
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 13
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020ac17ffc436b490800000000000000
+      internalID: -7730933642526154720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 55
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5762748bd028a4430800000000000000
+      internalID: 3767967033686697589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_6
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 55
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b4cb3acbbc10300800000000000000
+      internalID: 216678268151810849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_7
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 18
+        width: 84
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013b938a6d7111400800000000000000
+      internalID: 293041661468586768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_8
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 59
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968de6452e8f1cb00800000000000000
+      internalID: 847231855885211753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 45
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d737bcabe313480800000000000000
+      internalID: -8921280414846059256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_10
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 58
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0403cc0dcfc05b0a0800000000000000
+      internalID: -6866567776882118592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_11
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 42
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a0b21dc1d86040800000000000000
+      internalID: 4641190094717363315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_12
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c734de29d4e2190800000000000000
+      internalID: -7985359795840123853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_13
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 49
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed4f8830201ce330800000000000000
+      internalID: 3741383121011953124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_14
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 61
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b05658d4d8991870800000000000000
+      internalID: 8654116198899142836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_15
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 38
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efa689f6e0226f60800000000000000
+      internalID: 8026013662328565734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_16
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 51
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d878c36fd46a32b0800000000000000
+      internalID: -5604055875694593834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_17
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 64
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a961bc1ea3219c40800000000000000
+      internalID: 5517230249218238886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_18
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 27
+        width: 260
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce3ccfd29e167860800000000000000
+      internalID: 7527237443365125831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_19
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 26
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea5da0ff890c3f50800000000000000
+      internalID: 6862370446028659437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_20
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 29
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6585a1274ee3c90800000000000000
+      internalID: -7188056776517331250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_21
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 42
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcf1c512cbc325d0800000000000000
+      internalID: -3088400884996899631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_22
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 48
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4dbb4a1a46ae830800000000000000
+      internalID: 4101201056090543282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_23
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 41
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946688323bbe746c0800000000000000
+      internalID: -4159096576225548727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_24
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef484ec8b5e47d30800000000000000
+      internalID: 4428416915509628896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_25
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 28
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667aba4cc90700a90800000000000000
+      internalID: -7349750773251856538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_26
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 38
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d0ceb73f999e480800000000000000
+      internalID: -8869388720094311159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_27
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c87ce34813779d70800000000000000
+      internalID: 9049828524280281280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_28
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 29
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5935e60ab6034cca0800000000000000
+      internalID: -5997615564939439211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_29
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 14
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84acda507ada77d0800000000000000
+      internalID: -2919781232300743537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_30
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7f23a43d2ffeea0800000000000000
+      internalID: -5841183202379368525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shburst_31
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58722f126ae397170800000000000000
+      internalID: 8176635481722857349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_shburst_0: 5835545692069478604
+      fx_shburst_1: -5368295395167984998
+      fx_shburst_10: -6866567776882118592
+      fx_shburst_11: 4641190094717363315
+      fx_shburst_12: -7985359795840123853
+      fx_shburst_13: 3741383121011953124
+      fx_shburst_14: 8654116198899142836
+      fx_shburst_15: 8026013662328565734
+      fx_shburst_16: -5604055875694593834
+      fx_shburst_17: 5517230249218238886
+      fx_shburst_18: 7527237443365125831
+      fx_shburst_19: 6862370446028659437
+      fx_shburst_2: 5880519400895699175
+      fx_shburst_20: -7188056776517331250
+      fx_shburst_21: -3088400884996899631
+      fx_shburst_22: 4101201056090543282
+      fx_shburst_23: -4159096576225548727
+      fx_shburst_24: 4428416915509628896
+      fx_shburst_25: -7349750773251856538
+      fx_shburst_26: -8869388720094311159
+      fx_shburst_27: 9049828524280281280
+      fx_shburst_28: -5997615564939439211
+      fx_shburst_29: -2919781232300743537
+      fx_shburst_3: -1773203781114317373
+      fx_shburst_30: -5841183202379368525
+      fx_shburst_31: 8176635481722857349
+      fx_shburst_4: -7730933642526154720
+      fx_shburst_5: 3767967033686697589
+      fx_shburst_6: 216678268151810849
+      fx_shburst_7: 293041661468586768
+      fx_shburst_8: 847231855885211753
+      fx_shburst_9: -8921280414846059256
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

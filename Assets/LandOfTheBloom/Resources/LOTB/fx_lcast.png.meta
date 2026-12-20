@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 2a8c6628b07f32249b8595c17e79676a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -500569241375337705
+    second: fx_lcast_0
+  - first:
+      213: -7839735056212444816
+    second: fx_lcast_1
+  - first:
+      213: 4835374984570804882
+    second: fx_lcast_2
+  - first:
+      213: -576676675388401397
+    second: fx_lcast_3
+  - first:
+      213: -8987713213728719257
+    second: fx_lcast_4
+  - first:
+      213: -6382530618619766090
+    second: fx_lcast_5
+  - first:
+      213: -7132835851055567941
+    second: fx_lcast_6
+  - first:
+      213: -6952160905950213356
+    second: fx_lcast_7
+  - first:
+      213: -35832048027979253
+    second: fx_lcast_8
+  - first:
+      213: -3458148778415042867
+    second: fx_lcast_9
+  - first:
+      213: 2092032949346096257
+    second: fx_lcast_10
+  - first:
+      213: -5206860244481188858
+    second: fx_lcast_11
+  - first:
+      213: -9100059106809117464
+    second: fx_lcast_12
+  - first:
+      213: -6569472700437870428
+    second: fx_lcast_13
+  - first:
+      213: -749771253078794024
+    second: fx_lcast_14
+  - first:
+      213: -1829128735697469169
+    second: fx_lcast_15
+  - first:
+      213: 4043203343016285523
+    second: fx_lcast_16
+  - first:
+      213: 4780514278392513142
+    second: fx_lcast_17
+  - first:
+      213: 8412198675840247400
+    second: fx_lcast_18
+  - first:
+      213: -5212170540321327103
+    second: fx_lcast_19
+  - first:
+      213: -3365781430321369499
+    second: fx_lcast_20
+  - first:
+      213: -1092501008030420215
+    second: fx_lcast_21
+  - first:
+      213: -923826241889689982
+    second: fx_lcast_22
+  - first:
+      213: 7527101158631313361
+    second: fx_lcast_23
+  - first:
+      213: -6753368430052546716
+    second: fx_lcast_24
+  - first:
+      213: 2294514331891916056
+    second: fx_lcast_25
+  - first:
+      213: 3016730191210965780
+    second: fx_lcast_26
+  - first:
+      213: 180800822437429963
+    second: fx_lcast_27
+  - first:
+      213: -7568066588803258919
+    second: fx_lcast_28
+  - first:
+      213: 7387107874865705338
+    second: fx_lcast_29
+  - first:
+      213: -1904092982032402122
+    second: fx_lcast_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_lcast_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 12
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71316565dee9d09f0800000000000000
+      internalID: -500569241375337705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 31
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079b749c08aa33390800000000000000
+      internalID: -7839735056212444816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 30
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a1727fde3ba1340800000000000000
+      internalID: 4835374984570804882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 21
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09983d7e9b3ff7f0800000000000000
+      internalID: -576676675388401397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 16
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e7d98737a354380800000000000000
+      internalID: -8987713213728719257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba5d1de732bc67a0800000000000000
+      internalID: -6382530618619766090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 13
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb69a8b593130d90800000000000000
+      internalID: -7132835851055567941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 15
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bca7b7d76f48f90800000000000000
+      internalID: -6952160905950213356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_8
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 3
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02b7b131f2b08ff0800000000000000
+      internalID: -35832048027979253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_9
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 13
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcece1212003200d0800000000000000
+      internalID: -3458148778415042867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_10
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 13
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184df2422e4680d10800000000000000
+      internalID: 2092032949346096257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_11
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 46
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c589cd1348db7b0800000000000000
+      internalID: -5206860244481188858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_12
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 17
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4859fd47816b180800000000000000
+      internalID: -9100059106809117464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_13
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 36
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a846c0b26b84d4a0800000000000000
+      internalID: -6569472700437870428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_14
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 42
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0607d84074895f0800000000000000
+      internalID: -749771253078794024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_15
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 10
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f010b442b11ad96e0800000000000000
+      internalID: -1829128735697469169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_16
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 35
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3555827c4085c1830800000000000000
+      internalID: 4043203343016285523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_17
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 31
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672c44f686cc75240800000000000000
+      internalID: 4780514278392513142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_18
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 16
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866287d30222eb470800000000000000
+      internalID: 8412198675840247400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_19
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 23
+        width: 46
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10834634286aaa7b0800000000000000
+      internalID: -5212170540321327103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_20
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 37
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ea61e2f975a41d0800000000000000
+      internalID: -3365781430321369499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_21
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 14
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903379b1f18a6d0f0800000000000000
+      internalID: -1092501008030420215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_22
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e1bf97de8ed23f0800000000000000
+      internalID: -923826241889689982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_23
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 25
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df86ac9f92a57860800000000000000
+      internalID: 7527101158631313361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_24
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 25
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467616991373742a0800000000000000
+      internalID: -6753368430052546716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_25
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dd574c0a0c7df10800000000000000
+      internalID: 2294514331891916056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_26
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b635620249dd920800000000000000
+      internalID: 3016730191210965780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_27
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 11
+        width: 37
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc24b7cd365528200800000000000000
+      internalID: 180800822437429963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_28
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 13
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d521e9e883d8f690800000000000000
+      internalID: -7568066588803258919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_29
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a717cde3977448660800000000000000
+      internalID: 7387107874865705338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lcast_30
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 9
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639f4aa658d4395e0800000000000000
+      internalID: -1904092982032402122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_lcast_0: -500569241375337705
+      fx_lcast_1: -7839735056212444816
+      fx_lcast_10: 2092032949346096257
+      fx_lcast_11: -5206860244481188858
+      fx_lcast_12: -9100059106809117464
+      fx_lcast_13: -6569472700437870428
+      fx_lcast_14: -749771253078794024
+      fx_lcast_15: -1829128735697469169
+      fx_lcast_16: 4043203343016285523
+      fx_lcast_17: 4780514278392513142
+      fx_lcast_18: 8412198675840247400
+      fx_lcast_19: -5212170540321327103
+      fx_lcast_2: 4835374984570804882
+      fx_lcast_20: -3365781430321369499
+      fx_lcast_21: -1092501008030420215
+      fx_lcast_22: -923826241889689982
+      fx_lcast_23: 7527101158631313361
+      fx_lcast_24: -6753368430052546716
+      fx_lcast_25: 2294514331891916056
+      fx_lcast_26: 3016730191210965780
+      fx_lcast_27: 180800822437429963
+      fx_lcast_28: -7568066588803258919
+      fx_lcast_29: 7387107874865705338
+      fx_lcast_3: -576676675388401397
+      fx_lcast_30: -1904092982032402122
+      fx_lcast_4: -8987713213728719257
+      fx_lcast_5: -6382530618619766090
+      fx_lcast_6: -7132835851055567941
+      fx_lcast_7: -6952160905950213356
+      fx_lcast_8: -35832048027979253
+      fx_lcast_9: -3458148778415042867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3497 @@
+fileFormatVersion: 2
+guid: 685d35c036ab1d247a8a678665b03ff5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3999196611365380040
+    second: fx_holy_0
+  - first:
+      213: -7794638632299733302
+    second: fx_holy_1
+  - first:
+      213: 9009972151581351764
+    second: fx_holy_2
+  - first:
+      213: 4215327850604024728
+    second: fx_holy_3
+  - first:
+      213: -3500703745832434174
+    second: fx_holy_4
+  - first:
+      213: 3676998093230648517
+    second: fx_holy_5
+  - first:
+      213: 3456487346538888773
+    second: fx_holy_6
+  - first:
+      213: -2341430035552714257
+    second: fx_holy_7
+  - first:
+      213: 2371147131630633877
+    second: fx_holy_8
+  - first:
+      213: 3705217228245639404
+    second: fx_holy_9
+  - first:
+      213: -2263731335132007929
+    second: fx_holy_10
+  - first:
+      213: -8542501493716428836
+    second: fx_holy_11
+  - first:
+      213: -1244996780897925330
+    second: fx_holy_12
+  - first:
+      213: -9079719706023924331
+    second: fx_holy_13
+  - first:
+      213: -7870207662813192235
+    second: fx_holy_14
+  - first:
+      213: -8153346158541184707
+    second: fx_holy_15
+  - first:
+      213: 5371297529470223799
+    second: fx_holy_16
+  - first:
+      213: -2275484292943415374
+    second: fx_holy_17
+  - first:
+      213: 672186156366987683
+    second: fx_holy_18
+  - first:
+      213: -3499191164912099120
+    second: fx_holy_19
+  - first:
+      213: -141415186315527891
+    second: fx_holy_20
+  - first:
+      213: 1034126151400840109
+    second: fx_holy_21
+  - first:
+      213: -3931378827898068747
+    second: fx_holy_22
+  - first:
+      213: -9148901566576376254
+    second: fx_holy_23
+  - first:
+      213: 3285641791423527314
+    second: fx_holy_24
+  - first:
+      213: 699433103389768363
+    second: fx_holy_25
+  - first:
+      213: 5495496890701773465
+    second: fx_holy_26
+  - first:
+      213: 8814450004837684661
+    second: fx_holy_27
+  - first:
+      213: -836486900484175081
+    second: fx_holy_28
+  - first:
+      213: -1390284963358133697
+    second: fx_holy_29
+  - first:
+      213: 233404941933886319
+    second: fx_holy_30
+  - first:
+      213: -583537881963345780
+    second: fx_holy_31
+  - first:
+      213: 2349463664565768150
+    second: fx_holy_32
+  - first:
+      213: 6986548176903036202
+    second: fx_holy_33
+  - first:
+      213: 7977321418342783227
+    second: fx_holy_34
+  - first:
+      213: -8681731257664404294
+    second: fx_holy_35
+  - first:
+      213: -4901732383108192186
+    second: fx_holy_36
+  - first:
+      213: 496997366212752904
+    second: fx_holy_37
+  - first:
+      213: -7061057854157553707
+    second: fx_holy_38
+  - first:
+      213: 4053595305331666842
+    second: fx_holy_39
+  - first:
+      213: -3427401770119544461
+    second: fx_holy_40
+  - first:
+      213: -685269481512107048
+    second: fx_holy_41
+  - first:
+      213: 1057302261763533602
+    second: fx_holy_42
+  - first:
+      213: -6203906795954952846
+    second: fx_holy_43
+  - first:
+      213: -1802944234109016410
+    second: fx_holy_44
+  - first:
+      213: -4639647798907220463
+    second: fx_holy_45
+  - first:
+      213: -9080771625202942643
+    second: fx_holy_46
+  - first:
+      213: -7823431243425261440
+    second: fx_holy_47
+  - first:
+      213: -2383295197021459665
+    second: fx_holy_48
+  - first:
+      213: 3985580627845956861
+    second: fx_holy_49
+  - first:
+      213: 5893293019105504350
+    second: fx_holy_50
+  - first:
+      213: -1972848341418124679
+    second: fx_holy_51
+  - first:
+      213: 6295355390484209380
+    second: fx_holy_52
+  - first:
+      213: -3669898532951991114
+    second: fx_holy_53
+  - first:
+      213: 5022904103675250741
+    second: fx_holy_54
+  - first:
+      213: -7362544820973910300
+    second: fx_holy_55
+  - first:
+      213: 3322299873133125726
+    second: fx_holy_56
+  - first:
+      213: -4475759006219703417
+    second: fx_holy_57
+  - first:
+      213: -6579060031762583123
+    second: fx_holy_58
+  - first:
+      213: -5009656470311899802
+    second: fx_holy_59
+  - first:
+      213: 3564825249742954297
+    second: fx_holy_60
+  - first:
+      213: 2639667757244759446
+    second: fx_holy_61
+  - first:
+      213: -8282952094675773039
+    second: fx_holy_62
+  - first:
+      213: -4994955565745492551
+    second: fx_holy_63
+  - first:
+      213: -7964359813149755657
+    second: fx_holy_64
+  - first:
+      213: 2400748788357280514
+    second: fx_holy_65
+  - first:
+      213: 3207390366666391936
+    second: fx_holy_66
+  - first:
+      213: 7696775123318905234
+    second: fx_holy_67
+  - first:
+      213: -420621821835662602
+    second: fx_holy_68
+  - first:
+      213: -3326951779835462129
+    second: fx_holy_69
+  - first:
+      213: -9054603055009221959
+    second: fx_holy_70
+  - first:
+      213: 7407388319017846792
+    second: fx_holy_71
+  - first:
+      213: -9070899551694474634
+    second: fx_holy_72
+  - first:
+      213: -1554292674565304863
+    second: fx_holy_73
+  - first:
+      213: -213974215149166617
+    second: fx_holy_74
+  - first:
+      213: -4863306046143034763
+    second: fx_holy_75
+  - first:
+      213: 5894902432938078914
+    second: fx_holy_76
+  - first:
+      213: 6482571233616962344
+    second: fx_holy_77
+  - first:
+      213: 8725001046557860001
+    second: fx_holy_78
+  - first:
+      213: 8879903333532715512
+    second: fx_holy_79
+  - first:
+      213: 1303141326835791847
+    second: fx_holy_80
+  - first:
+      213: 7309635675056330865
+    second: fx_holy_81
+  - first:
+      213: -2776139059373202907
+    second: fx_holy_82
+  - first:
+      213: -9158008282489966713
+    second: fx_holy_83
+  - first:
+      213: 8409354801204825002
+    second: fx_holy_84
+  - first:
+      213: -7944019209702959214
+    second: fx_holy_85
+  - first:
+      213: 6998449936228762371
+    second: fx_holy_86
+  - first:
+      213: 1082364077623155846
+    second: fx_holy_87
+  - first:
+      213: -3964191823620769233
+    second: fx_holy_88
+  - first:
+      213: -3899937555516305633
+    second: fx_holy_89
+  - first:
+      213: -3672442328312753992
+    second: fx_holy_90
+  - first:
+      213: -4256950786635741422
+    second: fx_holy_91
+  - first:
+      213: 970717966170249864
+    second: fx_holy_92
+  - first:
+      213: -751925487843021844
+    second: fx_holy_93
+  - first:
+      213: 7377528110471883103
+    second: fx_holy_94
+  - first:
+      213: 1368578810706134150
+    second: fx_holy_95
+  - first:
+      213: 5801874402829911242
+    second: fx_holy_96
+  - first:
+      213: -761618655503661044
+    second: fx_holy_97
+  - first:
+      213: 8977581647829110928
+    second: fx_holy_98
+  - first:
+      213: -1955323372124210631
+    second: fx_holy_99
+  - first:
+      213: 2577710123785692264
+    second: fx_holy_100
+  - first:
+      213: 7139509067076818383
+    second: fx_holy_101
+  - first:
+      213: -4521599261936425920
+    second: fx_holy_102
+  - first:
+      213: 1060688812518374162
+    second: fx_holy_103
+  - first:
+      213: 430996720603059324
+    second: fx_holy_104
+  - first:
+      213: -114078788097683003
+    second: fx_holy_105
+  - first:
+      213: -5801822499024885673
+    second: fx_holy_106
+  - first:
+      213: 501937381080315341
+    second: fx_holy_107
+  - first:
+      213: 6849058336510048185
+    second: fx_holy_108
+  - first:
+      213: 3274180786949125956
+    second: fx_holy_109
+  - first:
+      213: 7298692426240719138
+    second: fx_holy_110
+  - first:
+      213: 3825488027785037489
+    second: fx_holy_111
+  - first:
+      213: -4288995442383133263
+    second: fx_holy_112
+  - first:
+      213: -9189561396738486874
+    second: fx_holy_113
+  - first:
+      213: 9051915165444359088
+    second: fx_holy_114
+  - first:
+      213: -4491828863400472084
+    second: fx_holy_115
+  - first:
+      213: 1681595034105711066
+    second: fx_holy_116
+  - first:
+      213: -3300862819990298329
+    second: fx_holy_117
+  - first:
+      213: -2957500333357190204
+    second: fx_holy_118
+  - first:
+      213: 199529237680970656
+    second: fx_holy_119
+  - first:
+      213: -7526508156455321071
+    second: fx_holy_120
+  - first:
+      213: 3205260514743877078
+    second: fx_holy_121
+  - first:
+      213: -7145831162420530494
+    second: fx_holy_122
+  - first:
+      213: 2578152637096258390
+    second: fx_holy_123
+  - first:
+      213: -3898314574033141300
+    second: fx_holy_124
+  - first:
+      213: 9125184684374456077
+    second: fx_holy_125
+  - first:
+      213: -5825177555304697815
+    second: fx_holy_126
+  - first:
+      213: 7765569465734144736
+    second: fx_holy_127
+  - first:
+      213: 5979483367962083232
+    second: fx_holy_128
+  - first:
+      213: -7155992888249386363
+    second: fx_holy_129
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_holy_0
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 28
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830ee90eedfff78c0800000000000000
+      internalID: -3999196611365380040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 82
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acedc313671e3d390800000000000000
+      internalID: -7794638632299733302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_2
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 23
+        width: 82
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f1b2b5fe9d90d70800000000000000
+      internalID: 9009972151581351764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 91
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893501ba85adf7a30800000000000000
+      internalID: 4215327850604024728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_4
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 84
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20647cd9d700b6fc0800000000000000
+      internalID: -3500703745832434174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_5
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 64
+        width: 61
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc2dc2c842570330800000000000000
+      internalID: 3676998093230648517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_6
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 63
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e351dade8e7ff20800000000000000
+      internalID: 3456487346538888773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_7
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 33
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe14370c9c1918fd0800000000000000
+      internalID: -2341430035552714257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_8
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 34
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593c70bd0c108e020800000000000000
+      internalID: 2371147131630633877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_9
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 31
+        width: 89
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce02d3120739b6330800000000000000
+      internalID: 3705217228245639404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_10
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 28
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702398e285c9590e0800000000000000
+      internalID: -2263731335132007929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_11
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 73
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7d9cdc620f27980800000000000000
+      internalID: -8542501493716428836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_12
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 80
+        width: 32
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2703182602e8bee0800000000000000
+      internalID: -1244996780897925330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_13
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 79
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d6456a80b5ef180800000000000000
+      internalID: -9079719706023924331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_14
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 61
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df567d24d767c290800000000000000
+      internalID: -7870207662813192235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_15
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 76
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d316b59fdde79de80800000000000000
+      internalID: -8153346158541184707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_16
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 77
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5810b05aeaa8a40800000000000000
+      internalID: 5371297529470223799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_17
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 75
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b77023771bdb60e0800000000000000
+      internalID: -2275484292943415374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_18
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 76
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a180317fb5145900800000000000000
+      internalID: 672186156366987683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_19
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 73
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0aa3ecc20607fc0800000000000000
+      internalID: -3499191164912099120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 49
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2931d523a7990ef0800000000000000
+      internalID: -141415186315527891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 46
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab50337144f95e00800000000000000
+      internalID: 1034126151400840109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_22
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 50
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0e4ad09cfe079c0800000000000000
+      internalID: -3931378827898068747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_23
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 64
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24643378f72980180800000000000000
+      internalID: -9148901566576376254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_24
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 51
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2993afc1dc1f89d20800000000000000
+      internalID: 3285641791423527314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_25
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 67
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa32b7a3b2e4b900800000000000000
+      internalID: 699433103389768363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_26
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 67
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99afa824e4de34c40800000000000000
+      internalID: 5495496890701773465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_27
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 62
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b55ac41497335a70800000000000000
+      internalID: 8814450004837684661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_28
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 52
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b8f5d88933464f0800000000000000
+      internalID: -836486900484175081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_29
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32b87e1137b4bce0800000000000000
+      internalID: -1390284963358133697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_30
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 65
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b3accde883d3300800000000000000
+      internalID: 233404941933886319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_31
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 54
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c884798536bd6e7f0800000000000000
+      internalID: -583537881963345780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_32
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 61
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df412341c8fa9020800000000000000
+      internalID: 2349463664565768150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_33
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 54
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d5572fc8435f060800000000000000
+      internalID: 6986548176903036202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_34
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 57
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8df67709325be60800000000000000
+      internalID: 7977321418342783227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_35
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 54
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4028f3b6b448780800000000000000
+      internalID: -8681731257664404294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_36
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 50
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648aec83e5c89fbb0800000000000000
+      internalID: -4901732383108192186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_37
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 71
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8067a6ba870b5e600800000000000000
+      internalID: 496997366212752904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_38
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 52
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dff470fa45120e90800000000000000
+      internalID: -7061057854157553707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_39
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 49
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f2c7d0473414830800000000000000
+      internalID: 4053595305331666842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_40
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 70
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371ca7dcf3c6f60d0800000000000000
+      internalID: -3427401770119544461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_41
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 39
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d30e0b890f6d76f0800000000000000
+      internalID: -685269481512107048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_42
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 48
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22be1a42eca4cae00800000000000000
+      internalID: 1057302261763533602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_43
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275297783ab47e9a0800000000000000
+      internalID: -6203906795954952846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_44
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 50
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6e71085c7aaf6e0800000000000000
+      internalID: -1802944234109016410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_45
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 38
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e4637a8e8ac9fb0800000000000000
+      internalID: -4639647798907220463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_46
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 64
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4df451a15e9af180800000000000000
+      internalID: -9080771625202942643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_47
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 63
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088d1f20cb69d6390800000000000000
+      internalID: -7823431243425261440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_48
+      rect:
+        serializedVersion: 2
+        x: 2477
+        y: 30
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b24a245a5dceed0800000000000000
+      internalID: -2383295197021459665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_49
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 57
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4cf6ae670af4730800000000000000
+      internalID: 3985580627845956861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_50
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 55
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ca211e6ce29c150800000000000000
+      internalID: 5893293019105504350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_51
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 30
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97add06d2e80f94e0800000000000000
+      internalID: -1972848341418124679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_52
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 55
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eed6a89f589d5750800000000000000
+      internalID: 6295355390484209380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_53
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 53
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc5bad6ab6e11dc0800000000000000
+      internalID: -3669898532951991114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_54
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 54
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5384a687ba0f4b540800000000000000
+      internalID: 5022904103675250741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_55
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 51
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e645f66e7cf2d990800000000000000
+      internalID: -7362544820973910300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_56
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 44
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50ec6fd12e2b1e20800000000000000
+      internalID: 3322299873133125726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_57
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 45
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78be40eb5e8e2e1c0800000000000000
+      internalID: -4475759006219703417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_58
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 45
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da132da22cb72b4a0800000000000000
+      internalID: -6579060031762583123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_59
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 46
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d62588bff1a7ab0800000000000000
+      internalID: -5009656470311899802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_60
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 43
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f95496dadc87130800000000000000
+      internalID: 3564825249742954297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_61
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 32
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d30a3f6dbf1a420800000000000000
+      internalID: 2639667757244759446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_62
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 48
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199d54174fa0d0d80800000000000000
+      internalID: -8282952094675773039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_63
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 57
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd21ea906a5eaab0800000000000000
+      internalID: -4994955565745492551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_64
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 47
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ffc962f8e87190800000000000000
+      internalID: -7964359813149755657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_65
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 52
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2033cf4ad4c215120800000000000000
+      internalID: 2400748788357280514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_66
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 38
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08109258b80f28c20800000000000000
+      internalID: 3207390366666391936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_67
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 45
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2999c75023070da60800000000000000
+      internalID: 7696775123318905234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_68
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 46
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa25bc7ea6a92af0800000000000000
+      internalID: -420621821835662602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_69
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 32
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ebd02bbfa44d1d0800000000000000
+      internalID: -3326951779835462129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_70
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 40
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2320cae76975280800000000000000
+      internalID: -9054603055009221959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_71
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 31
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808cf6c1e645cc660800000000000000
+      internalID: 7407388319017846792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_72
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 29
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672300cdae0bd1280800000000000000
+      internalID: -9070899551694474634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_73
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 45
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed0b872c0b0e6ae0800000000000000
+      internalID: -1554292674565304863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_74
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 36
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efd0f2c59fc70df0800000000000000
+      internalID: -213974215149166617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_75
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 30
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a82adfae0128cb0800000000000000
+      internalID: -4863306046143034763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_76
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 44
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c23cdcb786eec150800000000000000
+      internalID: 5894902432938078914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_77
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 34
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823a7ead038b6f950800000000000000
+      internalID: 6482571233616962344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_78
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 37
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a02efc893e651970800000000000000
+      internalID: 8725001046557860001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_79
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 41
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9460bb801cb3b70800000000000000
+      internalID: 8879903333532715512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_80
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 48
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7bd26e120b51210800000000000000
+      internalID: 1303141326835791847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_81
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 42
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17851491bea017560800000000000000
+      internalID: 7309635675056330865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_82
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52229feeb3c2979d0800000000000000
+      internalID: -2776139059373202907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_83
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 37
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fa9100df738e080800000000000000
+      internalID: -9158008282489966713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_84
+      rect:
+        serializedVersion: 2
+        x: 2769
+        y: 2
+        width: 271
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab0a0413a704b470800000000000000
+      internalID: 8409354801204825002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_85
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 27
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29796c43e9c21c190800000000000000
+      internalID: -7944019209702959214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_86
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 37
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303454b332d7f1160800000000000000
+      internalID: 6998449936228762371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_87
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 35
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c1f5cd464550f00800000000000000
+      internalID: 1082364077623155846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_88
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a73932a8c5cf8c0800000000000000
+      internalID: -3964191823620769233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_89
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 31
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fce3db473a0e9c0800000000000000
+      internalID: -3899937555516305633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_90
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 35
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b05fcae82dd80dc0800000000000000
+      internalID: -3672442328312753992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_91
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 38
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217c14850d54ce4c0800000000000000
+      internalID: -4256950786635741422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_92
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 32
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88adaaed8dea87d00800000000000000
+      internalID: 970717966170249864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_93
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 28
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebed8fa0cf9095f0800000000000000
+      internalID: -751925487843021844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_94
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 40
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59a2298abe326660800000000000000
+      internalID: 7377528110471883103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_95
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 25
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68404436d2b2ef210800000000000000
+      internalID: 1368578810706134150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_96
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 35
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4cb1c9706648050800000000000000
+      internalID: 5801874402829911242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_97
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08c4683edf2e65f0800000000000000
+      internalID: -761618655503661044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_98
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 20
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0909be481f6c69c70800000000000000
+      internalID: 8977581647829110928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_99
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a7487b0cb4dd4e0800000000000000
+      internalID: -1955323372124210631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_100
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 32
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864ac2643bdd5c320800000000000000
+      internalID: 2577710123785692264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_101
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 31
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc55bc57ba1a41360800000000000000
+      internalID: 7139509067076818383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_102
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 37
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0446c9f7d6d0041c0800000000000000
+      internalID: -4521599261936425920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_103
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b736fead258be00800000000000000
+      internalID: 1060688812518374162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_104
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 29
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7457eedb353bf500800000000000000
+      internalID: 430996720603059324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_105
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 30
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1d70752f5ba6ef0800000000000000
+      internalID: -114078788097683003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_106
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 29
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758a0cf2d29cb7fa0800000000000000
+      internalID: -5801822499024885673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_107
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 32
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc538c2836d37f600800000000000000
+      internalID: 501937381080315341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_108
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 28
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7fb99e44ebc0f50800000000000000
+      internalID: 6849058336510048185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_109
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447f280141a307d20800000000000000
+      internalID: 3274180786949125956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_110
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 24
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22979ee671a2a4560800000000000000
+      internalID: 7298692426240719138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_111
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 22
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b603acc71dd61530800000000000000
+      internalID: 3825488027785037489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_112
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 28
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5eb758e5d6a74c0800000000000000
+      internalID: -4288995442383133263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_113
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 26
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad82c9199e187080800000000000000
+      internalID: -9189561396738486874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_114
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 29
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3484542ecde9d70800000000000000
+      internalID: 9051915165444359088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_115
+      rect:
+        serializedVersion: 2
+        x: 2462
+        y: 31
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce11b2d8271d9a1c0800000000000000
+      internalID: -4491828863400472084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_116
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 14
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad98ee726c9365710800000000000000
+      internalID: 1681595034105711066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_117
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 19
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7212f2201caf032d0800000000000000
+      internalID: -3300862819990298329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_118
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c33527cd19d4f6d0800000000000000
+      internalID: -2957500333357190204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_119
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 13
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab5746d8ced4c200800000000000000
+      internalID: 199529237680970656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_120
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 12
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112866775b87c8790800000000000000
+      internalID: -7526508156455321071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_121
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 15
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddf4e9b47f5b7c20800000000000000
+      internalID: 3205260514743877078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_122
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 16
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2f1030b68e4dc90800000000000000
+      internalID: -7145831162420530494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_123
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 2
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bebdee92077c320800000000000000
+      internalID: 2578152637096258390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_124
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1c6009c8766e9c0800000000000000
+      internalID: -3898314574033141300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_125
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 8
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0779f58f1b23ae70800000000000000
+      internalID: 9125184684374456077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_126
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9203c7660efc82fa0800000000000000
+      internalID: -5825177555304697815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_127
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 7
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e224bb0948d4cb60800000000000000
+      internalID: 7765569465734144736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_128
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af7cb741746bf250800000000000000
+      internalID: 5979483367962083232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_holy_129
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a7ca8d16ec0bc90800000000000000
+      internalID: -7155992888249386363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_holy_0: -3999196611365380040
+      fx_holy_1: -7794638632299733302
+      fx_holy_10: -2263731335132007929
+      fx_holy_100: 2577710123785692264
+      fx_holy_101: 7139509067076818383
+      fx_holy_102: -4521599261936425920
+      fx_holy_103: 1060688812518374162
+      fx_holy_104: 430996720603059324
+      fx_holy_105: -114078788097683003
+      fx_holy_106: -5801822499024885673
+      fx_holy_107: 501937381080315341
+      fx_holy_108: 6849058336510048185
+      fx_holy_109: 3274180786949125956
+      fx_holy_11: -8542501493716428836
+      fx_holy_110: 7298692426240719138
+      fx_holy_111: 3825488027785037489
+      fx_holy_112: -4288995442383133263
+      fx_holy_113: -9189561396738486874
+      fx_holy_114: 9051915165444359088
+      fx_holy_115: -4491828863400472084
+      fx_holy_116: 1681595034105711066
+      fx_holy_117: -3300862819990298329
+      fx_holy_118: -2957500333357190204
+      fx_holy_119: 199529237680970656
+      fx_holy_12: -1244996780897925330
+      fx_holy_120: -7526508156455321071
+      fx_holy_121: 3205260514743877078
+      fx_holy_122: -7145831162420530494
+      fx_holy_123: 2578152637096258390
+      fx_holy_124: -3898314574033141300
+      fx_holy_125: 9125184684374456077
+      fx_holy_126: -5825177555304697815
+      fx_holy_127: 7765569465734144736
+      fx_holy_128: 5979483367962083232
+      fx_holy_129: -7155992888249386363
+      fx_holy_13: -9079719706023924331
+      fx_holy_14: -7870207662813192235
+      fx_holy_15: -8153346158541184707
+      fx_holy_16: 5371297529470223799
+      fx_holy_17: -2275484292943415374
+      fx_holy_18: 672186156366987683
+      fx_holy_19: -3499191164912099120
+      fx_holy_2: 9009972151581351764
+      fx_holy_20: -141415186315527891
+      fx_holy_21: 1034126151400840109
+      fx_holy_22: -3931378827898068747
+      fx_holy_23: -9148901566576376254
+      fx_holy_24: 3285641791423527314
+      fx_holy_25: 699433103389768363
+      fx_holy_26: 5495496890701773465
+      fx_holy_27: 8814450004837684661
+      fx_holy_28: -836486900484175081
+      fx_holy_29: -1390284963358133697
+      fx_holy_3: 4215327850604024728
+      fx_holy_30: 233404941933886319
+      fx_holy_31: -583537881963345780
+      fx_holy_32: 2349463664565768150
+      fx_holy_33: 6986548176903036202
+      fx_holy_34: 7977321418342783227
+      fx_holy_35: -8681731257664404294
+      fx_holy_36: -4901732383108192186
+      fx_holy_37: 496997366212752904
+      fx_holy_38: -7061057854157553707
+      fx_holy_39: 4053595305331666842
+      fx_holy_4: -3500703745832434174
+      fx_holy_40: -3427401770119544461
+      fx_holy_41: -685269481512107048
+      fx_holy_42: 1057302261763533602
+      fx_holy_43: -6203906795954952846
+      fx_holy_44: -1802944234109016410
+      fx_holy_45: -4639647798907220463
+      fx_holy_46: -9080771625202942643
+      fx_holy_47: -7823431243425261440
+      fx_holy_48: -2383295197021459665
+      fx_holy_49: 3985580627845956861
+      fx_holy_5: 3676998093230648517
+      fx_holy_50: 5893293019105504350
+      fx_holy_51: -1972848341418124679
+      fx_holy_52: 6295355390484209380
+      fx_holy_53: -3669898532951991114
+      fx_holy_54: 5022904103675250741
+      fx_holy_55: -7362544820973910300
+      fx_holy_56: 3322299873133125726
+      fx_holy_57: -4475759006219703417
+      fx_holy_58: -6579060031762583123
+      fx_holy_59: -5009656470311899802
+      fx_holy_6: 3456487346538888773
+      fx_holy_60: 3564825249742954297
+      fx_holy_61: 2639667757244759446
+      fx_holy_62: -8282952094675773039
+      fx_holy_63: -4994955565745492551
+      fx_holy_64: -7964359813149755657
+      fx_holy_65: 2400748788357280514
+      fx_holy_66: 3207390366666391936
+      fx_holy_67: 7696775123318905234
+      fx_holy_68: -420621821835662602
+      fx_holy_69: -3326951779835462129
+      fx_holy_7: -2341430035552714257
+      fx_holy_70: -9054603055009221959
+      fx_holy_71: 7407388319017846792
+      fx_holy_72: -9070899551694474634
+      fx_holy_73: -1554292674565304863
+      fx_holy_74: -213974215149166617
+      fx_holy_75: -4863306046143034763
+      fx_holy_76: 5894902432938078914
+      fx_holy_77: 6482571233616962344
+      fx_holy_78: 8725001046557860001
+      fx_holy_79: 8879903333532715512
+      fx_holy_8: 2371147131630633877
+      fx_holy_80: 1303141326835791847
+      fx_holy_81: 7309635675056330865
+      fx_holy_82: -2776139059373202907
+      fx_holy_83: -9158008282489966713
+      fx_holy_84: 8409354801204825002
+      fx_holy_85: -7944019209702959214
+      fx_holy_86: 6998449936228762371
+      fx_holy_87: 1082364077623155846
+      fx_holy_88: -3964191823620769233
+      fx_holy_89: -3899937555516305633
+      fx_holy_9: 3705217228245639404
+      fx_holy_90: -3672442328312753992
+      fx_holy_91: -4256950786635741422
+      fx_holy_92: 970717966170249864
+      fx_holy_93: -751925487843021844
+      fx_holy_94: 7377528110471883103
+      fx_holy_95: 1368578810706134150
+      fx_holy_96: 5801874402829911242
+      fx_holy_97: -761618655503661044
+      fx_holy_98: 8977581647829110928
+      fx_holy_99: -1955323372124210631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: c4385c001dab4a54b9439fd50572e01a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9124528673996218194
+    second: fx_scythe_0
+  - first:
+      213: 966889714715598600
+    second: fx_scythe_1
+  - first:
+      213: 8338396927365862723
+    second: fx_scythe_2
+  - first:
+      213: 535475034232663328
+    second: fx_scythe_3
+  - first:
+      213: -1382388280726742846
+    second: fx_scythe_4
+  - first:
+      213: -6574236050105500418
+    second: fx_scythe_5
+  - first:
+      213: -752586193289763670
+    second: fx_scythe_6
+  - first:
+      213: 7957906770270173793
+    second: fx_scythe_7
+  - first:
+      213: 6000476457257357466
+    second: fx_scythe_8
+  - first:
+      213: 4636794260645056308
+    second: fx_scythe_9
+  - first:
+      213: -6331843365746206155
+    second: fx_scythe_10
+  - first:
+      213: -1910815325494030640
+    second: fx_scythe_11
+  - first:
+      213: -8377716417182403650
+    second: fx_scythe_12
+  - first:
+      213: -4445904624304031909
+    second: fx_scythe_13
+  - first:
+      213: 1433991086490425057
+    second: fx_scythe_14
+  - first:
+      213: -1714697852841210819
+    second: fx_scythe_15
+  - first:
+      213: -2305611294577650488
+    second: fx_scythe_16
+  - first:
+      213: 6387902529761142405
+    second: fx_scythe_17
+  - first:
+      213: -7338089753580939079
+    second: fx_scythe_18
+  - first:
+      213: 8467037769546615264
+    second: fx_scythe_19
+  - first:
+      213: -3625160298988230929
+    second: fx_scythe_20
+  - first:
+      213: 7081248118972028073
+    second: fx_scythe_21
+  - first:
+      213: -4422558924387176832
+    second: fx_scythe_22
+  - first:
+      213: -6018952283904614617
+    second: fx_scythe_23
+  - first:
+      213: -7820856461775715
+    second: fx_scythe_24
+  - first:
+      213: 6147943669203850197
+    second: fx_scythe_25
+  - first:
+      213: -5508113904742019410
+    second: fx_scythe_26
+  - first:
+      213: -4012191780420203775
+    second: fx_scythe_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_scythe_0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 13
+        width: 60
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0e69bc3892f5180800000000000000
+      internalID: -9124528673996218194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_1
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 63
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f1a9e92151b6d00800000000000000
+      internalID: 966889714715598600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_2
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 54
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345d9d3a3dfe7b370800000000000000
+      internalID: 8338396927365862723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_3
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 69
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d2781e4b36e6700800000000000000
+      internalID: 535475034232663328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_4
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 26
+        width: 336
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c89e91de25c0dce0800000000000000
+      internalID: -1382388280726742846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 13
+        width: 154
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcf4ebe42f93c4a0800000000000000
+      internalID: -6574236050105500418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 56
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4a91638d64e85f0800000000000000
+      internalID: -752586193289763670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 21
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a31a57b0a207e60800000000000000
+      internalID: 7957906770270173793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_8
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 42
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a905be5cb89f54350800000000000000
+      internalID: 6000476457257357466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 53
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f815230d3395040800000000000000
+      internalID: 4636794260645056308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_10
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 52
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a9843a106c028a0800000000000000
+      internalID: -6331843365746206155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_11
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 21
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de4e8cd59b6b75e0800000000000000
+      internalID: -1910815325494030640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_12
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 31
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb372ec3e4f5cbb80800000000000000
+      internalID: -8377716417182403650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_13
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 35
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b577713bc49fc42c0800000000000000
+      internalID: -4445904624304031909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_14
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 43
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69659ab4f86e310800000000000000
+      internalID: 1433991086490425057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_15
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 37
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c4640436b2438e0800000000000000
+      internalID: -1714697852841210819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_16
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 46
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c412944eb2d000e0800000000000000
+      internalID: -2305611294577650488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_17
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 26
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5866b3a918366a850800000000000000
+      internalID: 6387902529761142405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_18
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 49
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8dfdb7f3ed92a90800000000000000
+      internalID: -7338089753580939079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_19
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 8
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e944a9bdf5f08570800000000000000
+      internalID: 8467037769546615264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_20
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 17
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe625fc3ae7d0bdc0800000000000000
+      internalID: -3625160298988230929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_21
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 12
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a41bb965a5a54260800000000000000
+      internalID: 7081248118972028073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_22
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 21
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e2ba9071aef92c0800000000000000
+      internalID: -4422558924387176832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_23
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 19
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fd6dd99c2687ca0800000000000000
+      internalID: -6018952283904614617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_24
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 24
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ca1c4f8f634eff0800000000000000
+      internalID: -7820856461775715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_25
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 22
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3d106a132e15550800000000000000
+      internalID: 6147943669203850197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_26
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 25
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae467d369f3f83b0800000000000000
+      internalID: -5508113904742019410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_scythe_27
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 26
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bcf4d45d4d158c0800000000000000
+      internalID: -4012191780420203775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_scythe_0: -9124528673996218194
+      fx_scythe_1: 966889714715598600
+      fx_scythe_10: -6331843365746206155
+      fx_scythe_11: -1910815325494030640
+      fx_scythe_12: -8377716417182403650
+      fx_scythe_13: -4445904624304031909
+      fx_scythe_14: 1433991086490425057
+      fx_scythe_15: -1714697852841210819
+      fx_scythe_16: -2305611294577650488
+      fx_scythe_17: 6387902529761142405
+      fx_scythe_18: -7338089753580939079
+      fx_scythe_19: 8467037769546615264
+      fx_scythe_2: 8338396927365862723
+      fx_scythe_20: -3625160298988230929
+      fx_scythe_21: 7081248118972028073
+      fx_scythe_22: -4422558924387176832
+      fx_scythe_23: -6018952283904614617
+      fx_scythe_24: -7820856461775715
+      fx_scythe_25: 6147943669203850197
+      fx_scythe_26: -5508113904742019410
+      fx_scythe_27: -4012191780420203775
+      fx_scythe_3: 535475034232663328
+      fx_scythe_4: -1382388280726742846
+      fx_scythe_5: -6574236050105500418
+      fx_scythe_6: -752586193289763670
+      fx_scythe_7: 7957906770270173793
+      fx_scythe_8: 6000476457257357466
+      fx_scythe_9: 4636794260645056308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

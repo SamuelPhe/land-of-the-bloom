@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: a55c2199b5cdc2f4a8e9d6bd44d2d83c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2210824675905882018
+    second: fx_airburst_0
+  - first:
+      213: -3023923075551212254
+    second: fx_airburst_1
+  - first:
+      213: 4970328224345911042
+    second: fx_airburst_2
+  - first:
+      213: -332159688231175818
+    second: fx_airburst_3
+  - first:
+      213: 8066595772032164571
+    second: fx_airburst_4
+  - first:
+      213: -472976533702569434
+    second: fx_airburst_5
+  - first:
+      213: 5470545789270360254
+    second: fx_airburst_6
+  - first:
+      213: 7640338519155468718
+    second: fx_airburst_7
+  - first:
+      213: -6535503865937115562
+    second: fx_airburst_8
+  - first:
+      213: 7957115533521511902
+    second: fx_airburst_9
+  - first:
+      213: 7139832173500534945
+    second: fx_airburst_10
+  - first:
+      213: -7475899955686479921
+    second: fx_airburst_11
+  - first:
+      213: -3061528776404595123
+    second: fx_airburst_12
+  - first:
+      213: -6040472018388305522
+    second: fx_airburst_13
+  - first:
+      213: -1856612171352143761
+    second: fx_airburst_14
+  - first:
+      213: 5160852315918986233
+    second: fx_airburst_15
+  - first:
+      213: -1600617153788197524
+    second: fx_airburst_16
+  - first:
+      213: -5395387093098837292
+    second: fx_airburst_17
+  - first:
+      213: 170264857272042215
+    second: fx_airburst_18
+  - first:
+      213: -7431959606479065679
+    second: fx_airburst_19
+  - first:
+      213: 8712731814005265564
+    second: fx_airburst_20
+  - first:
+      213: 3277666614830268550
+    second: fx_airburst_21
+  - first:
+      213: -2233755917196683812
+    second: fx_airburst_22
+  - first:
+      213: 4716159330510235018
+    second: fx_airburst_23
+  - first:
+      213: 435685934831044955
+    second: fx_airburst_24
+  - first:
+      213: 7326277624975950868
+    second: fx_airburst_25
+  - first:
+      213: -5228933147076154908
+    second: fx_airburst_26
+  - first:
+      213: -7958156910925894011
+    second: fx_airburst_27
+  - first:
+      213: 4764652384241354146
+    second: fx_airburst_28
+  - first:
+      213: 1993544071673098556
+    second: fx_airburst_29
+  - first:
+      213: -6756049369328810745
+    second: fx_airburst_30
+  - first:
+      213: -5707999653706777629
+    second: fx_airburst_31
+  - first:
+      213: -7992357263328793097
+    second: fx_airburst_32
+  - first:
+      213: 5960560770568668504
+    second: fx_airburst_33
+  - first:
+      213: 1352451352215042100
+    second: fx_airburst_34
+  - first:
+      213: 3055487563062068318
+    second: fx_airburst_35
+  - first:
+      213: 5672165716209831922
+    second: fx_airburst_36
+  - first:
+      213: -1301987217608500508
+    second: fx_airburst_37
+  - first:
+      213: 182576972442565021
+    second: fx_airburst_38
+  - first:
+      213: 148810444039200279
+    second: fx_airburst_39
+  - first:
+      213: -34504741104530934
+    second: fx_airburst_40
+  - first:
+      213: 6969009060905702823
+    second: fx_airburst_41
+  - first:
+      213: -4699037798976009895
+    second: fx_airburst_42
+  - first:
+      213: -644601771099073407
+    second: fx_airburst_43
+  - first:
+      213: -8411744089065012676
+    second: fx_airburst_44
+  - first:
+      213: -559510972722770790
+    second: fx_airburst_45
+  - first:
+      213: 5927938757433171377
+    second: fx_airburst_46
+  - first:
+      213: -5641317257666423006
+    second: fx_airburst_47
+  - first:
+      213: -2934055889879852955
+    second: fx_airburst_48
+  - first:
+      213: 5330531828056175726
+    second: fx_airburst_49
+  - first:
+      213: -2097088813992678504
+    second: fx_airburst_50
+  - first:
+      213: 6034247709798754251
+    second: fx_airburst_51
+  - first:
+      213: -6324080042623337719
+    second: fx_airburst_52
+  - first:
+      213: 8384725048269276222
+    second: fx_airburst_53
+  - first:
+      213: 8177758943051039137
+    second: fx_airburst_54
+  - first:
+      213: -7923245661241434167
+    second: fx_airburst_55
+  - first:
+      213: -8219895555029989001
+    second: fx_airburst_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_airburst_0
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 4
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5836f3bba29151e0800000000000000
+      internalID: -2210824675905882018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_1
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 5
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dc9a5fbfdd806d0800000000000000
+      internalID: -3023923075551212254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f6c35af272af440800000000000000
+      internalID: 4970328224345911042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_3
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 27
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679b64ef58ee36bf0800000000000000
+      internalID: -332159688231175818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_4
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 33
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd225a2bd1e42ff60800000000000000
+      internalID: 8066595772032164571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_5
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 27
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62210993956af69f0800000000000000
+      internalID: -472976533702569434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_6
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 35
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb008f049684beb40800000000000000
+      internalID: 5470545789270360254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_7
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 27
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9eef5276fe70a60800000000000000
+      internalID: 7640338519155468718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_8
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 36
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65640aa4cd93d45a0800000000000000
+      internalID: -6535503865937115562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_9
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 27
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5ea4c4b6a5d6e60800000000000000
+      internalID: 7957115533521511902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_10
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 38
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a097698887c51360800000000000000
+      internalID: 7139832173500534945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_11
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 33
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7e2fc6994404890800000000000000
+      internalID: -7475899955686479921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_12
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 39
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e84cc6cc34385d0800000000000000
+      internalID: -3061528776404595123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_13
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 34
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89374cf3beeb2ca0800000000000000
+      internalID: -6040472018388305522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_14
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 32
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6883e0211dfb36e0800000000000000
+      internalID: -1856612171352143761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_15
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 18
+        width: 128
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb6a9486d70f9740800000000000000
+      internalID: 5160852315918986233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_16
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 6
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65ce07dd2779c9e0800000000000000
+      internalID: -1600617153788197524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_17
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 21
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dacd1a560cbf15b0800000000000000
+      internalID: -5395387093098837292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_18
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 6
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2ce6f4cf6ec5200800000000000000
+      internalID: 170264857272042215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_19
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 15
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd63c63d106cd890800000000000000
+      internalID: -7431959606479065679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 19
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94570d3c67d9e870800000000000000
+      internalID: 8712731814005265564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_21
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 21
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6808d1d9b6c9c7d20800000000000000
+      internalID: 3277666614830268550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_22
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 5
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5909804da1001e0800000000000000
+      internalID: -2233755917196683812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_23
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 13
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85e43f7ce9237140800000000000000
+      internalID: 4716159330510235018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_24
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 18
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b590d33ac0edb0600800000000000000
+      internalID: 435685934831044955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_25
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 28
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41485920faa2ca560800000000000000
+      internalID: 7326277624975950868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_26
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 17
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9a24eb1091f67b0800000000000000
+      internalID: -5228933147076154908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_27
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 29
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e21712472fe8190800000000000000
+      internalID: -7958156910925894011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_28
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 2
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a58ce869127f1240800000000000000
+      internalID: 4764652384241354146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_29
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 3
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31392c55cd7aab10800000000000000
+      internalID: 1993544071673098556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_30
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 3
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7058728c4e0bd32a0800000000000000
+      internalID: -6756049369328810745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_31
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 31
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb31c6ae8c19c0b0800000000000000
+      internalID: -5707999653706777629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_32
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 2
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd26411a61751190800000000000000
+      internalID: -7992357263328793097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_33
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 4
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855cfdfb07a28b250800000000000000
+      internalID: 5960560770568668504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_34
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 6
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43836c8d65fd4c210800000000000000
+      internalID: 1352451352215042100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_35
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 5
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5440fbffb5476a20800000000000000
+      internalID: 3055487563062068318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_36
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 6
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff06dd9aa497be40800000000000000
+      internalID: 5672165716209831922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_37
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 5
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea985816896eede0800000000000000
+      internalID: -1301987217608500508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_38
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 6
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99fa920ac4a88200800000000000000
+      internalID: 182576972442565021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_39
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 4
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e13d77f4ea01200800000000000000
+      internalID: 148810444039200279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_40
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 5
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ac56bee1a658ff0800000000000000
+      internalID: -34504741104530934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_41
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 6
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a553c741d4e6b060800000000000000
+      internalID: 6969009060905702823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_42
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 2
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959c6e5b40aa9ceb0800000000000000
+      internalID: -4699037798976009895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_43
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 3
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1845d0cba1aed07f0800000000000000
+      internalID: -644601771099073407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_44
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 5
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32c9cd715b734b80800000000000000
+      internalID: -8411744089065012676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_45
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 4
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c0de61cb73c38f0800000000000000
+      internalID: -559510972722770790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_46
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 5
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd131f64e4444250800000000000000
+      internalID: 5927938757433171377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_47
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 2
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2271387d7d306b1b0800000000000000
+      internalID: -5641317257666423006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_48
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 12
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5689194a6b32847d0800000000000000
+      internalID: -2934055889879852955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_49
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 6
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64b33b847ad9f940800000000000000
+      internalID: 5330531828056175726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_50
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 2
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b6583a5d4a5e2e0800000000000000
+      internalID: -2097088813992678504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_51
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 14
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7e44d3254fdb350800000000000000
+      internalID: 6034247709798754251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_52
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 3
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b7c4825ba5c38a0800000000000000
+      internalID: -6324080042623337719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_53
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 4
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e340969d1078c5470800000000000000
+      internalID: 8384725048269276222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_54
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 2
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1c45b5e6c3d7170800000000000000
+      internalID: 8177758943051039137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_55
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 3
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf9c8ddc0afa0290800000000000000
+      internalID: -7923245661241434167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_airburst_56
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 3
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77900a72b801ded80800000000000000
+      internalID: -8219895555029989001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_airburst_0: -2210824675905882018
+      fx_airburst_1: -3023923075551212254
+      fx_airburst_10: 7139832173500534945
+      fx_airburst_11: -7475899955686479921
+      fx_airburst_12: -3061528776404595123
+      fx_airburst_13: -6040472018388305522
+      fx_airburst_14: -1856612171352143761
+      fx_airburst_15: 5160852315918986233
+      fx_airburst_16: -1600617153788197524
+      fx_airburst_17: -5395387093098837292
+      fx_airburst_18: 170264857272042215
+      fx_airburst_19: -7431959606479065679
+      fx_airburst_2: 4970328224345911042
+      fx_airburst_20: 8712731814005265564
+      fx_airburst_21: 3277666614830268550
+      fx_airburst_22: -2233755917196683812
+      fx_airburst_23: 4716159330510235018
+      fx_airburst_24: 435685934831044955
+      fx_airburst_25: 7326277624975950868
+      fx_airburst_26: -5228933147076154908
+      fx_airburst_27: -7958156910925894011
+      fx_airburst_28: 4764652384241354146
+      fx_airburst_29: 1993544071673098556
+      fx_airburst_3: -332159688231175818
+      fx_airburst_30: -6756049369328810745
+      fx_airburst_31: -5707999653706777629
+      fx_airburst_32: -7992357263328793097
+      fx_airburst_33: 5960560770568668504
+      fx_airburst_34: 1352451352215042100
+      fx_airburst_35: 3055487563062068318
+      fx_airburst_36: 5672165716209831922
+      fx_airburst_37: -1301987217608500508
+      fx_airburst_38: 182576972442565021
+      fx_airburst_39: 148810444039200279
+      fx_airburst_4: 8066595772032164571
+      fx_airburst_40: -34504741104530934
+      fx_airburst_41: 6969009060905702823
+      fx_airburst_42: -4699037798976009895
+      fx_airburst_43: -644601771099073407
+      fx_airburst_44: -8411744089065012676
+      fx_airburst_45: -559510972722770790
+      fx_airburst_46: 5927938757433171377
+      fx_airburst_47: -5641317257666423006
+      fx_airburst_48: -2934055889879852955
+      fx_airburst_49: 5330531828056175726
+      fx_airburst_5: -472976533702569434
+      fx_airburst_50: -2097088813992678504
+      fx_airburst_51: 6034247709798754251
+      fx_airburst_52: -6324080042623337719
+      fx_airburst_53: 8384725048269276222
+      fx_airburst_54: 8177758943051039137
+      fx_airburst_55: -7923245661241434167
+      fx_airburst_56: -8219895555029989001
+      fx_airburst_6: 5470545789270360254
+      fx_airburst_7: 7640338519155468718
+      fx_airburst_8: -6535503865937115562
+      fx_airburst_9: 7957115533521511902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

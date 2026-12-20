@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: e06e9bf3ad59e8f4bab4e677ef67d4f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2837432513542378572
+    second: fx_iceshatter_0
+  - first:
+      213: -1442388082713623914
+    second: fx_iceshatter_1
+  - first:
+      213: -4784085365075715446
+    second: fx_iceshatter_2
+  - first:
+      213: -2888097286618488660
+    second: fx_iceshatter_3
+  - first:
+      213: -866809374984629610
+    second: fx_iceshatter_4
+  - first:
+      213: 2077899173286179840
+    second: fx_iceshatter_5
+  - first:
+      213: -3666864800293336043
+    second: fx_iceshatter_6
+  - first:
+      213: 1955802109483955827
+    second: fx_iceshatter_7
+  - first:
+      213: 8399134321274340004
+    second: fx_iceshatter_8
+  - first:
+      213: 933935914209974606
+    second: fx_iceshatter_9
+  - first:
+      213: 7064580855224508665
+    second: fx_iceshatter_10
+  - first:
+      213: 7732192514856034007
+    second: fx_iceshatter_11
+  - first:
+      213: -7591543335908546404
+    second: fx_iceshatter_12
+  - first:
+      213: 9047950238813278303
+    second: fx_iceshatter_13
+  - first:
+      213: 9094272448186484456
+    second: fx_iceshatter_14
+  - first:
+      213: 8059195365411594494
+    second: fx_iceshatter_15
+  - first:
+      213: 2510743960517066955
+    second: fx_iceshatter_16
+  - first:
+      213: -4837017413016822892
+    second: fx_iceshatter_17
+  - first:
+      213: -2463900168880390429
+    second: fx_iceshatter_18
+  - first:
+      213: -2599957499202833825
+    second: fx_iceshatter_19
+  - first:
+      213: 3536916314166922023
+    second: fx_iceshatter_20
+  - first:
+      213: 8915519647987462489
+    second: fx_iceshatter_21
+  - first:
+      213: 1382036085141537081
+    second: fx_iceshatter_22
+  - first:
+      213: -4912325191711537576
+    second: fx_iceshatter_23
+  - first:
+      213: -2752160744287575623
+    second: fx_iceshatter_24
+  - first:
+      213: -3490337510917646049
+    second: fx_iceshatter_25
+  - first:
+      213: 5270680942308525459
+    second: fx_iceshatter_26
+  - first:
+      213: 8060352935418743944
+    second: fx_iceshatter_27
+  - first:
+      213: 5435756063975050196
+    second: fx_iceshatter_28
+  - first:
+      213: -5270709087294744402
+    second: fx_iceshatter_29
+  - first:
+      213: 8384397854574021035
+    second: fx_iceshatter_30
+  - first:
+      213: 8825873514452837581
+    second: fx_iceshatter_31
+  - first:
+      213: -7754902071118262469
+    second: fx_iceshatter_32
+  - first:
+      213: -3970998099294965378
+    second: fx_iceshatter_33
+  - first:
+      213: 8653100965075211962
+    second: fx_iceshatter_34
+  - first:
+      213: -8443091476287501417
+    second: fx_iceshatter_35
+  - first:
+      213: 8714455941643361342
+    second: fx_iceshatter_36
+  - first:
+      213: -35728499148976624
+    second: fx_iceshatter_37
+  - first:
+      213: -566183111350095405
+    second: fx_iceshatter_38
+  - first:
+      213: 6068961179912030756
+    second: fx_iceshatter_39
+  - first:
+      213: 2627285632167350228
+    second: fx_iceshatter_40
+  - first:
+      213: 3561523401340909978
+    second: fx_iceshatter_41
+  - first:
+      213: -667948694548729187
+    second: fx_iceshatter_42
+  - first:
+      213: -750897128207066137
+    second: fx_iceshatter_43
+  - first:
+      213: 158740871858564238
+    second: fx_iceshatter_44
+  - first:
+      213: -8784598529796597879
+    second: fx_iceshatter_45
+  - first:
+      213: -3216965756523953400
+    second: fx_iceshatter_46
+  - first:
+      213: 5291713236140666696
+    second: fx_iceshatter_47
+  - first:
+      213: -7804258611451805834
+    second: fx_iceshatter_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_iceshatter_0
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4456d376d5906720800000000000000
+      internalID: 2837432513542378572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_1
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 3
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692099d4eab9bfbe0800000000000000
+      internalID: -1442388082713623914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_2
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 4
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a548725b38b9db0800000000000000
+      internalID: -4784085365075715446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_3
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 39
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0e552d1da6be7d0800000000000000
+      internalID: -2888097286618488660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 38
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692101c477978f3f0800000000000000
+      internalID: -866809374984629610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_5
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 42
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004fcc6f94e26dc10800000000000000
+      internalID: 2077899173286179840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_6
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 26
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cc12b54edac1dc0800000000000000
+      internalID: -3666864800293336043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_7
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 36
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37630c208a7642b10800000000000000
+      internalID: 1955802109483955827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_8
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 38
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a249582a28bf8470800000000000000
+      internalID: 8399134321274340004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_9
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 31
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49177904c106fc00800000000000000
+      internalID: 933935914209974606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 7
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0aeaaabde6a0260800000000000000
+      internalID: 7064580855224508665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 7
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de9de610244e4b60800000000000000
+      internalID: 7732192514856034007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_12
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 7
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98ef26ce8b65a690800000000000000
+      internalID: -7591543335908546404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_13
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 25
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5050e9ddc6c09d70800000000000000
+      internalID: 9047950238813278303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_14
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 20
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e607ccab98553e70800000000000000
+      internalID: 9094272448186484456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_15
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 23
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef025d24c7308df60800000000000000
+      internalID: 8059195365411594494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_16
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 27
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0c3906454f7d220800000000000000
+      internalID: 2510743960517066955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_17
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 5
+        width: 66
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bd0cc5a467fdcb0800000000000000
+      internalID: -4837017413016822892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_18
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 29
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eefbd7c9d77ecdd0800000000000000
+      internalID: -2463900168880390429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_19
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 19
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f6ecfd681bebd0800000000000000
+      internalID: -2599957499202833825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_20
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 22
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b043af5a6a51130800000000000000
+      internalID: 3536916314166922023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_21
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 5
+        width: 49
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951fe4622e94abb70800000000000000
+      internalID: 8915519647987462489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_22
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 16
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93102a14f7afd2310800000000000000
+      internalID: 1382036085141537081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_23
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 5
+        width: 61
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c4d6c34ae3dbb0800000000000000
+      internalID: -4912325191711537576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_24
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 8
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1e6f7726c5ec9d0800000000000000
+      internalID: -2752160744287575623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_25
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 5
+        width: 58
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f195883c684df8fc0800000000000000
+      internalID: -3490337510917646049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_26
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 6
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39588ba4468352940800000000000000
+      internalID: 5270680942308525459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_27
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 5
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c49e70a402cdf60800000000000000
+      internalID: 8060352935418743944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_28
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 7
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db88ee175faf6b40800000000000000
+      internalID: 5435756063975050196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_29
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 5
+        width: 47
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea89f51b20eaad6b0800000000000000
+      internalID: -5270709087294744402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_30
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 7
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba98e612d6d5b5470800000000000000
+      internalID: 8384397854574021035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_31
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 5
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc46d7d233dcb7a70800000000000000
+      internalID: 8825873514452837581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_32
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 8
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f0e0f47ad016490800000000000000
+      internalID: -7754902071118262469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_33
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 6
+        width: 45
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71b5c7944e24e8c0800000000000000
+      internalID: -3970998099294965378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_34
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 8
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6d5ec4b7df51870800000000000000
+      internalID: 8653100965075211962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_35
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 8
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b41c5290d14da80800000000000000
+      internalID: -8443091476287501417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_36
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 7
+        width: 46
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cd17cf187ffe870800000000000000
+      internalID: 8714455941643361342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_37
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e0edb8e11118ff0800000000000000
+      internalID: -35728499148976624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_38
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 9
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f622c5738428f0800000000000000
+      internalID: -566183111350095405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_39
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 8
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aca44d908493450800000000000000
+      internalID: 6068961179912030756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_40
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 8
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df82dccc5ef57420800000000000000
+      internalID: 2627285632167350228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_41
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a997a2ce9a21d6130800000000000000
+      internalID: 3561523401340909978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_42
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 8
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92bc358338fab6f0800000000000000
+      internalID: -667948694548729187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_43
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 8
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb5b525a074495f0800000000000000
+      internalID: -750897128207066137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_44
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 9
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c277e5bf5f33200800000000000000
+      internalID: 158740871858564238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_45
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 10
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9871e011e26d61680800000000000000
+      internalID: -8784598529796597879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_46
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 8
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8034bcb40ba0b53d0800000000000000
+      internalID: -3216965756523953400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_47
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 10
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fa56dc621ff6940800000000000000
+      internalID: 5291713236140666696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_iceshatter_48
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 8
+        width: 258
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb1214424b1b390800000000000000
+      internalID: -7804258611451805834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_iceshatter_0: 2837432513542378572
+      fx_iceshatter_1: -1442388082713623914
+      fx_iceshatter_10: 7064580855224508665
+      fx_iceshatter_11: 7732192514856034007
+      fx_iceshatter_12: -7591543335908546404
+      fx_iceshatter_13: 9047950238813278303
+      fx_iceshatter_14: 9094272448186484456
+      fx_iceshatter_15: 8059195365411594494
+      fx_iceshatter_16: 2510743960517066955
+      fx_iceshatter_17: -4837017413016822892
+      fx_iceshatter_18: -2463900168880390429
+      fx_iceshatter_19: -2599957499202833825
+      fx_iceshatter_2: -4784085365075715446
+      fx_iceshatter_20: 3536916314166922023
+      fx_iceshatter_21: 8915519647987462489
+      fx_iceshatter_22: 1382036085141537081
+      fx_iceshatter_23: -4912325191711537576
+      fx_iceshatter_24: -2752160744287575623
+      fx_iceshatter_25: -3490337510917646049
+      fx_iceshatter_26: 5270680942308525459
+      fx_iceshatter_27: 8060352935418743944
+      fx_iceshatter_28: 5435756063975050196
+      fx_iceshatter_29: -5270709087294744402
+      fx_iceshatter_3: -2888097286618488660
+      fx_iceshatter_30: 8384397854574021035
+      fx_iceshatter_31: 8825873514452837581
+      fx_iceshatter_32: -7754902071118262469
+      fx_iceshatter_33: -3970998099294965378
+      fx_iceshatter_34: 8653100965075211962
+      fx_iceshatter_35: -8443091476287501417
+      fx_iceshatter_36: 8714455941643361342
+      fx_iceshatter_37: -35728499148976624
+      fx_iceshatter_38: -566183111350095405
+      fx_iceshatter_39: 6068961179912030756
+      fx_iceshatter_4: -866809374984629610
+      fx_iceshatter_40: 2627285632167350228
+      fx_iceshatter_41: 3561523401340909978
+      fx_iceshatter_42: -667948694548729187
+      fx_iceshatter_43: -750897128207066137
+      fx_iceshatter_44: 158740871858564238
+      fx_iceshatter_45: -8784598529796597879
+      fx_iceshatter_46: -3216965756523953400
+      fx_iceshatter_47: 5291713236140666696
+      fx_iceshatter_48: -7804258611451805834
+      fx_iceshatter_5: 2077899173286179840
+      fx_iceshatter_6: -3666864800293336043
+      fx_iceshatter_7: 1955802109483955827
+      fx_iceshatter_8: 8399134321274340004
+      fx_iceshatter_9: 933935914209974606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

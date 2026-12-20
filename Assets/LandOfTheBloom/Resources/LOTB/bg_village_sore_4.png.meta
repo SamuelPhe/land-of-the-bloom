@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 47678d1ee5ad0ae4d8b26748b6c4eadd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4987546864239252516
+    second: bg_village_sore_4_0
+  - first:
+      213: -5053521554752853130
+    second: bg_village_sore_4_1
+  - first:
+      213: -4250060292010164890
+    second: bg_village_sore_4_2
+  - first:
+      213: 3843764233904330054
+    second: bg_village_sore_4_3
+  - first:
+      213: -4727773914552915632
+    second: bg_village_sore_4_4
+  - first:
+      213: 2281750476436015200
+    second: bg_village_sore_4_5
+  - first:
+      213: 2855792337153250390
+    second: bg_village_sore_4_6
+  - first:
+      213: 4114620154550243908
+    second: bg_village_sore_4_7
+  - first:
+      213: 6857737375440833139
+    second: bg_village_sore_4_8
+  - first:
+      213: 7319430305403890962
+    second: bg_village_sore_4_9
+  - first:
+      213: -1531987284408647019
+    second: bg_village_sore_4_10
+  - first:
+      213: 9016028959023110196
+    second: bg_village_sore_4_11
+  - first:
+      213: -6634213313402163415
+    second: bg_village_sore_4_12
+  - first:
+      213: 3347247656898891044
+    second: bg_village_sore_4_13
+  - first:
+      213: 1332261880450399133
+    second: bg_village_sore_4_14
+  - first:
+      213: -3977637231021867659
+    second: bg_village_sore_4_15
+  - first:
+      213: 7104332807468787293
+    second: bg_village_sore_4_16
+  - first:
+      213: -7215668332231935511
+    second: bg_village_sore_4_17
+  - first:
+      213: 8234064754603512911
+    second: bg_village_sore_4_18
+  - first:
+      213: 7186815461283010842
+    second: bg_village_sore_4_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_village_sore_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 205
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4241897a273573540800000000000000
+      internalID: 4987546864239252516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 135
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b2d20bbe84ed9b0800000000000000
+      internalID: -5053521554752853130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 135
+        width: 255
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dbdb4aea0c405c0800000000000000
+      internalID: -4250060292010164890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 137
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6451832a43bc75530800000000000000
+      internalID: 3843764233904330054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 135
+        width: 191
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05927bc6ca2936eb0800000000000000
+      internalID: -4727773914552915632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_5
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 135
+        width: 126
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0680c0618f76aaf10800000000000000
+      internalID: 2281750476436015200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 135
+        width: 65
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6545d400000d1a720800000000000000
+      internalID: 2855792337153250390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_7
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44251a9fa311a1930800000000000000
+      internalID: 4114620154550243908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 137
+        width: 92
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a02122fc39b2f50800000000000000
+      internalID: 6857737375440833139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_9
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 135
+        width: 291
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21de3df2517d39560800000000000000
+      internalID: 7319430305403890962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_10
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 137
+        width: 118
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59248608ea94dbae0800000000000000
+      internalID: -1531987284408647019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_11
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 135
+        width: 234
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438153bb19e5f1d70800000000000000
+      internalID: 9016028959023110196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_12
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 135
+        width: 229
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f2f7a142a8ee3a0800000000000000
+      internalID: -6634213313402163415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_13
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 135
+        width: 125
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d87bc6200d37e20800000000000000
+      internalID: 3347247656898891044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_14
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 135
+        width: 152
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b3a042f152d7210800000000000000
+      internalID: 1332261880450399133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_15
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 135
+        width: 262
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57db29743089cc8c0800000000000000
+      internalID: -3977637231021867659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_16
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 135
+        width: 229
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56a45b4c09a79260800000000000000
+      internalID: 7104332807468787293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_17
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 135
+        width: 233
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9b740d1ebccdb90800000000000000
+      internalID: -7215668332231935511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_18
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 135
+        width: 134
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44d4b3b446454270800000000000000
+      internalID: 8234064754603512911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_village_sore_4_19
+      rect:
+        serializedVersion: 2
+        x: 2729
+        y: 135
+        width: 511
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a191f0ca592bcb360800000000000000
+      internalID: 7186815461283010842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_village_sore_4_0: 4987546864239252516
+      bg_village_sore_4_1: -5053521554752853130
+      bg_village_sore_4_10: -1531987284408647019
+      bg_village_sore_4_11: 9016028959023110196
+      bg_village_sore_4_12: -6634213313402163415
+      bg_village_sore_4_13: 3347247656898891044
+      bg_village_sore_4_14: 1332261880450399133
+      bg_village_sore_4_15: -3977637231021867659
+      bg_village_sore_4_16: 7104332807468787293
+      bg_village_sore_4_17: -7215668332231935511
+      bg_village_sore_4_18: 8234064754603512911
+      bg_village_sore_4_19: 7186815461283010842
+      bg_village_sore_4_2: -4250060292010164890
+      bg_village_sore_4_3: 3843764233904330054
+      bg_village_sore_4_4: -4727773914552915632
+      bg_village_sore_4_5: 2281750476436015200
+      bg_village_sore_4_6: 2855792337153250390
+      bg_village_sore_4_7: 4114620154550243908
+      bg_village_sore_4_8: 6857737375440833139
+      bg_village_sore_4_9: 7319430305403890962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

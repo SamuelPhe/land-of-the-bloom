@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: b040828795ae23c429c877eb9fd4b96f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 142717026020724586
+    second: fx_healg_0
+  - first:
+      213: -2345037363246067225
+    second: fx_healg_1
+  - first:
+      213: 5729985440480462998
+    second: fx_healg_2
+  - first:
+      213: 4256696739568091627
+    second: fx_healg_3
+  - first:
+      213: 2092353810485890774
+    second: fx_healg_4
+  - first:
+      213: 3874135002891828692
+    second: fx_healg_5
+  - first:
+      213: -4161542441368376026
+    second: fx_healg_6
+  - first:
+      213: -2369656289446428911
+    second: fx_healg_7
+  - first:
+      213: 4084162776471901166
+    second: fx_healg_8
+  - first:
+      213: 2048082319178556817
+    second: fx_healg_9
+  - first:
+      213: -2172230569663853684
+    second: fx_healg_10
+  - first:
+      213: -2244839771327457033
+    second: fx_healg_11
+  - first:
+      213: -6151946210762250648
+    second: fx_healg_12
+  - first:
+      213: 8447856828975666154
+    second: fx_healg_13
+  - first:
+      213: -2248524734872364898
+    second: fx_healg_14
+  - first:
+      213: -2626035873140207892
+    second: fx_healg_15
+  - first:
+      213: -6186269507271307050
+    second: fx_healg_16
+  - first:
+      213: -7068391368600328854
+    second: fx_healg_17
+  - first:
+      213: -528228507140280602
+    second: fx_healg_18
+  - first:
+      213: 1736001129279342963
+    second: fx_healg_19
+  - first:
+      213: -3091848764831216455
+    second: fx_healg_20
+  - first:
+      213: 1801303384230606479
+    second: fx_healg_21
+  - first:
+      213: 6506981026781675435
+    second: fx_healg_22
+  - first:
+      213: -6925124139270098356
+    second: fx_healg_23
+  - first:
+      213: 4894064909430835223
+    second: fx_healg_24
+  - first:
+      213: 8296661081706116318
+    second: fx_healg_25
+  - first:
+      213: -4241664889946662502
+    second: fx_healg_26
+  - first:
+      213: -6527790672208714469
+    second: fx_healg_27
+  - first:
+      213: -3725648013492919978
+    second: fx_healg_28
+  - first:
+      213: 7265829066162793977
+    second: fx_healg_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_healg_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 215
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f8d5701680bf100800000000000000
+      internalID: 142717026020724586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 40
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e113b251f0c47fd0800000000000000
+      internalID: -2345037363246067225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_2
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 19
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6988ffb366ff48f40800000000000000
+      internalID: 5729985440480462998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_3
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 37
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be10586b123d21b30800000000000000
+      internalID: 4256696739568091627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_4
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 9
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de427274b8890d10800000000000000
+      internalID: 2092353810485890774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 7
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd36435241b3c530800000000000000
+      internalID: 3874135002891828692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_6
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 44
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62da688c23b3f36c0800000000000000
+      internalID: -4161542441368376026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 32
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f76c3e82a4d1fd0800000000000000
+      internalID: -2369656289446428911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_8
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 7
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee31b78086cdda830800000000000000
+      internalID: 4084162776471901166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_9
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 45
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1956561a4004c6c10800000000000000
+      internalID: 2048082319178556817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_10
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 9
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b01fc4ecfaad1e0800000000000000
+      internalID: -2172230569663853684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_11
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 12
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f89b542f1ab8d0e0800000000000000
+      internalID: -2244839771327457033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 15
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866a4360485ef9aa0800000000000000
+      internalID: -6151946210762250648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_13
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 15
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3d37cf601dc3570800000000000000
+      internalID: 8447856828975666154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_14
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 14
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98d045baa2abc0e0800000000000000
+      internalID: -2248524734872364898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_15
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 15
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee8b0669427e8bd0800000000000000
+      internalID: -2626035873140207892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_16
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 14
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0534ec8a4f52aa0800000000000000
+      internalID: -6186269507271307050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_17
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 24
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65e32d008708ed90800000000000000
+      internalID: -7068391368600328854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_18
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 16
+        width: 79
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee2bafa8fa5ba8f0800000000000000
+      internalID: -528228507140280602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_19
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 19
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3794f5054d3871810800000000000000
+      internalID: 1736001129279342963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_20
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc41010eeb8715d0800000000000000
+      internalID: -3091848764831216455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_21
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 28
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8636cd52e38ff810800000000000000
+      internalID: 1801303384230606479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 30
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf3785b4c07d4a50800000000000000
+      internalID: 6506981026781675435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_23
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 7
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42b255494405ef90800000000000000
+      internalID: -6925124139270098356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_24
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 7
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7184452fa163be340800000000000000
+      internalID: 4894064909430835223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_25
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4b6e4db49a32370800000000000000
+      internalID: 8296661081706116318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_26
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 8
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a999b7281449225c0800000000000000
+      internalID: -4241664889946662502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_27
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 16
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1524e628f0a865a0800000000000000
+      internalID: -6527790672208714469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_28
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6516d9dfed6db4cc0800000000000000
+      internalID: -3725648013492919978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_healg_29
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 12
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd67572a0965d460800000000000000
+      internalID: 7265829066162793977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_healg_0: 142717026020724586
+      fx_healg_1: -2345037363246067225
+      fx_healg_10: -2172230569663853684
+      fx_healg_11: -2244839771327457033
+      fx_healg_12: -6151946210762250648
+      fx_healg_13: 8447856828975666154
+      fx_healg_14: -2248524734872364898
+      fx_healg_15: -2626035873140207892
+      fx_healg_16: -6186269507271307050
+      fx_healg_17: -7068391368600328854
+      fx_healg_18: -528228507140280602
+      fx_healg_19: 1736001129279342963
+      fx_healg_2: 5729985440480462998
+      fx_healg_20: -3091848764831216455
+      fx_healg_21: 1801303384230606479
+      fx_healg_22: 6506981026781675435
+      fx_healg_23: -6925124139270098356
+      fx_healg_24: 4894064909430835223
+      fx_healg_25: 8296661081706116318
+      fx_healg_26: -4241664889946662502
+      fx_healg_27: -6527790672208714469
+      fx_healg_28: -3725648013492919978
+      fx_healg_29: 7265829066162793977
+      fx_healg_3: 4256696739568091627
+      fx_healg_4: 2092353810485890774
+      fx_healg_5: 3874135002891828692
+      fx_healg_6: -4161542441368376026
+      fx_healg_7: -2369656289446428911
+      fx_healg_8: 4084162776471901166
+      fx_healg_9: 2048082319178556817
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

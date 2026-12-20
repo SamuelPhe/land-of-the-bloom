@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 6a8d9278255cba04c87bc6dd9d374af5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4387758753497471191
+    second: fx_roar_0
+  - first:
+      213: 3848314788556473456
+    second: fx_roar_1
+  - first:
+      213: -8262906444801777183
+    second: fx_roar_2
+  - first:
+      213: 5779548142527596450
+    second: fx_roar_3
+  - first:
+      213: -4715999811604125385
+    second: fx_roar_4
+  - first:
+      213: -2193528296814285141
+    second: fx_roar_5
+  - first:
+      213: 7402607333038718901
+    second: fx_roar_6
+  - first:
+      213: -1246450440110554615
+    second: fx_roar_7
+  - first:
+      213: 4397307102958703355
+    second: fx_roar_8
+  - first:
+      213: 5057811671915873548
+    second: fx_roar_9
+  - first:
+      213: 8647735675953009731
+    second: fx_roar_10
+  - first:
+      213: 3738144361039278166
+    second: fx_roar_11
+  - first:
+      213: 4638824665311065878
+    second: fx_roar_12
+  - first:
+      213: 3244198044642427422
+    second: fx_roar_13
+  - first:
+      213: -6598282032402327637
+    second: fx_roar_14
+  - first:
+      213: -4132279045930880527
+    second: fx_roar_15
+  - first:
+      213: -5823417193854966069
+    second: fx_roar_16
+  - first:
+      213: 6183593439114585090
+    second: fx_roar_17
+  - first:
+      213: -8184825988341953749
+    second: fx_roar_18
+  - first:
+      213: 841205693751811118
+    second: fx_roar_19
+  - first:
+      213: 8989490156563590497
+    second: fx_roar_20
+  - first:
+      213: -2147148741139924676
+    second: fx_roar_21
+  - first:
+      213: 8280308968489117
+    second: fx_roar_22
+  - first:
+      213: -1629150365122706169
+    second: fx_roar_23
+  - first:
+      213: -6477585854574450072
+    second: fx_roar_24
+  - first:
+      213: -7617772631351348227
+    second: fx_roar_25
+  - first:
+      213: -7121514237164019624
+    second: fx_roar_26
+  - first:
+      213: 3409551119911670631
+    second: fx_roar_27
+  - first:
+      213: -8731507754680476087
+    second: fx_roar_28
+  - first:
+      213: -884858281054257808
+    second: fx_roar_29
+  - first:
+      213: 5920211892496980436
+    second: fx_roar_30
+  - first:
+      213: 2384332479771325638
+    second: fx_roar_31
+  - first:
+      213: -406709116747980454
+    second: fx_roar_32
+  - first:
+      213: 4003826834710447802
+    second: fx_roar_33
+  - first:
+      213: 777316811698815455
+    second: fx_roar_34
+  - first:
+      213: 2504055616161272866
+    second: fx_roar_35
+  - first:
+      213: 2803707060561971434
+    second: fx_roar_36
+  - first:
+      213: 7058004612013783299
+    second: fx_roar_37
+  - first:
+      213: -1456881428006413775
+    second: fx_roar_38
+  - first:
+      213: -2915978421405860913
+    second: fx_roar_39
+  - first:
+      213: 8481160853193213372
+    second: fx_roar_40
+  - first:
+      213: 4243329632940922798
+    second: fx_roar_41
+  - first:
+      213: -9160480213101813284
+    second: fx_roar_42
+  - first:
+      213: -7168190818001220244
+    second: fx_roar_43
+  - first:
+      213: -600880350022227422
+    second: fx_roar_44
+  - first:
+      213: -8718539028473875211
+    second: fx_roar_45
+  - first:
+      213: -3743239158989606751
+    second: fx_roar_46
+  - first:
+      213: -8956116220825347463
+    second: fx_roar_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_roar_0
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 25
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9272ca939ac8b13c0800000000000000
+      internalID: -4387758753497471191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 31
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0748ac339e5f76530800000000000000
+      internalID: 3848314788556473456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_2
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 15
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1ed410e52445d80800000000000000
+      internalID: -8262906444801777183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_3
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 15
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a740ad0a64153050800000000000000
+      internalID: 5779548142527596450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_4
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 15
+        width: 87
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739e68468276d8eb0800000000000000
+      internalID: -4715999811604125385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_5
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 38
+        width: 18
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baeed97c2a50f81e0800000000000000
+      internalID: -2193528296814285141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_6
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 16
+        width: 96
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf797116285bb660800000000000000
+      internalID: 7402607333038718901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_7
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 40
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902c41fbde7b3bee0800000000000000
+      internalID: -1246450440110554615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_8
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 16
+        width: 73
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2d720238f560d30800000000000000
+      internalID: 4397307102958703355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_9
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05ce5d0be4f03640800000000000000
+      internalID: 5057811671915873548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_10
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 39
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344d6a497cde20870800000000000000
+      internalID: 8647735675953009731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_11
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 78
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65030e6ad7e80e330800000000000000
+      internalID: 3738144361039278166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_12
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 14
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617bf2f947a606040800000000000000
+      internalID: 4638824665311065878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_13
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 63
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12cdefdee4b50d20800000000000000
+      internalID: 3244198044642427422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_14
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 79
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba711d263713e64a0800000000000000
+      internalID: -6598282032402327637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_15
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 71
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1ff7af91237a6c0800000000000000
+      internalID: -4132279045930880527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_16
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 73
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc66f5d7ae01f2fa0800000000000000
+      internalID: -5823417193854966069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_17
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 74
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2046cd5887980d550800000000000000
+      internalID: 6183593439114585090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_18
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 66
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b0e70f028a96e80800000000000000
+      internalID: -8184825988341953749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_19
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 45
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cdc1f1f109cab00800000000000000
+      internalID: 841205693751811118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_20
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 73
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16de7d54ba511cc70800000000000000
+      internalID: 8989490156563590497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_21
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 77
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c397d64989bc332e0800000000000000
+      internalID: -2147148741139924676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_22
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 27
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9082baa5ea6d1000800000000000000
+      internalID: 8280308968489117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_23
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 59
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705c921ef581469e0800000000000000
+      internalID: -1629150365122706169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_24
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 28
+        width: 226
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aaef72cfdfa16a0800000000000000
+      internalID: -6477585854574450072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 21
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df33c98072c384690800000000000000
+      internalID: -7617772631351348227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_26
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 44
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850a3fe588c4b2d90800000000000000
+      internalID: -7121514237164019624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_27
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 44
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763ded1dda8215f20800000000000000
+      internalID: 3409551119911670631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_28
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 43
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e93b865f373d680800000000000000
+      internalID: -8731507754680476087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_29
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 45
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db231e41a58b3f0800000000000000
+      internalID: -884858281054257808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_30
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 22
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9535f7951d82250800000000000000
+      internalID: 5920211892496980436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_31
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 57
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c43233f1c9d61120800000000000000
+      internalID: 2384332479771325638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_32
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 54
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51e25196341b5af0800000000000000
+      internalID: -406709116747980454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_33
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 44
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6c7110b43709730800000000000000
+      internalID: 4003826834710447802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_34
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 19
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd14f37958599ca00800000000000000
+      internalID: 777316811698815455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_35
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 16
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2245d1bd05130c220800000000000000
+      internalID: 2504055616161272866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_36
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 20
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae80d0787b4c8e620800000000000000
+      internalID: 2803707060561971434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_37
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 20
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309762abcc113f160800000000000000
+      internalID: 7058004612013783299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_38
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 21
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a50d36f0e18cbe0800000000000000
+      internalID: -1456881428006413775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_39
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 25
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb3663431d5887d0800000000000000
+      internalID: -2915978421405860913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_40
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 21
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5c7816cd223b570800000000000000
+      internalID: 8481160853193213372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_41
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 28
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7155ca1d553ea30800000000000000
+      internalID: 4243329632940922798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_42
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 13
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1621ec7cf6fd080800000000000000
+      internalID: -9160480213101813284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_43
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 23
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d02d20e68758c90800000000000000
+      internalID: -7168190818001220244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_44
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 27
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22aa968518e39a7f0800000000000000
+      internalID: -600880350022227422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_45
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 21
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f47f6742f6810780800000000000000
+      internalID: -8718539028473875211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_46
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 13
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0b71341d75d0cc0800000000000000
+      internalID: -3743239158989606751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_roar_47
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 19
+        width: 61
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a579aafbb75b380800000000000000
+      internalID: -8956116220825347463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_roar_0: -4387758753497471191
+      fx_roar_1: 3848314788556473456
+      fx_roar_10: 8647735675953009731
+      fx_roar_11: 3738144361039278166
+      fx_roar_12: 4638824665311065878
+      fx_roar_13: 3244198044642427422
+      fx_roar_14: -6598282032402327637
+      fx_roar_15: -4132279045930880527
+      fx_roar_16: -5823417193854966069
+      fx_roar_17: 6183593439114585090
+      fx_roar_18: -8184825988341953749
+      fx_roar_19: 841205693751811118
+      fx_roar_2: -8262906444801777183
+      fx_roar_20: 8989490156563590497
+      fx_roar_21: -2147148741139924676
+      fx_roar_22: 8280308968489117
+      fx_roar_23: -1629150365122706169
+      fx_roar_24: -6477585854574450072
+      fx_roar_25: -7617772631351348227
+      fx_roar_26: -7121514237164019624
+      fx_roar_27: 3409551119911670631
+      fx_roar_28: -8731507754680476087
+      fx_roar_29: -884858281054257808
+      fx_roar_3: 5779548142527596450
+      fx_roar_30: 5920211892496980436
+      fx_roar_31: 2384332479771325638
+      fx_roar_32: -406709116747980454
+      fx_roar_33: 4003826834710447802
+      fx_roar_34: 777316811698815455
+      fx_roar_35: 2504055616161272866
+      fx_roar_36: 2803707060561971434
+      fx_roar_37: 7058004612013783299
+      fx_roar_38: -1456881428006413775
+      fx_roar_39: -2915978421405860913
+      fx_roar_4: -4715999811604125385
+      fx_roar_40: 8481160853193213372
+      fx_roar_41: 4243329632940922798
+      fx_roar_42: -9160480213101813284
+      fx_roar_43: -7168190818001220244
+      fx_roar_44: -600880350022227422
+      fx_roar_45: -8718539028473875211
+      fx_roar_46: -3743239158989606751
+      fx_roar_47: -8956116220825347463
+      fx_roar_5: -2193528296814285141
+      fx_roar_6: 7402607333038718901
+      fx_roar_7: -1246450440110554615
+      fx_roar_8: 4397307102958703355
+      fx_roar_9: 5057811671915873548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

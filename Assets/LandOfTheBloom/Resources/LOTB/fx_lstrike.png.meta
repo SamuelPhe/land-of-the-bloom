@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 61f9d68983568e34fae2ed3add6082c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3587364737600509451
+    second: fx_lstrike_0
+  - first:
+      213: -7055244019612192092
+    second: fx_lstrike_1
+  - first:
+      213: 5824693170374864014
+    second: fx_lstrike_2
+  - first:
+      213: 6550847584806474938
+    second: fx_lstrike_3
+  - first:
+      213: -8884498364202694652
+    second: fx_lstrike_4
+  - first:
+      213: -7464183062475398174
+    second: fx_lstrike_5
+  - first:
+      213: 3992945660658065767
+    second: fx_lstrike_6
+  - first:
+      213: 8966483683036617119
+    second: fx_lstrike_7
+  - first:
+      213: -8835684194950006302
+    second: fx_lstrike_8
+  - first:
+      213: -7988170042367569927
+    second: fx_lstrike_9
+  - first:
+      213: 4357526867330165402
+    second: fx_lstrike_10
+  - first:
+      213: -4457601157987608523
+    second: fx_lstrike_11
+  - first:
+      213: -1522896101998766501
+    second: fx_lstrike_12
+  - first:
+      213: -314640979392946254
+    second: fx_lstrike_13
+  - first:
+      213: 7996186101609469618
+    second: fx_lstrike_14
+  - first:
+      213: -3719123951740064673
+    second: fx_lstrike_15
+  - first:
+      213: 7386786524307237629
+    second: fx_lstrike_16
+  - first:
+      213: 2614248019954793123
+    second: fx_lstrike_17
+  - first:
+      213: -82359749241169835
+    second: fx_lstrike_18
+  - first:
+      213: -2892223443780689066
+    second: fx_lstrike_19
+  - first:
+      213: -8865078362718546938
+    second: fx_lstrike_20
+  - first:
+      213: -8329865634756105893
+    second: fx_lstrike_21
+  - first:
+      213: 8215252909910188416
+    second: fx_lstrike_22
+  - first:
+      213: 6835603277691067649
+    second: fx_lstrike_23
+  - first:
+      213: -380176299193547739
+    second: fx_lstrike_24
+  - first:
+      213: 5468102806096454191
+    second: fx_lstrike_25
+  - first:
+      213: 3399261018095963404
+    second: fx_lstrike_26
+  - first:
+      213: -7594202900413716262
+    second: fx_lstrike_27
+  - first:
+      213: 8843369807198572934
+    second: fx_lstrike_28
+  - first:
+      213: -435582086921164018
+    second: fx_lstrike_29
+  - first:
+      213: 1995921669600504899
+    second: fx_lstrike_30
+  - first:
+      213: 1526162209058218020
+    second: fx_lstrike_31
+  - first:
+      213: 1626367920340911301
+    second: fx_lstrike_32
+  - first:
+      213: 6521600930873933254
+    second: fx_lstrike_33
+  - first:
+      213: 7318443648612455749
+    second: fx_lstrike_34
+  - first:
+      213: -8778381789694931324
+    second: fx_lstrike_35
+  - first:
+      213: -6858923815515512998
+    second: fx_lstrike_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_lstrike_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 76
+        width: 24
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f92f8f17ce173ec0800000000000000
+      internalID: -3587364737600509451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_1
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 39
+        width: 26
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2f057c1fcb61e90800000000000000
+      internalID: -7055244019612192092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 0
+        width: 46
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c66d1f39775d050800000000000000
+      internalID: 5824693170374864014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 3
+        width: 88
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab49d16ab2949ea50800000000000000
+      internalID: 6550847584806474938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_4
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 0
+        width: 62
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408c8225fcbe3b480800000000000000
+      internalID: -8884498364202694652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_5
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 5
+        width: 65
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3aaa63d05e96890800000000000000
+      internalID: -7464183062475398174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 0
+        width: 66
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76126fe3ceac96730800000000000000
+      internalID: 3992945660658065767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_7
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 7
+        width: 92
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99dbbb37695f6c70800000000000000
+      internalID: 8966483683036617119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_8
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 28
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9b874c908516580800000000000000
+      internalID: -8835684194950006302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_9
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 36
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff834b6ba1542190800000000000000
+      internalID: -7988170042367569927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_10
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 28
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a6f62499b097c30800000000000000
+      internalID: 4357526867330165402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_11
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 38
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53857cb3d5b6322c0800000000000000
+      internalID: -4457601157987608523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_12
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56598a50169ddae0800000000000000
+      internalID: -1522896101998766501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_13
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 21
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf908f32bb22abf0800000000000000
+      internalID: -314640979392946254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_14
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b61950d4e828fe60800000000000000
+      internalID: 7996186101609469618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_15
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 40
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ce2ec7874036cc0800000000000000
+      internalID: -3719123951740064673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_16
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 24
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfaa9fcf433238660800000000000000
+      internalID: 7386786524307237629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_17
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 29
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa7c2829bca74420800000000000000
+      internalID: 2614248019954793123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_18
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 8
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55890b29e366bdef0800000000000000
+      internalID: -82359749241169835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_19
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 8
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653256ef912ccd7d0800000000000000
+      internalID: -2892223443780689066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_20
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 8
+        width: 61
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604d824c23ae8f480800000000000000
+      internalID: -8865078362718546938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_21
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 8
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59e0a5b65f566c80800000000000000
+      internalID: -8329865634756105893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_22
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 11
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081e03bcef0720270800000000000000
+      internalID: 8215252909910188416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_23
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 27
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d9548e6f0fcde50800000000000000
+      internalID: 6835603277691067649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_24
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 11
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524cb8e8ba759baf0800000000000000
+      internalID: -380176299193547739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_25
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 29
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2222b8e78a92eb40800000000000000
+      internalID: 5468102806096454191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_26
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 11
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d417ac2e99c2f20800000000000000
+      internalID: 3399261018095963404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_27
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 11
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad86998a2b8fb9690800000000000000
+      internalID: -7594202900413716262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 5
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6815c774cf5f9ba70800000000000000
+      internalID: 8843369807198572934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 5
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b6a86566084f9f0800000000000000
+      internalID: -435582086921164018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_30
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 11
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cea040f20f2bb10800000000000000
+      internalID: 1995921669600504899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_31
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 8
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4206a8471740e2510800000000000000
+      internalID: 1526162209058218020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_32
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 8
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c206b105029610800000000000000
+      internalID: 1626367920340911301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_33
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 8
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdf8936e71618a50800000000000000
+      internalID: 6521600930873933254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_34
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 8
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545524049b5509560800000000000000
+      internalID: 7318443648612455749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_35
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 12
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ec97aa54cec2680800000000000000
+      internalID: -8778381789694931324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_lstrike_36
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 12
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f1bb2412530d0a0800000000000000
+      internalID: -6858923815515512998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_lstrike_0: -3587364737600509451
+      fx_lstrike_1: -7055244019612192092
+      fx_lstrike_10: 4357526867330165402
+      fx_lstrike_11: -4457601157987608523
+      fx_lstrike_12: -1522896101998766501
+      fx_lstrike_13: -314640979392946254
+      fx_lstrike_14: 7996186101609469618
+      fx_lstrike_15: -3719123951740064673
+      fx_lstrike_16: 7386786524307237629
+      fx_lstrike_17: 2614248019954793123
+      fx_lstrike_18: -82359749241169835
+      fx_lstrike_19: -2892223443780689066
+      fx_lstrike_2: 5824693170374864014
+      fx_lstrike_20: -8865078362718546938
+      fx_lstrike_21: -8329865634756105893
+      fx_lstrike_22: 8215252909910188416
+      fx_lstrike_23: 6835603277691067649
+      fx_lstrike_24: -380176299193547739
+      fx_lstrike_25: 5468102806096454191
+      fx_lstrike_26: 3399261018095963404
+      fx_lstrike_27: -7594202900413716262
+      fx_lstrike_28: 8843369807198572934
+      fx_lstrike_29: -435582086921164018
+      fx_lstrike_3: 6550847584806474938
+      fx_lstrike_30: 1995921669600504899
+      fx_lstrike_31: 1526162209058218020
+      fx_lstrike_32: 1626367920340911301
+      fx_lstrike_33: 6521600930873933254
+      fx_lstrike_34: 7318443648612455749
+      fx_lstrike_35: -8778381789694931324
+      fx_lstrike_36: -6858923815515512998
+      fx_lstrike_4: -8884498364202694652
+      fx_lstrike_5: -7464183062475398174
+      fx_lstrike_6: 3992945660658065767
+      fx_lstrike_7: 8966483683036617119
+      fx_lstrike_8: -8835684194950006302
+      fx_lstrike_9: -7988170042367569927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

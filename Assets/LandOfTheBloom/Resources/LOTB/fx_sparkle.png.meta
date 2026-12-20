@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 8b5c3d33412d5f2418e3832ac60bf3ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3765875492723238644
+    second: fx_sparkle_0
+  - first:
+      213: 6765864360577915513
+    second: fx_sparkle_1
+  - first:
+      213: 2271727578478167165
+    second: fx_sparkle_2
+  - first:
+      213: 3733385529324072051
+    second: fx_sparkle_3
+  - first:
+      213: 4901886630230615646
+    second: fx_sparkle_4
+  - first:
+      213: -3496409089364632128
+    second: fx_sparkle_5
+  - first:
+      213: -1099990352102305558
+    second: fx_sparkle_6
+  - first:
+      213: -3378388025844215435
+    second: fx_sparkle_7
+  - first:
+      213: -7378399869567476714
+    second: fx_sparkle_8
+  - first:
+      213: -2290171642251714546
+    second: fx_sparkle_9
+  - first:
+      213: -7106042588281350077
+    second: fx_sparkle_10
+  - first:
+      213: 5848552005531823851
+    second: fx_sparkle_11
+  - first:
+      213: 5581281519568055351
+    second: fx_sparkle_12
+  - first:
+      213: 7275630455821528915
+    second: fx_sparkle_13
+  - first:
+      213: 5666260658953990113
+    second: fx_sparkle_14
+  - first:
+      213: 5629107496318368567
+    second: fx_sparkle_15
+  - first:
+      213: -1311160556882326588
+    second: fx_sparkle_16
+  - first:
+      213: -7622480266954329790
+    second: fx_sparkle_17
+  - first:
+      213: 1343219077077504122
+    second: fx_sparkle_18
+  - first:
+      213: -6230545663217453754
+    second: fx_sparkle_19
+  - first:
+      213: -3904030787414403054
+    second: fx_sparkle_20
+  - first:
+      213: 5276728973505680888
+    second: fx_sparkle_21
+  - first:
+      213: 4723687864007744102
+    second: fx_sparkle_22
+  - first:
+      213: 6090853799721130432
+    second: fx_sparkle_23
+  - first:
+      213: -3061759098191280923
+    second: fx_sparkle_24
+  - first:
+      213: -2052448881549309094
+    second: fx_sparkle_25
+  - first:
+      213: -6706548142994530002
+    second: fx_sparkle_26
+  - first:
+      213: 7392828742392502355
+    second: fx_sparkle_27
+  - first:
+      213: 8831806209265591139
+    second: fx_sparkle_28
+  - first:
+      213: -8533766786517782697
+    second: fx_sparkle_29
+  - first:
+      213: -5818637518185367903
+    second: fx_sparkle_30
+  - first:
+      213: -5913973039607168819
+    second: fx_sparkle_31
+  - first:
+      213: 5809318143814331168
+    second: fx_sparkle_32
+  - first:
+      213: -2897746253173400048
+    second: fx_sparkle_33
+  - first:
+      213: -2993144963786673982
+    second: fx_sparkle_34
+  - first:
+      213: 1819535480506335016
+    second: fx_sparkle_35
+  - first:
+      213: -3227645977243652819
+    second: fx_sparkle_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_sparkle_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 8
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f62e14eec3134430800000000000000
+      internalID: 3765875492723238644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 3
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ad8b2f9cd25ed50800000000000000
+      internalID: 6765864360577915513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7446ad423cc68f10800000000000000
+      internalID: 2271727578478167165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ce1fccb56afc330800000000000000
+      internalID: 3733385529324072051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56e12c3beff60440800000000000000
+      internalID: 4901886630230615646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd59fe35724a7fc0800000000000000
+      internalID: -3496409089364632128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_6
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0d59e4a9c0cb0f0800000000000000
+      internalID: -1099990352102305558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 18
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5715f1e6dfd8d11d0800000000000000
+      internalID: -3378388025844215435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_8
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 11
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c54ab3968aa9990800000000000000
+      internalID: -7378399869567476714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_9
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 0
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00e9e4760da730e0800000000000000
+      internalID: -2290171642251714546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_10
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34851b65ae3426d90800000000000000
+      internalID: -7106042588281350077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_11
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 21
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee6f14ef0b3a2150800000000000000
+      internalID: 5848552005531823851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_12
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 0
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c6e4d98f1b47d40800000000000000
+      internalID: 5581281519568055351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_13
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 10
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f61440a5b38f460800000000000000
+      internalID: 7275630455821528915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_14
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 3
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef29b55c0a92ae40800000000000000
+      internalID: 5666260658953990113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 14
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b7b80917b9e1e40800000000000000
+      internalID: 5629107496318368567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 20
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb868b9b62ddcde0800000000000000
+      internalID: -1311160556882326588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_17
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24133c43592873690800000000000000
+      internalID: -7622480266954329790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_18
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 9
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a709bb842a214a210800000000000000
+      internalID: 1343219077077504122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_19
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 24
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645b21beab7a889a0800000000000000
+      internalID: -6230545663217453754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_20
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 0
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218d9fbeea812d9c0800000000000000
+      internalID: -3904030787414403054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_21
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 19
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f551d94b05ba3940800000000000000
+      internalID: 5276728973505680888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_22
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 9
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a510cc519ed8140800000000000000
+      internalID: 4723687864007744102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_23
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 0
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c95737924f078450800000000000000
+      internalID: 6090853799721130432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e40d7472527285d0800000000000000
+      internalID: -3061759098191280923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 7
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b0b97dd9c3483e0800000000000000
+      internalID: -2052448881549309094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_26
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2161cb2ffd8de2a0800000000000000
+      internalID: -6706548142994530002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_27
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3585a93829a989660800000000000000
+      internalID: 7392828742392502355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_28
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3636d5454f0e09a70800000000000000
+      internalID: 8831806209265591139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_29
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 20
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fa49d4258f19980800000000000000
+      internalID: -8533766786517782697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_30
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 0
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6fcc3710c004fa0800000000000000
+      internalID: -5818637518185367903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_31
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 6
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc04af2aad85deda0800000000000000
+      internalID: -5913973039607168819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_32
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02be84d9218de9050800000000000000
+      internalID: 5809318143814331168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_33
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 8
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e516ab22329c7d0800000000000000
+      internalID: -2897746253173400048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_34
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0fe3883863676d0800000000000000
+      internalID: -2993144963786673982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_35
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fbcc311e9404910800000000000000
+      internalID: 1819535480506335016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_sparkle_36
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 105
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d6ca1a5191533d0800000000000000
+      internalID: -3227645977243652819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_sparkle_0: 3765875492723238644
+      fx_sparkle_1: 6765864360577915513
+      fx_sparkle_10: -7106042588281350077
+      fx_sparkle_11: 5848552005531823851
+      fx_sparkle_12: 5581281519568055351
+      fx_sparkle_13: 7275630455821528915
+      fx_sparkle_14: 5666260658953990113
+      fx_sparkle_15: 5629107496318368567
+      fx_sparkle_16: -1311160556882326588
+      fx_sparkle_17: -7622480266954329790
+      fx_sparkle_18: 1343219077077504122
+      fx_sparkle_19: -6230545663217453754
+      fx_sparkle_2: 2271727578478167165
+      fx_sparkle_20: -3904030787414403054
+      fx_sparkle_21: 5276728973505680888
+      fx_sparkle_22: 4723687864007744102
+      fx_sparkle_23: 6090853799721130432
+      fx_sparkle_24: -3061759098191280923
+      fx_sparkle_25: -2052448881549309094
+      fx_sparkle_26: -6706548142994530002
+      fx_sparkle_27: 7392828742392502355
+      fx_sparkle_28: 8831806209265591139
+      fx_sparkle_29: -8533766786517782697
+      fx_sparkle_3: 3733385529324072051
+      fx_sparkle_30: -5818637518185367903
+      fx_sparkle_31: -5913973039607168819
+      fx_sparkle_32: 5809318143814331168
+      fx_sparkle_33: -2897746253173400048
+      fx_sparkle_34: -2993144963786673982
+      fx_sparkle_35: 1819535480506335016
+      fx_sparkle_36: -3227645977243652819
+      fx_sparkle_4: 4901886630230615646
+      fx_sparkle_5: -3496409089364632128
+      fx_sparkle_6: -1099990352102305558
+      fx_sparkle_7: -3378388025844215435
+      fx_sparkle_8: -7378399869567476714
+      fx_sparkle_9: -2290171642251714546
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

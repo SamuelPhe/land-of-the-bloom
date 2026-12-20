@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: b0e2bf254b81dde4faeb12071ba74d8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2296134682381162286
+    second: fx_aegis_0
+  - first:
+      213: -7121526967324223996
+    second: fx_aegis_1
+  - first:
+      213: 1730629117054207529
+    second: fx_aegis_2
+  - first:
+      213: -4835394952522061995
+    second: fx_aegis_3
+  - first:
+      213: -3694507814887222542
+    second: fx_aegis_4
+  - first:
+      213: 2830789467796949436
+    second: fx_aegis_5
+  - first:
+      213: -6809355283631620938
+    second: fx_aegis_6
+  - first:
+      213: 642170031648773272
+    second: fx_aegis_7
+  - first:
+      213: -5215205411775391568
+    second: fx_aegis_8
+  - first:
+      213: -2294704421285058706
+    second: fx_aegis_9
+  - first:
+      213: 5667699573365512645
+    second: fx_aegis_10
+  - first:
+      213: -7123338795763074822
+    second: fx_aegis_11
+  - first:
+      213: -8772964759102133484
+    second: fx_aegis_12
+  - first:
+      213: -3227218659959758705
+    second: fx_aegis_13
+  - first:
+      213: 7154444455131554452
+    second: fx_aegis_14
+  - first:
+      213: 8110331570790328664
+    second: fx_aegis_15
+  - first:
+      213: -312015147905015893
+    second: fx_aegis_16
+  - first:
+      213: -7139237374880947131
+    second: fx_aegis_17
+  - first:
+      213: 8709433312938366831
+    second: fx_aegis_18
+  - first:
+      213: -6764341134199706390
+    second: fx_aegis_19
+  - first:
+      213: -395053422231552810
+    second: fx_aegis_20
+  - first:
+      213: 8656782852131557375
+    second: fx_aegis_21
+  - first:
+      213: 5160767170430130798
+    second: fx_aegis_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_aegis_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 5
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2798c304528ddf10800000000000000
+      internalID: 2296134682381162286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 5
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406564664f04b2d90800000000000000
+      internalID: -7121526967324223996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_2
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 5
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926c6ff330e640810800000000000000
+      internalID: 1730629117054207529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 6
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557a432e8e935ecb0800000000000000
+      internalID: -4835394952522061995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_4
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 28
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f21eb977b87abcc0800000000000000
+      internalID: -3694507814887222542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_5
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 6
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb944f5d50cf84720800000000000000
+      internalID: 2830789467796949436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 6
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc35b1727f4081a0800000000000000
+      internalID: -6809355283631620938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_7
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 6
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89493ddcd3279e800800000000000000
+      internalID: 642170031648773272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_8
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 6
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8de603f4edf97b0800000000000000
+      internalID: -5215205411775391568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_9
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 5
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6729c89c729720e0800000000000000
+      internalID: -2294704421285058706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_10
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 5
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c99514bbb6b7ae40800000000000000
+      internalID: 5667699573365512645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_11
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 5
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af878c73b11d42d90800000000000000
+      internalID: -7123338795763074822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_12
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 5
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b62b2680b204680800000000000000
+      internalID: -8772964759102133484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_13
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 5
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8026903abd9633d0800000000000000
+      internalID: -3227218659959758705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_14
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 6
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49221697351b94360800000000000000
+      internalID: 7154444455131554452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_15
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 19
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859e79fd79fad8070800000000000000
+      internalID: 8110331570790328664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_16
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 6
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf949840ef7babf0800000000000000
+      internalID: -312015147905015893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_17
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 6
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544670fce655cec90800000000000000
+      internalID: -7139237374880947131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_18
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 6
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6715ac147f1ed870800000000000000
+      internalID: 8709433312938366831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_19
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 6
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeca674d39b3022a0800000000000000
+      internalID: -6764341134199706390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_20
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 5
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcf59c610d748af0800000000000000
+      internalID: -395053422231552810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_21
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 5
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff8efe6322132870800000000000000
+      internalID: 8656782852131557375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_aegis_22
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 16
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a5cf9066abe9740800000000000000
+      internalID: 5160767170430130798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_aegis_0: 2296134682381162286
+      fx_aegis_1: -7121526967324223996
+      fx_aegis_10: 5667699573365512645
+      fx_aegis_11: -7123338795763074822
+      fx_aegis_12: -8772964759102133484
+      fx_aegis_13: -3227218659959758705
+      fx_aegis_14: 7154444455131554452
+      fx_aegis_15: 8110331570790328664
+      fx_aegis_16: -312015147905015893
+      fx_aegis_17: -7139237374880947131
+      fx_aegis_18: 8709433312938366831
+      fx_aegis_19: -6764341134199706390
+      fx_aegis_2: 1730629117054207529
+      fx_aegis_20: -395053422231552810
+      fx_aegis_21: 8656782852131557375
+      fx_aegis_22: 5160767170430130798
+      fx_aegis_3: -4835394952522061995
+      fx_aegis_4: -3694507814887222542
+      fx_aegis_5: 2830789467796949436
+      fx_aegis_6: -6809355283631620938
+      fx_aegis_7: 642170031648773272
+      fx_aegis_8: -5215205411775391568
+      fx_aegis_9: -2294704421285058706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

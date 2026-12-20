@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: b5adddbcc8107d34989a5c99e7e11662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3265511766353457408
+    second: fx_shieldfx_0
+  - first:
+      213: 8815600778637880261
+    second: fx_shieldfx_1
+  - first:
+      213: 1891926429848474779
+    second: fx_shieldfx_2
+  - first:
+      213: -158878116051704768
+    second: fx_shieldfx_3
+  - first:
+      213: -4782005541559043846
+    second: fx_shieldfx_4
+  - first:
+      213: -5297047067088879312
+    second: fx_shieldfx_5
+  - first:
+      213: 7800901714605173608
+    second: fx_shieldfx_6
+  - first:
+      213: 7597869461919633579
+    second: fx_shieldfx_7
+  - first:
+      213: -1469902478253488326
+    second: fx_shieldfx_8
+  - first:
+      213: -7170893797360122127
+    second: fx_shieldfx_9
+  - first:
+      213: -754255852677711854
+    second: fx_shieldfx_10
+  - first:
+      213: 6584475669791463992
+    second: fx_shieldfx_11
+  - first:
+      213: -3045522535552227027
+    second: fx_shieldfx_12
+  - first:
+      213: 1833790414180697365
+    second: fx_shieldfx_13
+  - first:
+      213: -4457204362393240213
+    second: fx_shieldfx_14
+  - first:
+      213: -5389493658369424057
+    second: fx_shieldfx_15
+  - first:
+      213: 1080157694636908222
+    second: fx_shieldfx_16
+  - first:
+      213: -3856533116423111679
+    second: fx_shieldfx_17
+  - first:
+      213: 3317312172576203255
+    second: fx_shieldfx_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_shieldfx_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 70
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0013b5b66ad615d20800000000000000
+      internalID: 3265511766353457408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb2e5c733e475a70800000000000000
+      internalID: 8815600778637880261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 60
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b949a486019714a10800000000000000
+      internalID: 1891926429848474779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_3
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 3
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044a72af13d8bcdf0800000000000000
+      internalID: -158878116051704768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_4
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 2
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af87c6dcb47e2adb0800000000000000
+      internalID: -4782005541559043846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_5
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 3
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03184a7e1cb1d76b0800000000000000
+      internalID: -5297047067088879312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_6
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 3
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86be6ca47ce524c60800000000000000
+      internalID: 7800901714605173608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_7
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 3
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba01287350e017960800000000000000
+      internalID: 7597869461919633579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_8
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a370c31eb7bd99be0800000000000000
+      internalID: -1469902478253488326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 3
+        width: 70
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f64c46951edb7c90800000000000000
+      internalID: -7170893797360122127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218b2675c485885f0800000000000000
+      internalID: -754255852677711854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_11
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 3
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a5f125cb1c06b50800000000000000
+      internalID: 6584475669791463992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_12
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2966f8c3612cb5d0800000000000000
+      internalID: -3045522535552227027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_13
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 3
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515c1c57aaee27910800000000000000
+      internalID: 1833790414180697365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_14
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dba386f34d422c0800000000000000
+      internalID: -4457204362393240213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_15
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 3
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7458bad821ca435b0800000000000000
+      internalID: -5389493658369424057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_16
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 3
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebedc3a43bd7dfe00800000000000000
+      internalID: 1080157694636908222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_17
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf11b3097da7ac0800000000000000
+      internalID: -3856533116423111679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_shieldfx_18
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1eb7758d5790e20800000000000000
+      internalID: 3317312172576203255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_shieldfx_0: 3265511766353457408
+      fx_shieldfx_1: 8815600778637880261
+      fx_shieldfx_10: -754255852677711854
+      fx_shieldfx_11: 6584475669791463992
+      fx_shieldfx_12: -3045522535552227027
+      fx_shieldfx_13: 1833790414180697365
+      fx_shieldfx_14: -4457204362393240213
+      fx_shieldfx_15: -5389493658369424057
+      fx_shieldfx_16: 1080157694636908222
+      fx_shieldfx_17: -3856533116423111679
+      fx_shieldfx_18: 3317312172576203255
+      fx_shieldfx_2: 1891926429848474779
+      fx_shieldfx_3: -158878116051704768
+      fx_shieldfx_4: -4782005541559043846
+      fx_shieldfx_5: -5297047067088879312
+      fx_shieldfx_6: 7800901714605173608
+      fx_shieldfx_7: 7597869461919633579
+      fx_shieldfx_8: -1469902478253488326
+      fx_shieldfx_9: -7170893797360122127
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
